@@ -188,93 +188,104 @@
   ]
  },
  "trends": {
-  "updated_at": 1798576195,
+  "updated_at": 1798586974,
   "stories": [
    {
-    "topic": "Ships hit near the Strait of Hormuz: a sailor is killed, oil is around $90",
-    "where": "Strait of Hormuz, between Iran and Oman",
+    "topic": "Putin admits the missile Finland shot down was Russian and calls it 'unintentional'",
+    "where": "Finland, Russia",
+    "strength": "peak",
+    "outlets": [
+     "CNN",
+     "NPR",
+     "CBS News",
+     "NBC News, citing AP",
+     "ABC News",
+     "Al Jazeera"
+    ],
+    "why": "New on our list: Finland, a NATO member, shot down a Russian Kh-101 cruise missile on December 23, and on Monday Putin confirmed it was Russian and blamed a technical malfunction, which outlets call a rare admission.",
+    "until": 1798740000,
+    "source": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
+   },
+   {
+    "topic": "Tankers attacked around the Strait of Hormuz again on Monday and Tuesday, oil is around $90",
+    "where": "Strait of Hormuz and the Gulf, between Iran, Oman and Iraq",
     "strength": "rising",
     "outlets": [
      "Reuters",
-     "Al Jazeera",
-     "Kuwait Times",
-     "The Wire",
-     "BBN Times"
+     "CNBC",
+     "RTE",
+     "Al Jazeera"
     ],
-    "why": "India says a drone attack on the cargo ship Ocean Freedom on Monday killed an Indian sailor, more ships were hit in the last days, and oil briefly rose above $91 on Tuesday.",
-    "until": 1798696800,
-    "source": "https://kuwaittimes.com/article/56374/world/indian-sailor-killed-in-drone-attack-on-ship-in-strait-of-hormuz/"
+    "why": "New since the last list: the British maritime agency UKMTO also reported an explosion close to a tanker about 42 nautical miles south of Al Faw, Iraq, on Tuesday, after ships were hit near Oman on Monday and an Indian sailor died.",
+    "until": 1798689600,
+    "source": "https://www.denvergazette.com/2026/12/29/oil-prices-steady-though-hormuz-tanker-attacks-revive-supply-concerns/"
    },
    {
-    "topic": "Russia and Ukraine plan to swap 1,400 prisoners from Wednesday, says Trump: in Belarus",
+    "topic": "Russia and Ukraine plan to swap 1,400 prisoners on Wednesday and Thursday, before a New Year truce",
     "where": "Ukraine, Russia, Belarus",
     "strength": "rising",
     "outlets": [
+     "AP",
      "Reuters",
-     "RTE",
-     "ABC News Australia",
-     "The National",
-     "ANI"
+     "The Journal (Ireland)",
+     "Kyiv Post"
     ],
-    "why": "New since the last list: Trump named December 30 and 31 and Belarus on Tuesday and expects both sides to keep the New Year truce, while Zelensky warns of a big Russian missile attack before it.",
+    "why": "New since the last list: Russia's chief negotiator Medinsky has confirmed December 30 and 31, with 700 people from each side, while Zelensky says Russia has prepared about 70 missiles for a big attack before the truce.",
     "until": 1798761600,
-    "source": "https://www.rte.ie/news/world/2026/1229/1604195-prisoner-swap-ukraine/"
+    "source": "https://www.thejournal.ie/zelenskyy-says-russia-is-planning-massive-strike-ahead-of-new-year-ceasefire-7270996-Dec2026/"
    },
    {
-    "topic": "SPORTS: A 20-year-old from India beats Magnus Carlsen to the world rapid chess title",
-    "where": "Istanbul, Turkey; India; Norway",
+    "topic": "SPORTS: First woman ever in the last 16 of the world darts championship is out after a 4-2 loss",
+    "where": "London, England",
     "strength": "peak",
     "outlets": [
-     "ChessBase",
-     "The Statesman",
-     "ESPN",
-     "News.Az, citing Reuters"
+     "AP, via KSAT and News4Jax",
+     "VAVEL"
     ],
-    "why": "Pranav Venkatesh won in Istanbul on Monday with 10 points from 13 rounds, half a point ahead of Carlsen, and is only the second Indian after Viswanathan Anand to win the open title.",
-    "until": 1798675200,
-    "source": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-3"
+    "why": "Beau Greaves, 22, from England lost to former champion Rob Cross on Tuesday evening, but no woman had ever gone this far in the tournament.",
+    "until": 1798740000,
+    "source": "https://www.ksat.com/sports/2026/12/29/beau-greaves-historic-run-at-world-darts-championship-ends-when-she-loses-to-former-champion/"
    },
    {
-    "topic": "New on Cuba: US narrows its flight ban to the southeast, UN meeting ends without action",
-    "where": "Cuba, United States, New York",
+    "topic": "New on Cuba: US airlines may fly over the west again, ban stays for the east until Wednesday",
+    "where": "Cuba, United States",
     "strength": "peak",
     "outlets": [
      "AP",
-     "NBC News",
-     "CBS News",
      "Reuters",
-     "BBC",
+     "NBC News",
+     "ABC News",
      "Al Jazeera"
     ],
-    "why": "New since our videos: from Tuesday afternoon the US ban for its airlines covers only part of southeastern Cuba until 2 PM Eastern on Wednesday, and the UN Security Council ended its emergency meeting without taking action.",
+    "why": "New since our flights video: the US narrowed its flight ban on Tuesday afternoon to an area in the east that includes Santiago de Cuba, until 2 PM Eastern on Wednesday, and flights are still disrupted.",
     "until": 1798657200,
-    "source": "https://antigua.news/2026/12/29/faa-narrows-cuba-flight-restrictions-east-havana"
+    "source": "https://www.washingtontimes.com/news/2026/dec/29/us-eases-restrictions-flights-cuba-flight-disruptions-persist/"
    },
    {
     "topic": "Greece bans social media for children under 15 from January 1",
     "where": "Greece",
     "strength": "rising",
     "outlets": [
+     "Euronews",
      "GreekReporter",
-     "TechCrunch",
-     "Yahoo News"
+     "TechCrunch"
     ],
-    "why": "The law starts on Friday and platforms must check ages, which can affect adults in Greece too; it is a topic in many countries, but we did not see big outlets lead with it today.",
-    "until": 1798912800,
+    "why": "The rule starts on Friday and is a topic for families in many countries; Euronews had it in its Tuesday evening bulletin, but we did not see the biggest outlets lead with it.",
+    "until": 1798855200,
     "source": "https://greekreporter.com/2026/12/27/greece-social-media-ban/"
    },
    {
-    "topic": "Kanlaon volcano in the Philippines still on alert level 3, over 5,300 evacuated",
+    "topic": "Kanlaon volcano in the Philippines still on alert level 3, no change since the last list",
     "where": "Negros Island, Philippines",
     "strength": "fading",
     "outlets": [
-     "Philippine Daily Inquirer",
+     "GMA News",
      "Philippine Star",
-     "BusinessMirror"
+     "Malaya Business Insight"
     ],
-    "why": "The volcano agency says the alert could go up to 4 or down to 2; it counted 103 volcanic earthquakes in the latest 24 hours, down from 142 the day before.",
-    "until": 1798740000,
-    "source": "https://businessmirror.com.ph/2026/12/29/phivolcs-weighs-raising-kanlaon-alert-to-level-4/"
+    "why": "The volcano agency counted 103 volcanic earthquakes in 24 hours, down from 142 the day before, and says level 4 is possible if activity grows.",
+    "until": 1798689600,
+    "source": "https://www.volcanodiscovery.com/kanlaon/news/460943/Kanlaon-volcano-Philippines-earthquake-swarm-continues-after-damaging-homes-and-triggering-a-landsli.html"
    }
   ]
  },
@@ -284,12 +295,12 @@
   "videos": [
    {
     "id": "MRLp8OyTOqc",
-    "views": 40,
+    "views": 64,
     "likes": 5
    },
    {
     "id": "On3KwfZWj3A",
-    "views": 249,
+    "views": 271,
     "likes": 4
    },
    {
@@ -299,7 +310,7 @@
    },
    {
     "id": "JRuWzzFEDYo",
-    "views": 1412,
+    "views": 1413,
     "likes": 40
    }
   ]
