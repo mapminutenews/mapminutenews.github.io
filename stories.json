@@ -374,114 +374,116 @@
   ]
  },
  "trends": {
-  "updated_at": 1798662586,
+  "updated_at": 1798673406,
   "stories": [
    {
-    "topic": "Midnight travels around the world: Kiribati enters 2027 first, American Samoa and Niue last, 25 hours later",
-    "where": "Whole world, starting in the Pacific",
-    "strength": "rising",
-    "outlets": [
-     "Khaleej Times",
-     "ink (Cyprus)"
-    ],
-    "why": "New Year's Eve is on Thursday and guides to who celebrates first are out in several countries; it is a fixed-date story, not a lead of the big outlets.",
-    "until": 1798711200,
-    "source": "https://www.khaleejtimes.com/world/new-year-2027-countries-time-zones-which-will-celebrate-first-uae-time"
-   },
-   {
-    "topic": "New: Yemen's Houthis tell seven Saudi Red Sea ports to evacuate, and a tanker is hit at the Jazan refinery hours later",
-    "where": "Red Sea coast of Saudi Arabia, Yemen, Strait of Hormuz",
+    "topic": "New: Yemen's Houthis now say they hit the tanker at Saudi Arabia's Jazan port, hours after warning ships away from seven Red Sea ports",
+    "where": "Red Sea coast of Saudi Arabia, Yemen",
     "strength": "rising",
     "outlets": [
      "Reuters",
      "Al Jazeera",
-     "AFP (via Geo News)",
-     "The National",
-     "Gulf News"
+     "AFP (via 24 News HD)",
+     "Splash247",
+     "The Defense Post"
     ],
-    "why": "Ships were warned away from Jeddah, Yanbu and five other ports, on the coast that serves as the way around the Strait of Hormuz, where another tanker was also reported hit.",
-    "until": 1798754400,
+    "why": "The warning covers Jeddah, Yanbu and five other ports, and Yanbu is Saudi Arabia's key oil export port on the Red Sea.",
+    "until": 1798761600,
     "source": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
    },
    {
-    "topic": "Russia and Ukraine: a 48-hour New Year truce is due to start at 3:01 PM US Central today, after a prisoner swap and deadly attacks",
-    "where": "Ukraine, Russia, Belarus",
-    "strength": "peak",
+    "topic": "Storm Eric is forecast to bring snow and strong wind to the UK and northwestern France on New Year's Day",
+    "where": "United Kingdom, Ireland, France",
+    "strength": "rising",
     "outlets": [
-     "Reuters",
-     "Euronews",
-     "Kyiv Post",
-     "China Daily"
+     "Met Office (official)",
+     "Yahoo News UK",
+     "LBC (via Around Prague)",
+     "Netweather"
     ],
-    "why": "350 prisoners from each side were swapped on Wednesday, while Russia reports at least 15 people killed by a Ukrainian drone attack in the Kursk region (it was 10 this morning) and Ukraine reports missiles and hundreds of drones overnight.",
-    "until": 1798754400,
-    "source": "https://unn.ua/en/news/the-new-years-ceasefire-starts-today-at-2301-the-general-staff-has-made-a-statement"
+    "why": "New on our list: Meteo-France has named the storm, and yellow warnings are out for the holiday, with snow possible in parts of southern England including London.",
+    "until": 1798804800,
+    "source": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/further-warnings-issued-as-cold-weather-brings-in-the-new-year"
    },
    {
-    "topic": "Fighting on the Sudan-Ethiopia border: thousands flee and the UN warns of a wider regional war",
+    "topic": "New: the 48-hour New Year truce between Russia and Ukraine has begun, after deadly strikes on both sides",
+    "where": "Ukraine, Russia",
+    "strength": "peak",
+    "outlets": [
+     "Yahoo News",
+     "Meduza",
+     "Kyiv Post",
+     "Reuters"
+    ],
+    "why": "It started at 3:01 PM US Central on Wednesday; Meduza reports that both sides accuse each other of minor violations, with no large strikes so far.",
+    "until": 1798754400,
+    "source": "https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect"
+   },
+   {
+    "topic": "Banks in Asia and Europe tighten their defenses after cyberattacks disrupted payments over the holidays",
+    "where": "Malta, China, Pakistan, Belgium, Netherlands",
+    "strength": "rising",
+    "outlets": [
+     "Reuters (via CP24, Korea Times, Business Day)",
+     "Australian Associated Press (via CEO Economy)"
+    ],
+    "why": "New on our list: Malta's biggest bank says a suspected attack disrupted payments for three days, and Pakistan's central bank warns that security updates could briefly interrupt online banking.",
+    "until": 1798826400,
+    "source": "https://www.cp24.com/news/world/2026/12/30/asia-europe-banks-tighten-cyber-defences-following-wave-of-attacks/"
+   },
+   {
+    "topic": "Fighting on the Sudan-Ethiopia border: thousands flee, the crossing is closed and Sudan calls Ethiopia an aggressor",
     "where": "Eastern Sudan and western Ethiopia",
     "strength": "rising",
     "outlets": [
-     "AP",
-     "ABC News",
-     "BBC (via Capital FM)",
-     "Arab News"
+     "AP (via Washington Times, Local 10)",
+     "Al Jazeera",
+     "Arab News",
+     "Sudan Tribune"
     ],
-    "why": "New on our list: the fighting has grown since Friday near the Gallabat-Metema crossing, and on Wednesday Ethiopia said scores of civilians were killed when Sudan's army shelled Metema on Sunday.",
+    "why": "The fighting around the Gallabat-Metema crossing has raised fears that Sudan's civil war could spread, and new drone strikes in Sudan's Gedaref state were reported on Wednesday.",
     "until": 1798761600,
-    "source": "https://abcnews.com/Business/wireStory/fears-wider-war-grow-fighting-escalates-sudan-ethiopia-139265118"
+    "source": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups"
    },
    {
-    "topic": "New on the California storm: Rose Parade may be changed, decision expected within 24 hours",
+    "topic": "California storm: decision on the Rose Parade still open, evacuation warnings in Los Angeles start tonight",
     "where": "Pasadena and Los Angeles, United States",
     "strength": "rising",
     "outlets": [
      "ABC7 Los Angeles",
-     "Deadline",
-     "USA Today (via AOL)",
+     "KTLA",
+     "Washington Post",
      "Yahoo News"
     ],
-    "why": "The organizers said on Wednesday that they are weighing changes because of wind and lightning, while the level 4 of 4 flood risk for Friday stands.",
+    "why": "As of Wednesday afternoon the organizers were still weighing their options for Friday, and a US weather service official warned that some places could see life-threatening flooding.",
     "until": 1798826400,
-    "source": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/entry/20206262/"
+    "source": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/entry/20208682/"
    },
    {
-    "topic": "Turkey says its Russian S-400 missile systems have left the country, which could open the way to US F-35 jets",
-    "where": "Turkey, Russia, United States",
-    "strength": "peak",
-    "outlets": [
-     "Reuters",
-     "Al Jazeera"
-    ],
-    "why": "Turkey's defense ministry announced it on Wednesday; Reuters says it removes a key obstacle to Turkey buying the US jets.",
-    "until": 1798740000,
-    "source": "https://sg.news.yahoo.com/latest-news-bulletin-december-30th-110015540.html"
-   },
-   {
-    "topic": "SPORTS: Magnus Carlsen wins his 10th world blitz chess title, beating Turkey's Ediz Gurel in Istanbul",
+    "topic": "SPORTS: Magnus Carlsen wins his 10th world blitz chess title in Istanbul, days after losing his rapid title there",
     "where": "Istanbul, Turkey",
     "strength": "peak",
     "outlets": [
-     "Chess.com",
-     "World Chess"
+     "Reuters (via CTV News)",
+     "Chess.com (seen in the last run)"
     ],
-    "why": "New since the last list: the final ended on Wednesday, 2.5 to 0.5, against a player on home soil, one day after we reported that Carlsen lost his rapid title.",
+    "why": "The final ended on Wednesday, 2.5 to 0.5 against Turkey's Ediz Gurel, and it is his fifth blitz title in a row.",
     "until": 1798740000,
-    "source": "https://www.chess.com/news/view/carlsen-zhu-win-2026-fide-world-blitz-chess-championships"
+    "source": "https://www.ctvnews.ca/sports/article/norways-carlsen-claims-10th-world-blitz-title-with-dominant-win-over-gurel/"
    },
    {
-    "topic": "New on Cuba: US flight limits over the east of the island extended to January 1 while the Pope calls for talks",
+    "topic": "New on Cuba: Trump says Rubio talks to Cuban officials daily, Havana says there are no negotiations",
     "where": "Cuba, United States",
     "strength": "peak",
     "outlets": [
-     "Reuters",
-     "Euronews",
-     "TASS",
-     "CiberCuba"
+     "CNN",
+     "CNBC",
+     "Yahoo News",
+     "International Business Times UK"
     ],
-    "why": "New since the last list: the US aviation agency FAA extended the limits over eastern Cuba by 48 hours to Friday, 2 PM Eastern, and Pope Leo called for urgent talks.",
-    "until": 1798740000,
-    "source": "https://en.cibercuba.com/noticias/2026-12-30-u1-e135253-s27061-nid349699-eeuu-extiende-primero-enero-restricciones-vuelos"
+    "why": "Still a lead story in the US: Trump says his terms were delivered, while a Cuban diplomat told CNN that the two sides are not negotiating right now.",
+    "until": 1798761600,
+    "source": "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout"
    }
   ]
  },
@@ -491,12 +493,12 @@
   "videos": [
    {
     "id": "Iw3dTo6zBSw",
-    "views": 140,
+    "views": 156,
     "likes": 5
    },
    {
     "id": "NvZZK7Zc1IA",
-    "views": 971,
+    "views": 1015,
     "likes": 28
    },
    {
@@ -516,7 +518,7 @@
    },
    {
     "id": "On3KwfZWj3A",
-    "views": 1154,
+    "views": 1198,
     "likes": 11
    },
    {
