@@ -290,78 +290,105 @@
   ]
  },
  "trends": {
-  "updated_at": 1798586974,
+  "updated_at": 1798648200,
   "stories": [
    {
-    "topic": "Putin admits the missile Finland shot down was Russian and calls it 'unintentional'",
-    "where": "Finland, Russia",
-    "strength": "peak",
+    "topic": "New on the California storm: top flood risk level, 4 of 4, for Los Angeles on New Year's Day",
+    "where": "Southern California, United States",
+    "strength": "rising",
     "outlets": [
      "CNN",
      "NPR",
-     "CBS News",
-     "NBC News, citing AP",
-     "ABC News",
-     "Al Jazeera"
+     "UPI",
+     "ABC7 Los Angeles",
+     "Yahoo News"
     ],
-    "why": "New on our list: Finland, a NATO member, shot down a Russian Kh-101 cruise missile on December 23, and on Monday Putin confirmed it was Russian and blamed a technical malfunction, which outlets call a rare admission.",
-    "until": 1798740000,
-    "source": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
+    "why": "New since our Tuesday Short: the storm has arrived, streets flooded in San Anselmo north of San Francisco, and forecasters now put Southern California including Los Angeles at Level 4 of 4 for life-threatening flooding on Friday.",
+    "until": 1798898400,
+    "source": "https://localnews8.com/news/national-world/cnn-national/2026/12/30/evacuations-ordered-as-potent-storm-pummels-california/"
    },
    {
-    "topic": "Tankers attacked around the Strait of Hormuz again on Monday and Tuesday, oil is around $90",
-    "where": "Strait of Hormuz and the Gulf, between Iran, Oman and Iraq",
+    "topic": "Where 2027 arrives first and last: from Kiribati to American Samoa in 25 hours",
+    "where": "Whole world, starting in the Pacific",
     "strength": "rising",
     "outlets": [
-     "Reuters",
-     "CNBC",
-     "RTE",
-     "Al Jazeera"
+     "Khaleej Times",
+     "Mental Floss",
+     "Blueprint (Nigeria)"
     ],
-    "why": "New since the last list: the British maritime agency UKMTO also reported an explosion close to a tanker about 42 nautical miles south of Al Faw, Iraq, on Tuesday, after ships were hit near Oman on Monday and an Indian sailor died.",
-    "until": 1798689600,
-    "source": "https://www.denvergazette.com/2026/12/29/oil-prices-steady-though-hormuz-tanker-attacks-revive-supply-concerns/"
+    "why": "New Year's Eve is on Thursday almost everywhere, and guides to who celebrates first are out in several countries; it is a fixed-date story, not a lead of the big outlets.",
+    "until": 1798783200,
+    "source": "https://www.khaleejtimes.com/world/new-year-2027-countries-time-zones-which-will-celebrate-first-uae-time"
    },
    {
-    "topic": "Russia and Ukraine plan to swap 1,400 prisoners on Wednesday and Thursday, before a New Year truce",
+    "topic": "Russia and Ukraine swap 350 prisoners each after a night of heavy attacks, hours before a New Year truce",
     "where": "Ukraine, Russia, Belarus",
-    "strength": "rising",
-    "outlets": [
-     "AP",
-     "Reuters",
-     "The Journal (Ireland)",
-     "Kyiv Post"
-    ],
-    "why": "New since the last list: Russia's chief negotiator Medinsky has confirmed December 30 and 31, with 700 people from each side, while Zelensky says Russia has prepared about 70 missiles for a big attack before the truce.",
-    "until": 1798761600,
-    "source": "https://www.thejournal.ie/zelenskyy-says-russia-is-planning-massive-strike-ahead-of-new-year-ceasefire-7270996-Dec2026/"
-   },
-   {
-    "topic": "SPORTS: First woman ever in the last 16 of the world darts championship is out after a 4-2 loss",
-    "where": "London, England",
-    "strength": "peak",
-    "outlets": [
-     "AP, via KSAT and News4Jax",
-     "VAVEL"
-    ],
-    "why": "Beau Greaves, 22, from England lost to former champion Rob Cross on Tuesday evening, but no woman had ever gone this far in the tournament.",
-    "until": 1798740000,
-    "source": "https://www.ksat.com/sports/2026/12/29/beau-greaves-historic-run-at-world-darts-championship-ends-when-she-loses-to-former-champion/"
-   },
-   {
-    "topic": "New on Cuba: US airlines may fly over the west again, ban stays for the east until Wednesday",
-    "where": "Cuba, United States",
     "strength": "peak",
     "outlets": [
      "AP",
      "Reuters",
      "NBC News",
-     "ABC News",
-     "Al Jazeera"
+     "Al Jazeera",
+     "ABC News Australia"
     ],
-    "why": "New since our flights video: the US narrowed its flight ban on Tuesday afternoon to an area in the east that includes Santiago de Cuba, until 2 PM Eastern on Wednesday, and flights are still disrupted.",
-    "until": 1798657200,
-    "source": "https://www.washingtontimes.com/news/2026/dec/29/us-eases-restrictions-flights-cuba-flight-disruptions-persist/"
+    "why": "New since the last list: the first exchange happened on Wednesday in Belarus, after Russian strikes cut power in Kyiv and nine other regions and trapped miners underground, and officials in Russia's Kursk region reported at least 10 people killed by Ukrainian drones.",
+    "until": 1798761600,
+    "source": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins"
+   },
+   {
+    "topic": "Tankers hit near two key sea routes on the same day: the Strait of Hormuz and the Red Sea",
+    "where": "Strait of Hormuz and the Red Sea off Jazan, Saudi Arabia",
+    "strength": "rising",
+    "outlets": [
+     "Al Jazeera",
+     "Gulf News",
+     "OilPrice.com"
+    ],
+    "why": "New since the last list: the British maritime agency UKMTO reported on Wednesday that one tanker was hit entering the Strait of Hormuz and another near Saudi Arabia's Jazan refinery, with both crews safe.",
+    "until": 1798761600,
+    "source": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225"
+   },
+   {
+    "topic": "Turkey says its Russian S-400 missile systems have left the country, which could open the way to US F-35 jets",
+    "where": "Turkey, Russia, United States",
+    "strength": "peak",
+    "outlets": [
+     "AP",
+     "Reuters",
+     "Al Jazeera",
+     "Euronews",
+     "Washington Times"
+    ],
+    "why": "New on our list: Turkey's defense ministry announced it on Wednesday, seven years after the US threw NATO member Turkey out of the F-35 program for buying the Russian system.",
+    "until": 1798768800,
+    "source": "https://www.euronews.com/2026/12/30/turkey-says-all-russian-s-400s-have-left-the-country-clearing-key-hurdle-for-f-35-jets"
+   },
+   {
+    "topic": "New on Cuba: Trump speaks of 'extremely good talks' while Cuba's military is on full combat readiness",
+    "where": "Cuba, United States",
+    "strength": "peak",
+    "outlets": [
+     "Fox News",
+     "CNBC",
+     "Euronews",
+     "Al Jazeera",
+     "Reuters"
+    ],
+    "why": "New since our videos: Trump praised talks on Tuesday but also said US patience is 'not unlimited', and the Pope and UN experts spoke out on Wednesday.",
+    "until": 1798740000,
+    "source": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
+   },
+   {
+    "topic": "SPORTS: World blitz chess title is decided today in Istanbul, with Carlsen in the last four",
+    "where": "Istanbul, Turkey",
+    "strength": "rising",
+    "outlets": [
+     "Chess.com",
+     "Liquipedia"
+    ],
+    "why": "The semifinals were being played on Wednesday when this list was made, with Magnus Carlsen (Norway), Yu Yangyi (China), Hans Niemann (US) and Ediz Gurel (Turkey); we did not see a final result.",
+    "until": 1798754400,
+    "source": "https://www.chess.com/news/view/2026-fide-world-blitz-chess-championship-day-1"
    },
    {
     "topic": "Greece bans social media for children under 15 from January 1",
@@ -369,25 +396,11 @@
     "strength": "rising",
     "outlets": [
      "Euronews",
-     "GreekReporter",
-     "TechCrunch"
+     "GreekReporter"
     ],
-    "why": "The rule starts on Friday and is a topic for families in many countries; Euronews had it in its Tuesday evening bulletin, but we did not see the biggest outlets lead with it.",
-    "until": 1798855200,
-    "source": "https://greekreporter.com/2026/12/27/greece-social-media-ban/"
-   },
-   {
-    "topic": "Kanlaon volcano in the Philippines still on alert level 3, no change since the last list",
-    "where": "Negros Island, Philippines",
-    "strength": "fading",
-    "outlets": [
-     "GMA News",
-     "Philippine Star",
-     "Malaya Business Insight"
-    ],
-    "why": "The volcano agency counted 103 volcanic earthquakes in 24 hours, down from 142 the day before, and says level 4 is possible if activity grows.",
-    "until": 1798689600,
-    "source": "https://www.volcanodiscovery.com/kanlaon/news/460943/Kanlaon-volcano-Philippines-earthquake-swarm-continues-after-damaging-homes-and-triggering-a-landsli.html"
+    "why": "The rule starts on Friday and is a topic for families in many countries; Euronews had it again in its Wednesday morning bulletin, GreekReporter was seen in our Tuesday run, and we did not see the biggest outlets lead with it.",
+    "until": 1798869600,
+    "source": "https://www.euronews.com/video/2026/12/30/latest-news-bulletin-december-30th-2026-morning"
    }
   ]
  },
