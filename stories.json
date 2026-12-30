@@ -333,117 +333,114 @@
   ]
  },
  "trends": {
-  "updated_at": 1798648200,
+  "updated_at": 1798662586,
   "stories": [
    {
-    "topic": "New on the California storm: top flood risk level, 4 of 4, for Los Angeles on New Year's Day",
-    "where": "Southern California, United States",
-    "strength": "rising",
-    "outlets": [
-     "CNN",
-     "NPR",
-     "UPI",
-     "ABC7 Los Angeles",
-     "Yahoo News"
-    ],
-    "why": "New since our Tuesday Short: the storm has arrived, streets flooded in San Anselmo north of San Francisco, and forecasters now put Southern California including Los Angeles at Level 4 of 4 for life-threatening flooding on Friday.",
-    "until": 1798898400,
-    "source": "https://localnews8.com/news/national-world/cnn-national/2026/12/30/evacuations-ordered-as-potent-storm-pummels-california/"
-   },
-   {
-    "topic": "Where 2027 arrives first and last: from Kiribati to American Samoa in 25 hours",
+    "topic": "Midnight travels around the world: Kiribati enters 2027 first, American Samoa and Niue last, 25 hours later",
     "where": "Whole world, starting in the Pacific",
     "strength": "rising",
     "outlets": [
      "Khaleej Times",
-     "Mental Floss",
-     "Blueprint (Nigeria)"
+     "ink (Cyprus)"
     ],
-    "why": "New Year's Eve is on Thursday almost everywhere, and guides to who celebrates first are out in several countries; it is a fixed-date story, not a lead of the big outlets.",
-    "until": 1798783200,
+    "why": "New Year's Eve is on Thursday and guides to who celebrates first are out in several countries; it is a fixed-date story, not a lead of the big outlets.",
+    "until": 1798711200,
     "source": "https://www.khaleejtimes.com/world/new-year-2027-countries-time-zones-which-will-celebrate-first-uae-time"
    },
    {
-    "topic": "Russia and Ukraine swap 350 prisoners each after a night of heavy attacks, hours before a New Year truce",
+    "topic": "New: Yemen's Houthis tell seven Saudi Red Sea ports to evacuate, and a tanker is hit at the Jazan refinery hours later",
+    "where": "Red Sea coast of Saudi Arabia, Yemen, Strait of Hormuz",
+    "strength": "rising",
+    "outlets": [
+     "Reuters",
+     "Al Jazeera",
+     "AFP (via Geo News)",
+     "The National",
+     "Gulf News"
+    ],
+    "why": "Ships were warned away from Jeddah, Yanbu and five other ports, on the coast that serves as the way around the Strait of Hormuz, where another tanker was also reported hit.",
+    "until": 1798754400,
+    "source": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+   },
+   {
+    "topic": "Russia and Ukraine: a 48-hour New Year truce is due to start at 3:01 PM US Central today, after a prisoner swap and deadly attacks",
     "where": "Ukraine, Russia, Belarus",
     "strength": "peak",
     "outlets": [
-     "AP",
      "Reuters",
-     "NBC News",
-     "Al Jazeera",
-     "ABC News Australia"
+     "Euronews",
+     "Kyiv Post",
+     "China Daily"
     ],
-    "why": "New since the last list: the first exchange happened on Wednesday in Belarus, after Russian strikes cut power in Kyiv and nine other regions and trapped miners underground, and officials in Russia's Kursk region reported at least 10 people killed by Ukrainian drones.",
-    "until": 1798761600,
-    "source": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins"
+    "why": "350 prisoners from each side were swapped on Wednesday, while Russia reports at least 15 people killed by a Ukrainian drone attack in the Kursk region (it was 10 this morning) and Ukraine reports missiles and hundreds of drones overnight.",
+    "until": 1798754400,
+    "source": "https://unn.ua/en/news/the-new-years-ceasefire-starts-today-at-2301-the-general-staff-has-made-a-statement"
    },
    {
-    "topic": "Tankers hit near two key sea routes on the same day: the Strait of Hormuz and the Red Sea",
-    "where": "Strait of Hormuz and the Red Sea off Jazan, Saudi Arabia",
+    "topic": "Fighting on the Sudan-Ethiopia border: thousands flee and the UN warns of a wider regional war",
+    "where": "Eastern Sudan and western Ethiopia",
     "strength": "rising",
     "outlets": [
-     "Al Jazeera",
-     "Gulf News",
-     "OilPrice.com"
+     "AP",
+     "ABC News",
+     "BBC (via Capital FM)",
+     "Arab News"
     ],
-    "why": "New since the last list: the British maritime agency UKMTO reported on Wednesday that one tanker was hit entering the Strait of Hormuz and another near Saudi Arabia's Jazan refinery, with both crews safe.",
+    "why": "New on our list: the fighting has grown since Friday near the Gallabat-Metema crossing, and on Wednesday Ethiopia said scores of civilians were killed when Sudan's army shelled Metema on Sunday.",
     "until": 1798761600,
-    "source": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225"
+    "source": "https://abcnews.com/Business/wireStory/fears-wider-war-grow-fighting-escalates-sudan-ethiopia-139265118"
+   },
+   {
+    "topic": "New on the California storm: Rose Parade may be changed, decision expected within 24 hours",
+    "where": "Pasadena and Los Angeles, United States",
+    "strength": "rising",
+    "outlets": [
+     "ABC7 Los Angeles",
+     "Deadline",
+     "USA Today (via AOL)",
+     "Yahoo News"
+    ],
+    "why": "The organizers said on Wednesday that they are weighing changes because of wind and lightning, while the level 4 of 4 flood risk for Friday stands.",
+    "until": 1798826400,
+    "source": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/entry/20206262/"
    },
    {
     "topic": "Turkey says its Russian S-400 missile systems have left the country, which could open the way to US F-35 jets",
     "where": "Turkey, Russia, United States",
     "strength": "peak",
     "outlets": [
-     "AP",
      "Reuters",
-     "Al Jazeera",
-     "Euronews",
-     "Washington Times"
+     "Al Jazeera"
     ],
-    "why": "New on our list: Turkey's defense ministry announced it on Wednesday, seven years after the US threw NATO member Turkey out of the F-35 program for buying the Russian system.",
-    "until": 1798768800,
-    "source": "https://www.euronews.com/2026/12/30/turkey-says-all-russian-s-400s-have-left-the-country-clearing-key-hurdle-for-f-35-jets"
+    "why": "Turkey's defense ministry announced it on Wednesday; Reuters says it removes a key obstacle to Turkey buying the US jets.",
+    "until": 1798740000,
+    "source": "https://sg.news.yahoo.com/latest-news-bulletin-december-30th-110015540.html"
    },
    {
-    "topic": "New on Cuba: Trump speaks of 'extremely good talks' while Cuba's military is on full combat readiness",
+    "topic": "SPORTS: Magnus Carlsen wins his 10th world blitz chess title, beating Turkey's Ediz Gurel in Istanbul",
+    "where": "Istanbul, Turkey",
+    "strength": "peak",
+    "outlets": [
+     "Chess.com",
+     "World Chess"
+    ],
+    "why": "New since the last list: the final ended on Wednesday, 2.5 to 0.5, against a player on home soil, one day after we reported that Carlsen lost his rapid title.",
+    "until": 1798740000,
+    "source": "https://www.chess.com/news/view/carlsen-zhu-win-2026-fide-world-blitz-chess-championships"
+   },
+   {
+    "topic": "New on Cuba: US flight limits over the east of the island extended to January 1 while the Pope calls for talks",
     "where": "Cuba, United States",
     "strength": "peak",
     "outlets": [
-     "Fox News",
-     "CNBC",
+     "Reuters",
      "Euronews",
-     "Al Jazeera",
-     "Reuters"
+     "TASS",
+     "CiberCuba"
     ],
-    "why": "New since our videos: Trump praised talks on Tuesday but also said US patience is 'not unlimited', and the Pope and UN experts spoke out on Wednesday.",
+    "why": "New since the last list: the US aviation agency FAA extended the limits over eastern Cuba by 48 hours to Friday, 2 PM Eastern, and Pope Leo called for urgent talks.",
     "until": 1798740000,
-    "source": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
-   },
-   {
-    "topic": "SPORTS: World blitz chess title is decided today in Istanbul, with Carlsen in the last four",
-    "where": "Istanbul, Turkey",
-    "strength": "rising",
-    "outlets": [
-     "Chess.com",
-     "Liquipedia"
-    ],
-    "why": "The semifinals were being played on Wednesday when this list was made, with Magnus Carlsen (Norway), Yu Yangyi (China), Hans Niemann (US) and Ediz Gurel (Turkey); we did not see a final result.",
-    "until": 1798754400,
-    "source": "https://www.chess.com/news/view/2026-fide-world-blitz-chess-championship-day-1"
-   },
-   {
-    "topic": "Greece bans social media for children under 15 from January 1",
-    "where": "Greece",
-    "strength": "rising",
-    "outlets": [
-     "Euronews",
-     "GreekReporter"
-    ],
-    "why": "The rule starts on Friday and is a topic for families in many countries; Euronews had it again in its Wednesday morning bulletin, GreekReporter was seen in our Tuesday run, and we did not see the biggest outlets lead with it.",
-    "until": 1798869600,
-    "source": "https://www.euronews.com/video/2026/12/30/latest-news-bulletin-december-30th-2026-morning"
+    "source": "https://en.cibercuba.com/noticias/2026-12-30-u1-e135253-s27061-nid349699-eeuu-extiende-primero-enero-restricciones-vuelos"
    }
   ]
  },
@@ -453,8 +450,8 @@
   "videos": [
    {
     "id": "NvZZK7Zc1IA",
-    "views": 444,
-    "likes": 17
+    "views": 507,
+    "likes": 18
    },
    {
     "id": "mLsTsiCaI44",
@@ -463,7 +460,7 @@
    },
    {
     "id": "vdB_uv9LRVU",
-    "views": 2127,
+    "views": 2134,
     "likes": 27
    },
    {
@@ -478,7 +475,7 @@
    },
    {
     "id": "eRTZLdKXsx4",
-    "views": 1233,
+    "views": 1234,
     "likes": 16
    },
    {
