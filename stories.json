@@ -1,6 +1,47 @@
 {
  "items": [
   {
+   "id": "2026-12-30-midnight-around-the-world",
+   "title": "When Does 2027 Reach YOUR Country?",
+   "description": "The first place to reach 2027 is Kiritimati, an island in Kiribati, at 5 AM on Thursday in New York and 10 AM in London. The last people to get there live in American Samoa and Niue, 25 hours later. Samoa, about 80 miles from American Samoa, celebrates a full day before it, because in 2011 it moved to the other side of the date line and skipped December 30.\n\nSources: IANA time zone database, timeanddate.com, CBS News, Al Jazeera, Utrecht University, One Mile at a Time. Times checked on Wednesday, December 30, 2026, about 4 PM Eastern. All times in the video are New York time.\nPictures:\n\"Aerial-view-tokelau-2012-photo-new-zealand-ministry-of-foreign-affairs-and-trade 12780239164 o\" by New Zealand Ministry of Foreign Affairs and Trade, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Aerial-view-tokelau-2012-photo-new-zealand-ministry-of-foreign-affairs-and-trade_12780239164_o.jpg (license https://creativecommons.org/licenses/by/2.0, cropped)\nSatellite map: NASA Blue Marble. Terrain: Mapzen Terrain Tiles, with data courtesy of the U.S. Geological Survey, NOAA, Copernicus and others, https://github.com/tilezen/joerd/blob/master/docs/attribution.md\nOur own map graphics. Narrated with an AI voice.\n\n#newyear #2027 #geography",
+   "sources": [
+    "https://www.timeanddate.com/counters/firstnewyear.html",
+    "https://9io.ai/blog/which-country-celebrates-new-year-first",
+    "https://www.cbsnews.com/news/tiny-samoa-takes-big-leap-across-date-line",
+    "https://www.aljazeera.com/news/2011/12/30/pacific-islands-lose-a-day-in-dateline-warp",
+    "https://webspace.science.uu.nl/~gent0113/idl/idl_recent.htm",
+    "https://onemileatatime.com/news/samoa-american-samoa-new-year",
+    "https://monsoondiaries.com/2024/08/30/pago-pago/"
+   ],
+   "checks": [
+    "Every midnight in the video converted to New York time with the IANA time zone database (Dec 30, 2026): Kiritimati Thu 5 AM, Auckland and Samoa 6 AM, Sydney 8 AM, Tokyo and Seoul 10 AM, Beijing, Manila and Singapore 11 AM, India 1:30 PM, Dubai 3 PM, Istanbul and Nairobi 4 PM, Cairo and Johannesburg 5 PM, Paris, Berlin and Lagos 6 PM, London 7 PM, Sao Paulo 10 PM, New York midnight, Los Angeles Fri 3 AM, American Samoa and Niue Fri 6 AM",
+    "Same times in the table of 9io.ai (read Dec 30). The timeanddate page opened as an old stored copy with old times for Samoa and Brazil; its current text in the search results (Dec 30) confirms Kiritimati first at 10:00 UTC and American Samoa and Niue last at 11:00 UTC on January 1",
+    "25 hours from the first to the last people: 10:00 UTC Dec 31 to 11:00 UTC Jan 1, IANA database, timeanddate. Baker and Howland are one hour later but nobody lives there, so the video says 'the last people'",
+    "Samoa and American Samoa are 24 hours apart: IANA database, 9io.ai, One Mile at a Time (Jan 16, 2025)",
+    "About 80 miles: 77 miles between Apia and Pago Pago, our own measurement from coordinates; 9io.ai says about 120 km. The airports are 93 miles apart (One Mile at a Time)",
+    "Flight of less than an hour: about 35 minutes (Monsoon Diaries, Aug 2024), 45 minutes in the timetable (One Mile at a Time, Jan 2025). Not checked whether seats or flights are available this New Year, the video says 'could'",
+    "Samoa skipped Friday, December 30, 2011, going from the 29th to the 31st: CBS News, Al Jazeera (Dec 30, 2011), Utrecht University",
+    "Reason, a calendar matching Australia and New Zealand: CBS News, Utrecht University",
+    "Photo: eastern coast of Upolu, Samoa, May 2012, from its Wikimedia Commons page"
+   ],
+   "long": false,
+   "at": [
+    -157.4,
+    1.87
+   ],
+   "place": "Kiritimati, Kiribati",
+   "topic": "World",
+   "stories": [],
+   "state": "posted",
+   "video": "Iw3dTo6zBSw",
+   "when": 1798668000.0,
+   "sent_at": 1798668000.0,
+   "pic": "p/2026-12-30-midnight-around-the-world.jpg",
+   "fb": {
+    "link": ""
+   }
+  },
+  {
    "id": "2026-12-30-la-flood-risk-4-of-4",
    "title": "LA Flood Risk Hits 4 of 4 for New Year's Day: How Bad Is That?",
    "description": "Forecasters put the Los Angeles area at level 4 of 4, the highest US flood risk, for Friday, January 1. Most areas could get 5 to 9 inches of rain by the end of Friday, and about 200 homes near burned hills are being ordered to leave. The worst is expected from Thursday night through Friday evening. Forecasts can change: find official warnings at weather.gov.\n\nSources: National Weather Service, NOAA Weather Prediction Center, AP, CNN, ABC7, The Weather Channel, LA Fire Department, CAL FIRE. Facts as of Wednesday, December 30, 2026, about noon Eastern.\nPictures:\nSatellite image of 2026-12-29: NASA Worldview, https://worldview.earthdata.nasa.gov\n\"San Gabriel Mtns & Los Angeles Skyline (3699427354)\" by Pacific Southwest Region 5, Public domain, https://commons.wikimedia.org/wiki/File:San_Gabriel_Mtns_%26_Los_Angeles_Skyline_(3699427354).jpg\n\"Humbug\" by Inciweb, Public domain, https://commons.wikimedia.org/wiki/File:Humbug.jpg\nOur own map graphics. Narrated with an AI voice.\n\n#losangeles #california #weather",
@@ -449,9 +490,14 @@
   "subs": 26,
   "videos": [
    {
+    "id": "Iw3dTo6zBSw",
+    "views": 0,
+    "likes": 0
+   },
+   {
     "id": "NvZZK7Zc1IA",
-    "views": 746,
-    "likes": 23
+    "views": 764,
+    "likes": 24
    },
    {
     "id": "mLsTsiCaI44",
@@ -465,7 +511,7 @@
    },
    {
     "id": "MRLp8OyTOqc",
-    "views": 1157,
+    "views": 1158,
     "likes": 17
    },
    {
@@ -475,12 +521,12 @@
    },
    {
     "id": "eRTZLdKXsx4",
-    "views": 1233,
+    "views": 1234,
     "likes": 16
    },
    {
     "id": "JRuWzzFEDYo",
-    "views": 1436,
+    "views": 1437,
     "likes": 40
    }
   ]
