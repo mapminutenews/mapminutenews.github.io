@@ -1,6 +1,51 @@
 {
  "items": [
   {
+   "id": "2026-12-29-california-storm-city-by-city",
+   "title": "California Storm, City by City: When Does It Hit YOUR City?",
+   "description": "A long run of Pacific storms is bringing heavy rain and mountain snow to California through Saturday, with 3 to 8 inches of rain forecast for the Los Angeles coast and valleys. The Bay Area is first on Tuesday night, Lake Tahoe faces its worst snow on Wednesday, and Southern California peaks from New Year's Eve into New Year's Day. Downtown Los Angeles canceled its New Year's Eve party at Grand Park, while the Rose Parade was still on as of Tuesday afternoon. Forecasts can change: find official warnings at weather.gov.\n\nSources: National Weather Service (San Francisco, San Diego, Los Angeles, Reno), AP, ABC7, NBC Bay Area, MyNewsLA, Patch, Noozhawk, Fox Weather, The Watchers. Facts as of Tuesday, December 29, 2026, about 7 PM Eastern.\nOur own map graphics. Narrated with an AI voice.\n\n#california #weather #atmosphericriver",
+   "sources": [
+    "https://forecast.weather.gov/product.php?site=sgx&issuedby=SGX&product=AFD",
+    "https://forecast.weather.gov/product.php?format=CI&glossary=1&issuedby=MTR&product=AFD&site=MTR&version=1",
+    "https://www.nbcbayarea.com/news/local/bay-area-storm-flood-warning-tuesday-wednesday/4196695/",
+    "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/",
+    "https://mynewsla.com/weather/2026/12/29/powerful-storms-threaten-southland-with-flooding-damaging-winds-4/",
+    "https://patch.com/california/los-angeles/powerful-storm-cancels-las-new-years-eve-celebration-threatens-rose-parade",
+    "https://www.noozhawk.com/atmospheric-river-storm-santa-barbara-county-new-years/",
+    "https://www.foxweather.com/weather-news/atmospheric-rivers-slam-california-relentless-downpours-mountain-snow",
+    "https://watchers.news/2026/12/29/sierra-nevada-blizzard-warning/",
+    "https://www.powder.com/news/life-threatening-blizzard-california-mountains"
+   ],
+   "checks": [
+    "Los Angeles 3 to 8 inches on the coast and in valleys, 8 to 16 in foothills and mountains: National Weather Service via MyNewsLA (Dec 29, 3:55 PM PT) and Patch (Dec 29, 12:51 PM PT); CBS Los Angeles, Fox 11 and The Weather Channel read in search results",
+    "Los Angeles peak late New Year's Eve through the evening of New Year's Day: National Weather Service via MyNewsLA and Patch (Dec 29), ABC7 (Dec 29)",
+    "Atmospheric river aimed at California: National Weather Service, Fox Weather (Dec 29, 3:27 PM ET); AP read in search results. The arrow is only the general direction",
+    "Bay Area: heavy rain Tuesday night, 2 to 4 inches by early Thursday, locally more in the mountains, flash flooding possible: National Weather Service San Francisco (Dec 29, 3:47 AM PT), NBC Bay Area (Dec 29)",
+    "Lake Tahoe: up to 10 feet of snow on the highest peaks, blizzard warning until Saturday 4 AM: National Weather Service Reno via The Watchers (Dec 29; 10 to 11 feet on the crest); San Francisco Chronicle (Dec 28, 4:17 PM PT) read in search results",
+    "Tahoe worst on Wednesday: Powder (Dec 29, 12:28 PM ET); San Francisco Chronicle read in search results; heaviest snow Tuesday evening through Wednesday night: The Watchers",
+    "Santa Barbara flood watch from Wednesday morning, highest flood concern Thursday night into Friday: National Weather Service via Noozhawk (Dec 28, 5:26 PM PT); Santa Barbara Independent read in search results",
+    "New Year's Eve party at Grand Park in downtown Los Angeles canceled: ABC7, MyNewsLA, Patch (Dec 29); AP and NBC Los Angeles read in search results",
+    "Rose Parade in Pasadena on Friday still on, rain or shine: ABC7 and Patch (Dec 29, afternoon)",
+    "San Diego: about 4 inches in the south and 5 to 5.5 in the north of the county, heaviest Friday into Friday evening: National Weather Service San Diego (Dec 29, 11:28 AM PT)"
+   ],
+   "long": false,
+   "at": [
+    -118.24,
+    34.05
+   ],
+   "place": "California, United States",
+   "topic": "Weather and disasters",
+   "stories": [],
+   "state": "posted",
+   "video": "vdB_uv9LRVU",
+   "when": 1798592400.0,
+   "sent_at": 1798592400.0,
+   "pic": "p/2026-12-29-california-storm-city-by-city.jpg",
+   "fb": {
+    "link": ""
+   }
+  },
+  {
    "id": "2026-12-29-india-rapid-chess-title",
    "title": "20-Year-Old From India Takes Magnus Carlsen's Rapid Chess Title",
    "description": "Pranav Venkatesh, a 20-year-old from India, won the World Rapid Chess Championship in Istanbul on Monday with 10 points from 13 rounds, half a point ahead of defending champion Magnus Carlsen of Norway. He started the tournament as the 45th seed, did not lose a game, and is the first Indian to win the open title since Viswanathan Anand in 2017. The two did not play each other in Istanbul: Pranav won his last game while Carlsen drew his. China's Lei Tingjie won the women's title.\n\nSources: ChessBase, ChessBase India, Chess.com, World Chess, IANS, Qatar Tribune, Le360, News.az citing Reuters (Monday, December 28 and Tuesday, December 29). Facts as of Tuesday, December 29, 2026, 4 PM Eastern.\nOur own map graphics. Narrated with an AI voice.\n\n#chess #india #magnuscarlsen",
@@ -291,17 +336,22 @@
  },
  "stats": {
   "views": 2555,
-  "subs": 10,
+  "subs": 11,
   "videos": [
    {
+    "id": "vdB_uv9LRVU",
+    "views": 0,
+    "likes": 0
+   },
+   {
     "id": "MRLp8OyTOqc",
-    "views": 284,
+    "views": 303,
     "likes": 8
    },
    {
     "id": "On3KwfZWj3A",
-    "views": 335,
-    "likes": 4
+    "views": 349,
+    "likes": 5
    },
    {
     "id": "eRTZLdKXsx4",
