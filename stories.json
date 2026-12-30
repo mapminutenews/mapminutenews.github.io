@@ -1,6 +1,49 @@
 {
  "items": [
   {
+   "id": "2026-12-30-la-flood-risk-4-of-4",
+   "title": "LA Flood Risk Hits 4 of 4 for New Year's Day: How Bad Is That?",
+   "description": "Forecasters put the Los Angeles area at level 4 of 4, the highest US flood risk, for Friday, January 1. Most areas could get 5 to 9 inches of rain by the end of Friday, and about 200 homes near burned hills are being ordered to leave. The worst is expected from Thursday night through Friday evening. Forecasts can change: find official warnings at weather.gov.\n\nSources: National Weather Service, NOAA Weather Prediction Center, AP, CNN, ABC7, The Weather Channel, LA Fire Department, CAL FIRE. Facts as of Wednesday, December 30, 2026, about noon Eastern.\nPictures:\nSatellite image of 2026-12-29: NASA Worldview, https://worldview.earthdata.nasa.gov\n\"San Gabriel Mtns & Los Angeles Skyline (3699427354)\" by Pacific Southwest Region 5, Public domain, https://commons.wikimedia.org/wiki/File:San_Gabriel_Mtns_%26_Los_Angeles_Skyline_(3699427354).jpg\n\"Humbug\" by Inciweb, Public domain, https://commons.wikimedia.org/wiki/File:Humbug.jpg\nOur own map graphics. Narrated with an AI voice.\n\n#losangeles #california #weather",
+   "sources": [
+    "https://localnews8.com/news/national-world/cnn-national/2026/12/30/evacuations-ordered-as-potent-storm-pummels-california/",
+    "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/",
+    "https://weather.com/2026/12/30/forecast/regional/wet-new-year-california-pacific-storms-sierra-snow",
+    "https://watchers.news/2026/12/30/california-atmospheric-river-flooding/",
+    "https://www.aol.com/articles/massive-storm-moves-california-blizzard-030421000.html",
+    "https://www.wpc.ncep.noaa.gov/qpf/eroclimo/EROclimowebdata/HighRiskStatisticsv4.0Outreach.pdf",
+    "https://weather.gov/riw/burn_scar_flooding",
+    "https://forecast.weather.gov/product.php?site=LOX&issuedby=LOX&product=AFD"
+   ],
+   "checks": [
+    "Level 4 of 4 for the Los Angeles area on Friday, January 1: NOAA Weather Prediction Center via The Watchers (outlook updated Dec 30, 07:49 UTC), The Weather Channel (Dec 30, 6:15 AM ET), CNN via Local News 8 (Dec 30, 15:54 UTC); ABC7 (Dec 30, 16:49 UTC) read in search results",
+    "Level 4 on about 4 percent of days, 80 percent of US flood damage and 36 percent of flood deaths on those days, 2010 to 2022: NOAA Weather Prediction Center, High Risk Statistics version 4",
+    "5 to 9 inches in most areas through Friday: National Weather Service via AP on AOL (Dec 30, 16:24 UTC). The Los Angeles weather office said 3 to 8 inches for coasts and valleys on Tuesday, 2:51 PM PT",
+    "Downtown Los Angeles normally gets 14.25 inches a year (1991 to 2020): National Weather Service figure via NBC Los Angeles and LA Almanac, read in search results",
+    "Palisades, Eaton, Hurst and Sunset fires, January 2025: CAL FIRE and Wikipedia, read in search results. Pin of Palisades from CAL FIRE, Hurst from Wikipedia; Sunset (Hollywood Hills) and Eaton (above Altadena) are approximate places from general knowledge",
+    "Burned soil can be as water repellent as pavement; what a debris flow carries: National Weather Service Riverton",
+    "Evacuation warnings for the Palisades, Hurst and Sunset burn areas from Wednesday 6 PM Pacific to at least Saturday 8 AM: LA Fire Department via ABC7 (Dec 29) and The Watchers (Dec 30)",
+    "About 200 homes ordered to leave: LA mayor via AP (200, Dec 30) and Yahoo News (about 200, Dec 30, 15:00 UTC); CBS Los Angeles says 217, read in search results",
+    "Worst from Thursday night through Friday evening: National Weather Service Los Angeles (Dec 29, 2:51 PM PT), AP (Dec 30)",
+    "Debris flow picture: Humbug Creek Road, Siskiyou County, Northern California, August 2022, from its Wikimedia Commons page"
+   ],
+   "long": false,
+   "at": [
+    -118.24,
+    34.05
+   ],
+   "place": "Los Angeles, United States",
+   "topic": "Weather and disasters",
+   "stories": [],
+   "state": "posted",
+   "video": "NvZZK7Zc1IA",
+   "when": 1798653600.0,
+   "sent_at": 1798653600.0,
+   "pic": "p/2026-12-30-la-flood-risk-4-of-4.jpg",
+   "fb": {
+    "link": ""
+   }
+  },
+  {
    "id": "2026-12-29-the-day",
    "title": "UN Meets on US Strikes in Cuba, Takes No Action | World News Dec 29",
    "description": "The UN Security Council held an emergency meeting on Tuesday about the US airstrikes on a shipyard in Havana, Cuba, and ended it without taking any action. Washington says Cuba's drones are a threat; Cuba says it has no such weapons and calls the attack illegal. Also in this video: several days of storms with rain, wind and feet of snow begin in California, and 20-year-old Pranav Venkatesh of India is the new world champion in rapid chess.\n\nChapters\n0:00 Today\n0:29 Cuba\n4:07 California\n7:14 Chess\n8:56 Next\n\nSources: AP (via PBS News and KSAT), NPR, Al Jazeera, ABC7 New York, CBS News, Axios, Yahoo News, Fox News, UPI, Simple Flying, Reuters, Cayman News Service, National Weather Service, The Weather Channel, Weatherboy, CBS Sacramento, NBC Bay Area, KTVU, ABC News, ABC7 Los Angeles, Fox Weather, iHeart, Noozhawk, ChessBase, Chess.com, IANS, ChessEver. Facts as of Tuesday evening, December 29, 2026, about 7:45 PM US Eastern time. Forecasts and flight rules can still change. Official US weather warnings: weather.gov\n\nOur own map graphics. Narrated with an AI voice.\n\n#worldnews #cuba #california #chess #news",
@@ -409,6 +452,11 @@
   "subs": 23,
   "videos": [
    {
+    "id": "NvZZK7Zc1IA",
+    "views": 0,
+    "likes": 0
+   },
+   {
     "id": "mLsTsiCaI44",
     "views": 9,
     "likes": 4
@@ -420,7 +468,7 @@
    },
    {
     "id": "MRLp8OyTOqc",
-    "views": 1130,
+    "views": 1111,
     "likes": 16
    },
    {
@@ -430,7 +478,7 @@
    },
    {
     "id": "eRTZLdKXsx4",
-    "views": 1232,
+    "views": 1233,
     "likes": 16
    },
    {
