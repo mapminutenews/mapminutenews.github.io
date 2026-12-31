@@ -597,17 +597,17 @@
   "videos": [
    {
     "id": "ob2Lof75l1A",
-    "views": 1,
-    "likes": 1
+    "views": 0,
+    "likes": 0
    },
    {
     "id": "IdrDpQlGCaU",
-    "views": 308,
+    "views": 322,
     "likes": 14
    },
    {
     "id": "Iw3dTo6zBSw",
-    "views": 285,
+    "views": 284,
     "likes": 6
    },
    {
@@ -622,8 +622,8 @@
    },
    {
     "id": "vdB_uv9LRVU",
-    "views": 2240,
-    "likes": 30
+    "views": 2279,
+    "likes": 31
    },
    {
     "id": "MRLp8OyTOqc",
@@ -642,7 +642,7 @@
    },
    {
     "id": "JRuWzzFEDYo",
-    "views": 1439,
+    "views": 1442,
     "likes": 40
    }
   ]
