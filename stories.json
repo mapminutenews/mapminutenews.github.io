@@ -1,6 +1,43 @@
 {
  "items": [
   {
+   "id": "2026-12-31-samoa-deleted-a-day",
+   "title": "This Country Deleted December 30",
+   "description": "In 2011, Samoa went straight from Thursday, December 29 to Saturday, December 31. The country of about 186,000 people jumped over the International Date Line to share its work days with Australia and New Zealand, and employers still had to pay workers for the Friday that never happened. American Samoa, about 80 miles away, stayed on the other side and is 24 hours behind, so it reaches 2027 a full day later.\n\nWhich day would YOU delete?\n\nSources: ABC News Australia, CBC, Fox News, timeanddate.com\nCharacters, 3D world and sounds are our own. Narrated with AI voices.",
+   "sources": [
+    "https://www.abc.net.au/news/2011-12-30/samoa-skips-friday-in-time-zone-change/3753350",
+    "https://www.cbc.ca/news/world/tginf-samoa-skips-a-day-to-cross-global-date-line-1.1023238",
+    "https://www.foxnews.com/science/samoa-and-tokelau-to-skip-december-30.amp",
+    "https://earthsky.org/human-world/friday-december-30-2011-struck-from-samoan-calendar/",
+    "https://www.timeanddate.com/time/dateline.html",
+    "https://newsinfo.inquirer.net/?p=120555"
+   ],
+   "checks": [
+    "Samoa skipped Friday, December 30, 2011 (ABC News Australia, CBC, EarthSky)",
+    "About 186,000 citizens (Fox News, EarthSky)",
+    "Employers had to pay for the missing Friday (ABC News Australia, CBC)",
+    "Reason: be in line with Australia and New Zealand, main trading partners (ABC News Australia, EarthSky)",
+    "American Samoa did not switch, about 125 km or 80 miles east (AP and New York Times via Inquirer)",
+    "Samoa is UTC+13, American Samoa UTC-11, so 24 hours apart and New Year a day apart (time.now, timeanddate.com)"
+   ],
+   "long": false,
+   "at": [
+    -171.77,
+    -13.83
+   ],
+   "place": "Apia, Samoa",
+   "topic": "World",
+   "stories": [],
+   "state": "posted",
+   "video": "fFgTAkm_JQQ",
+   "when": 1798740000.0,
+   "sent_at": 1798740000.0,
+   "pic": "p/2026-12-31-samoa-deleted-a-day.jpg",
+   "fb": {
+    "link": ""
+   }
+  },
+  {
    "id": "2026-12-30-the-day",
    "title": "First Weather Delay in Rose Parade History as Storm Nears LA | World News Dec 30",
    "description": "The Rose Parade in Pasadena, California, will not take place on New Year's Day, the first time weather has moved it to another day. Organizers hope for Saturday, January 2, while the Los Angeles area faces the highest US flood risk, 4 of 4, on Friday. Also in this video: Yemen's Houthis tell ships to avoid seven Saudi ports on the Red Sea, and why Samoa and American Samoa, about 80 miles apart, celebrate the new year a full day apart.\n\nChapters\n0:00 Today\n0:29 Storm\n3:55 Red Sea\n7:08 2027\n9:09 Next\n\nSources: AP (via KSL), Yahoo Sports, National Weather Service, NOAA Weather Prediction Center, CNN (via Local News 8), The Weather Channel, ABC7 Los Angeles, HNGN, Men's Journal, USA Today, Reuters (via Baird Maritime), Al Jazeera, Splash247, The Maritime Executive, Turkiye Today, US Energy Information Administration, UK House of Commons Library, Gulf News, The Circuitry, IANA time zone database, timeanddate.com, City of Sydney, CBS News, Utrecht University, One Mile at a Time. Facts as of Wednesday evening, December 30, 2026, about 7:45 PM US Eastern time. Forecasts can change: official US weather warnings are at weather.gov\n\nPictures:\n\"Snow on Southern Pacific Signal Bridge with Signals 1898 and 1900 in Donner Pass in March 1980 (32283533163)\" by Marty Bernard from U.S.A., Public domain, https://commons.wikimedia.org/wiki/File:Snow_on_Southern_Pacific_Signal_Bridge_with_Signals_1898_and_1900_in_Donner_Pass_in_March_1980_(32283533163).jpg\n\"Sydney new years 2008-9\" by Adam.J.W.C., CC BY 3.0, https://commons.wikimedia.org/wiki/File:Sydney_new_years_2008-9.JPG (license https://creativecommons.org/licenses/by/3.0, cropped)\nSatellite image of 2026-12-29: NASA Worldview, https://worldview.earthdata.nasa.gov\n\"Humbug\" by Inciweb, Public domain, https://commons.wikimedia.org/wiki/File:Humbug.jpg\n\"Jeddah Islamic Port\" by Meshari Alawfi, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Jeddah_Islamic_Port.jpg (license https://creativecommons.org/licenses/by/4.0, cropped)\nSatellite map: NASA Blue Marble. Terrain: Mapzen Terrain Tiles, with data courtesy of the U.S. Geological Survey, NOAA, Copernicus and others, https://github.com/tilezen/joerd/blob/master/docs/attribution.md\nWeather animation: forecast of NOAA's GFS model, run of December 30, 18:00 UTC. A forecast can change.\nFlash flood risk areas: NOAA Weather Prediction Center\n\nOur own map graphics. Narrated with an AI voice.\n\n#worldnews #roseparade #california #redsea #newyear",
@@ -599,6 +636,11 @@
   "subs": 29,
   "videos": [
    {
+    "id": "fFgTAkm_JQQ",
+    "views": 0,
+    "likes": 0
+   },
+   {
     "id": "ob2Lof75l1A",
     "views": 3,
     "likes": 1
@@ -611,11 +653,11 @@
    {
     "id": "Iw3dTo6zBSw",
     "views": 337,
-    "likes": 6
+    "likes": 7
    },
    {
     "id": "NvZZK7Zc1IA",
-    "views": 1853,
+    "views": 1860,
     "likes": 36
    },
    {
