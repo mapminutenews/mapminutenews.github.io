@@ -1,6 +1,47 @@
 {
  "items": [
   {
+   "id": "2026-12-31-storm-peak-by-county",
+   "title": "When Does the Storm Peak in YOUR County?",
+   "description": "The worst of Southern California's New Year's storm is forecast from late Thursday night into Friday afternoon in Los Angeles County, and by about 6 AM Friday heavier rain should spread across San Diego County. The flash flood risk from Ventura to San Diego is at level 4 of 4, the highest, from 4 AM Friday to 4 AM Saturday. In Orange County and the Inland Empire the rain is expected to pick up again after midnight, and rivers in Ventura County should peak around 8 AM Friday. Forecasts can change: find official warnings at weather.gov.\n\nSources: National Weather Service (Los Angeles, San Diego), NOAA Weather Prediction Center, ABC7, CBS Los Angeles, Patch, AP. Facts as of Thursday, December 31, 2026, about 1 PM Pacific.\nWeather animation: forecast of NOAA's GFS model, run of December 31, 12:00 UTC. A forecast can change.\nFlash flood risk areas: NOAA Weather Prediction Center\nSatellite map: NASA Blue Marble. Terrain: Mapzen Terrain Tiles, with data courtesy of the U.S. Geological Survey, NOAA, Copernicus and others, https://github.com/tilezen/joerd/blob/master/docs/attribution.md\nOur own map graphics. Narrated with an AI voice.\n\n#california #weather #losangeles",
+   "sources": [
+    "https://forecast.weather.gov/product.php?site=lox&issuedby=LOX&product=AFD",
+    "https://forecast.weather.gov/product.php?site=sgx&issuedby=SGX&product=AFD",
+    "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/entry/20209521/",
+    "https://www.cbsnews.com/losangeles/news/strong-storm-southern-california-peak-rain-new-years-day/",
+    "https://patch.com/california/san-diego/worst-socal-storm-hits-tonight-county-county-guide-flooding-evacs-closures",
+    "https://www.pbs.org/newshour/nation/massive-winter-storm-drenches-southern-california-while-blizzard-conditions-hit-the-mountains",
+    "https://kfiam640.iheart.com/content/2026-12-31-la-steps-up-storm-response-as-forecasters-warn-of-life-threatening-flooding/"
+   ],
+   "checks": [
+    "Peak in Los Angeles from late Thursday night into Friday afternoon: National Weather Service Los Angeles (Dec 31, 9:57 AM PT), CBS Los Angeles (Dec 31, 7:48 AM PT), Patch (Dec 31, 12:45 PM PT); ABC7 (Dec 31, 12:48 PM PT) read in search results",
+    "2 inches an hour possible, above all on coastal slopes: National Weather Service Los Angeles (Dec 31, 9:57 AM PT), City News Service via KFI (Dec 31)",
+    "Orange County and Inland Empire, rain increases again after about midnight (08Z): National Weather Service San Diego (Dec 31, 11:34 AM PT); Patch says heaviest in Orange County late Thursday night into Friday",
+    "San Diego County, more widespread and heavier rain by about 6 AM Friday (14Z): National Weather Service San Diego (Dec 31, 11:34 AM PT)",
+    "Rivers peak around 8 AM Friday in Ventura County and a little later in Los Angeles County: National Weather Service Los Angeles (Dec 31, 9:57 AM PT)",
+    "Narrow bands on Friday afternoon could bring 1 inch in 20 minutes: National Weather Service San Diego (Dec 31, 11:34 AM PT), for its own area (Orange County, Inland Empire, San Diego)",
+    "Flash flood risk level 4 of 4, Friday 4 AM to Saturday 4 AM: NOAA Weather Prediction Center (issued Dec 31, 19:21 UTC). The pins of Ventura, Los Angeles, Santa Ana, Riverside and San Diego were computed to be inside the official high risk area",
+    "Pins at Ventura, Los Angeles, Santa Ana (for Orange County), Riverside (for the Inland Empire) and San Diego, from general coordinates, checked on the stills",
+    "No deaths, damage or evacuation numbers are stated in the video"
+   ],
+   "long": false,
+   "at": [
+    -118.24,
+    34.05
+   ],
+   "place": "Los Angeles, United States",
+   "topic": "Weather and disasters",
+   "stories": [],
+   "state": "posted",
+   "video": "QQhVd-_lG6Y",
+   "when": 1798754982.7532778,
+   "sent_at": 1798754982.7532778,
+   "pic": "p/2026-12-31-storm-peak-by-county.jpg",
+   "fb": {
+    "link": ""
+   }
+  },
+  {
    "id": "2026-12-31-new-travel-fees-2027",
    "title": "$58 to Enter Mexico: 3 Trips Cost More in 2027",
    "description": "From January 1, 2027, Mexico's entry fee for foreign visitors rises from 983 to 1,158 pesos, about 58 US dollars a person. It is usually built into the plane ticket, and people who cross by land for 7 days or less don't pay it. Amsterdam's tourist tax goes from 12.5 to 16 percent of the room price before VAT, also for nights that were booked earlier, and Egypt's single-entry visa is due to rise from 30 to 33 dollars. Rules can differ by nationality, so check the official site of the country before you go.\n\nSources: USA Today, Mexico's Official Gazette (via VisasNews), Gringo Gazette, City of Amsterdam, NL Times, Traveltourister, Amsterdam Explorer, Egypt Independent, VisasNews. Facts as of Thursday, December 31, 2026, about noon Eastern.\nPictures:\n\"Cancun Strand Luftbild (22143397586)\" by dronepicr, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cancun_Strand_Luftbild_(22143397586).jpg (license https://creativecommons.org/licenses/by/2.0, cropped)\n\"Amsterdam Canal Houses at Night (52555856777)\" by Nan Palmero from San Antonio, TX, USA, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Amsterdam_Canal_Houses_at_Night_(52555856777).jpg (license https://creativecommons.org/licenses/by/2.0, cropped)\nSatellite map: NASA Blue Marble.\nOur own map graphics. Narrated with an AI voice.\n\n#travel #mexico #amsterdam",
@@ -38,7 +79,7 @@
    "sent_at": 1798754400.0,
    "pic": "p/2026-12-31-new-travel-fees-2027.jpg",
    "fb": {
-    "link": ""
+    "link": "https://www.facebook.com/reel/1402462688530940/"
    }
   },
   {
@@ -679,8 +720,8 @@
   "videos": [
    {
     "id": "r00DjfZqYFY",
-    "views": 0,
-    "likes": 0
+    "views": 8,
+    "likes": 3
    },
    {
     "id": "fFgTAkm_JQQ",
