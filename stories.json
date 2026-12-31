@@ -597,140 +597,126 @@
   ]
  },
  "trends": {
-  "updated_at": 1798748995,
+  "updated_at": 1798759791,
   "stories": [
    {
-    "topic": "New on the California storm: the heavy rain has now reached Southern California, with flooded streets, road closures and flash flood warnings, and the peak is still to come",
-    "where": "Los Angeles and Southern California, United States",
-    "strength": "peak",
-    "outlets": [
-     "AP",
-     "CNN",
-     "NBC Los Angeles",
-     "ABC7 Los Angeles",
-     "KTLA",
-     "The Spokesman-Review"
-    ],
-    "why": "The storm is now over the city: streets in North Hollywood are under water, evacuation orders cover about 409 properties (Los Angeles Times, cited by Patch), and the weather service expects the peak from tonight through at least Friday afternoon.",
-    "until": 1798848000,
-    "source": "https://www.spokesman.com/stories/2026/dec/31/dangerous-storm-arrives-in-socal-triggering-road-c/"
-   },
-   {
-    "topic": "New: the US puts a 15% tariff on refined copper from tomorrow, and copper prices jump",
-    "where": "United States, Chile, Peru, Canada, DR Congo",
+    "topic": "New on Storm Eric: Normandy and the region around Nantes stop their regional trains for all of New Year's Day, and a snow warning covers London",
+    "where": "France, United Kingdom",
     "strength": "rising",
     "outlets": [
-     "Reuters",
-     "AP (via ABC News)",
+     "Sortir a Paris",
+     "Travelling for Business",
+     "Travel And Tour World",
+     "Newbury Today"
+    ],
+    "why": "It arrives on the day many people travel home: Meteo-France has more than 50 departments on orange alert for wind or for rain and flooding, according to Sortir a Paris.",
+    "until": 1798837200,
+    "source": "https://www.sortiraparis.com/en/news/in-paris/articles/362686-storm-eric-in-ile-de-france-rer-and-transilien-service-forecasts-for-january-1"
+   },
+   {
+    "topic": "New on the California storm: more evacuation orders before the peak tonight, now also in Orange County",
+    "where": "Southern California, United States",
+    "strength": "peak",
+    "outlets": [
+     "CNN",
+     "AP (via PBS)",
+     "USA Today (via Yahoo)",
+     "NPR",
+     "Patch"
+    ],
+    "why": "CNN runs live updates on it: the heaviest rain and strongest wind are expected from late tonight into Friday, and more than 200 properties in the city of Los Angeles are under evacuation orders.",
+    "until": 1798891200,
+    "source": "https://www.pbs.org/newshour/nation/massive-winter-storm-drenches-southern-california-while-blizzard-conditions-hit-the-mountains"
+   },
+   {
+    "topic": "New: the US bans sending money to Somalia, a country where money from abroad equals almost a quarter of the economy",
+    "where": "Somalia, United States",
+    "strength": "rising",
+    "outlets": [
+     "Al Jazeera",
+     "CBS News",
+     "NBC News",
+     "TRT Afrika"
+    ],
+    "why": "Trump signed the order on Wednesday evening, and it stops people in the US from sending money to relatives there for food and medicine.",
+    "until": 1798956000,
+    "source": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us"
+   },
+   {
+    "topic": "New on the Kashmir avalanche: a boy is pulled out of the snow alive, while the search for 25 missing people had to pause",
+    "where": "Gurez Valley, Indian-administered Kashmir",
+    "strength": "peak",
+    "outlets": [
+     "NPR",
+     "Al Jazeera",
+     "The Tribune (India)",
+     "India TV",
+     "Kashmir Life"
+    ],
+    "why": "A whole mountain village was buried in the heaviest snowfall in decades, and one child survived.",
+    "until": 1798869600,
+    "source": "https://www.tribuneindia.com/news/j-k/gurez-avalanche-buried-under-snow-for-4-days-kashmir-boy-pulled-out-alive-in-miraculous-rescue/"
+   },
+   {
+    "topic": "New: 22 ships hit in the Strait of Hormuz in December, and oil ends the year about 6 to 7% higher in one day",
+    "where": "Strait of Hormuz, Iran",
+    "strength": "rising",
+    "outlets": [
+     "Al Jazeera",
+     "UPI",
+     "Forbes",
+     "The Defense Post"
+    ],
+    "why": "Al Jazeera leads with it, and Trump told Axios today that he has not decided on new strikes against Iran.",
+    "until": 1798869600,
+    "source": "https://thedefensepost.com/2026/12/31/hormuz-ships-struck-december/"
+   },
+   {
+    "topic": "The US puts a 15% tariff on refined copper from midnight Eastern time, 30% a year later",
+    "where": "United States, Chile, Canada, Peru, DR Congo",
+    "strength": "peak",
+    "outlets": [
      "CNBC",
-     "Global News",
+     "CBC",
+     "Reuters (via Investing.com)",
      "RTE"
     ],
-    "why": "The White House announced it late on Wednesday, only about a day before it starts, and copper is in wires, phones, cars and houses almost everywhere.",
+    "why": "Copper is in wires, phones, cars and houses, and US copper prices jumped the most since July 2025.",
     "until": 1798912800,
     "source": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
    },
    {
-    "topic": "Storm Eric reaches Britain and France tonight: snow warning for much of southern England and South Wales, trains to stop in part of western France",
-    "where": "United Kingdom, France",
-    "strength": "rising",
-    "outlets": [
-     "Netweather",
-     "Brit Brief",
-     "The Express Gazette",
-     "Travel Tourister"
-    ],
-    "why": "It hits on New Year's Day, when many people travel home, and the snow warning now covers parts of London and the southeast, according to one report.",
-    "until": 1798815600,
-    "source": "https://www.netweather.tv/weather-forecasts/news/13708-meteo-france-names-storm-eric-a-new-years-day-low-which-might-bring-snow-to-southern-britain"
-   },
-   {
-    "topic": "New: Iran says it is \"ready for war\" after reports that Trump is weighing new strikes, and oil is up nearly 7%",
-    "where": "Iran, Strait of Hormuz, United States",
-    "strength": "rising",
-    "outlets": [
-     "Reuters",
-     "AP",
-     "Fox News",
-     "CBC",
-     "ABC News Australia"
-    ],
-    "why": "Outlets from different sides and countries lead with it: Trump met his security team on Wednesday, US reports say no final decision has been made, and Iran's foreign minister answered today.",
-    "until": 1798826400,
-    "source": "https://cbc.ca/news/world/iran-war-trump-strikes-9.7477890"
-   },
-   {
-    "topic": "Avalanche in Kashmir: dozens killed in a mountain village, but officials give very different numbers, from 31 to 65",
-    "where": "Gurez Valley, Indian-administered Kashmir",
-    "strength": "peak",
-    "outlets": [
-     "CNN",
-     "CBS News (seen in the last run)",
-     "AP (seen in the last run)",
-     "UNI"
-    ],
-    "why": "The search goes on in the heaviest snowfall in decades, and one child was found alive, police say.",
-    "until": 1798848000,
-    "source": "https://www.cnn.com/2026/12/31/asia/indian-kashmir-avalanche-snow-incident-intl"
-   },
-   {
-    "topic": "New: a drone hits a hotel in eastern Sudan and kills an Al Jazeera cameraman; Sudan says the drone came from Ethiopia",
-    "where": "Gedaref, Sudan, near the border with Ethiopia",
-    "strength": "rising",
-    "outlets": [
-     "AP",
-     "BBC",
-     "Al Jazeera"
-    ],
-    "why": "It comes one day after Ethiopia accused Sudan's army of deadly shelling in the border town of Metema, which Sudan denies, so the tension between the two countries is growing.",
-    "until": 1798869600,
-    "source": "https://whav.net/2026/12/31/dec-31-national-world-news-summary/"
-   },
-   {
-    "topic": "New on the truce: Russia and Ukraine accuse each other of breaking the 2-day New Year ceasefire, after a swap of 700 prisoners",
-    "where": "Ukraine, Russia",
-    "strength": "peak",
-    "outlets": [
-     "AP",
-     "Al Jazeera"
-    ],
-    "why": "It is a rare pause in the war over the holiday, and now both sides say the other one is not keeping it.",
-    "until": 1798837200,
-    "source": "https://www.aljazeera.com/"
-   },
-   {
-    "topic": "SPORTS: The Rose Bowl game is still on for Friday in the middle of the storm, while the parade was moved for the first time because of weather",
+    "topic": "SPORTS: The Rose Bowl is still on for Friday although the storm peaks over Pasadena that day",
     "where": "Pasadena, California, United States",
     "strength": "rising",
     "outlets": [
-     "CBS Sports",
-     "Fox Weather",
      "Yahoo Sports",
+     "Sports Illustrated",
      "FootballScoop"
     ],
-    "why": "Texas and Wake Forest are due to play a national playoff quarterfinal at 7 PM US Central on Friday under a flood watch, and organizers say the parade decision does not change the game.",
+    "why": "The parade was moved by weather for the first time in its history, but organizers say Texas and Wake Forest will play as scheduled \"at this time\", at 7 PM US Central on Friday.",
     "until": 1798844400,
-    "source": "https://www.cbssports.com/college-football/news/rose-bowl-2027-weather-forecast-rain-texas-wake-forest/"
+    "source": "https://www.footballscoop.com/2026/12/31/rose-parade-postponed-first-time-ever-rose-bowl-still-on"
    }
   ]
  },
  "stats": {
   "views": 10142,
-  "subs": 30,
+  "subs": 32,
   "videos": [
    {
     "id": "QQhVd-_lG6Y",
-    "views": 410,
-    "likes": 9
+    "views": 443,
+    "likes": 10
    },
    {
     "id": "r00DjfZqYFY",
-    "views": 288,
+    "views": 297,
     "likes": 3
    },
    {
     "id": "fFgTAkm_JQQ",
-    "views": 835,
+    "views": 931,
     "likes": 11
    },
    {
