@@ -1,6 +1,47 @@
 {
  "items": [
   {
+   "id": "2026-12-31-new-travel-fees-2027",
+   "title": "$58 to Enter Mexico: 3 Trips Cost More in 2027",
+   "description": "From January 1, 2027, Mexico's entry fee for foreign visitors rises from 983 to 1,158 pesos, about 58 US dollars a person. It is usually built into the plane ticket, and people who cross by land for 7 days or less don't pay it. Amsterdam's tourist tax goes from 12.5 to 16 percent of the room price before VAT, also for nights that were booked earlier, and Egypt's single-entry visa is due to rise from 30 to 33 dollars. Rules can differ by nationality, so check the official site of the country before you go.\n\nSources: USA Today, Mexico's Official Gazette (via VisasNews), Gringo Gazette, City of Amsterdam, NL Times, Traveltourister, Amsterdam Explorer, Egypt Independent, VisasNews. Facts as of Thursday, December 31, 2026, about noon Eastern.\nPictures:\n\"Cancun Strand Luftbild (22143397586)\" by dronepicr, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cancun_Strand_Luftbild_(22143397586).jpg (license https://creativecommons.org/licenses/by/2.0, cropped)\n\"Amsterdam Canal Houses at Night (52555856777)\" by Nan Palmero from San Antonio, TX, USA, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Amsterdam_Canal_Houses_at_Night_(52555856777).jpg (license https://creativecommons.org/licenses/by/2.0, cropped)\nSatellite map: NASA Blue Marble.\nOur own map graphics. Narrated with an AI voice.\n\n#travel #mexico #amsterdam",
+   "sources": [
+    "https://travel.yahoo.com/news/articles/mexico-vacations-cost-more-2027-080045948.html",
+    "https://visasnews.com/en/mexico-to-raise-visa-fees-and-tourist-entry-tax-on-january-1-2027/",
+    "https://gringogazette.com/mexico-entry-fee-rises-to-1158-pesos-on-jan-1/",
+    "https://www.amsterdam.nl/en/municipal-taxes/tourist-tax/",
+    "https://www.traveltourister.com/news/amsterdam-tourist-tax-2027-16-percent-january-1-hotel-room-price-before-vat-existing-bookings-stay-date-cruise-day-tax-15-euro-guide/",
+    "https://amsterdam-explorer.com/tourist-tax/",
+    "https://www.egyptindependent.com/egypt-to-impose-us-15-visa-fee-starting-january-2027/",
+    "https://visasnews.com/en/egypt-visa-fee-to-rise-to-33-on-january-1-2027/"
+   ],
+   "checks": [
+    "Mexico entry fee 983 to 1,158 pesos, about $58, from January 1: USA Today on Yahoo (Dec 31, 8:00 UTC), VisasNews citing the Official Gazette of Nov 13 (stored copy read Dec 31), Gringo Gazette (about Dec 26)",
+    "Usually included in the plane ticket: USA Today (Dec 31), VisasNews, Gringo Gazette",
+    "By land for 7 days or less no fee: USA Today (Dec 31), Gringo Gazette. Not everyone pays: residents and children under 2 are among the exceptions (USA Today)",
+    "Amsterdam tourist tax 12.5 to 16 percent of the overnight price excluding VAT: City of Amsterdam (official rate page, opened Dec 31); NL Times (Nov 12, read in search results)",
+    "200 euro room before VAT: 25 to 32 euros, 7 more a night: own arithmetic, same example at Traveltourister (Dec 30)",
+    "The night of the stay counts, not the booking date: Traveltourister (Dec 30), Amsterdam Explorer (checked Dec 3). The city's page does not say this",
+    "Egypt single-entry visa $30 to $33: VisasNews (Sep 24) citing the travel agents' circular on a Cabinet decision; Egypt Independent (Aug 31) confirms the $15 fee inside the visa from January 1, which was $12 before (VisasNews). The e-visa portal price was not published, so the video says 'is set to'",
+    "Pins from general coordinates checked on the stills: Cancun, Tijuana, Ciudad Juarez, Amsterdam, Cairo, Mexico City"
+   ],
+   "long": false,
+   "at": [
+    -99.13,
+    19.43
+   ],
+   "place": "Mexico City, Mexico",
+   "topic": "Money and travel",
+   "stories": [],
+   "state": "posted",
+   "video": "r00DjfZqYFY",
+   "when": 1798754400.0,
+   "sent_at": 1798754400.0,
+   "pic": "p/2026-12-31-new-travel-fees-2027.jpg",
+   "fb": {
+    "link": ""
+   }
+  },
+  {
    "id": "2026-12-31-samoa-deleted-a-day",
    "title": "This Country Deleted December 30",
    "description": "In 2011, Samoa went straight from Thursday, December 29 to Saturday, December 31. The country of about 186,000 people jumped over the International Date Line to share its work days with Australia and New Zealand, and employers still had to pay workers for the Friday that never happened. American Samoa, about 80 miles away, stayed on the other side and is 24 hours behind, so it reaches 2027 a full day later.\n\nWhich day would YOU delete?\n\nSources: ABC News Australia, CBC, Fox News, timeanddate.com\nCharacters, 3D world and sounds are our own. Narrated with AI voices.",
@@ -637,6 +678,11 @@
   "subs": 29,
   "videos": [
    {
+    "id": "r00DjfZqYFY",
+    "views": 0,
+    "likes": 0
+   },
+   {
     "id": "fFgTAkm_JQQ",
     "views": 804,
     "likes": 11
@@ -663,7 +709,7 @@
    },
    {
     "id": "mLsTsiCaI44",
-    "views": 10,
+    "views": 9,
     "likes": 4
    },
    {
@@ -678,7 +724,7 @@
    },
    {
     "id": "On3KwfZWj3A",
-    "views": 1259,
+    "views": 1261,
     "likes": 11
    },
    {
