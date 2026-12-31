@@ -515,119 +515,120 @@
   ]
  },
  "trends": {
-  "updated_at": 1798734602,
+  "updated_at": 1798748995,
   "stories": [
    {
-    "topic": "New on the California storm: the worst rain reaches Los Angeles tonight and Friday, more than 400 properties are under evacuation orders",
+    "topic": "New on the California storm: the heavy rain has now reached Southern California, with flooded streets, road closures and flash flood warnings, and the peak is still to come",
     "where": "Los Angeles and Southern California, United States",
     "strength": "peak",
     "outlets": [
      "AP",
      "CNN",
-     "ABC News",
-     "NBC News",
-     "NPR"
+     "NBC Los Angeles",
+     "ABC7 Los Angeles",
+     "KTLA",
+     "The Spokesman-Review"
     ],
-    "why": "AP, CNN, ABC, NBC and NPR all feature it today: officials expect life-threatening flooding on New Year's Eve and New Year's Day, and the Rose Parade has been moved because of weather for the first time.",
+    "why": "The storm is now over the city: streets in North Hollywood are under water, evacuation orders cover about 409 properties (Los Angeles Times, cited by Patch), and the weather service expects the peak from tonight through at least Friday afternoon.",
     "until": 1798848000,
-    "source": "https://abcnews.com/US/southern-california-braces-new-years-storm-potentially-life/story?id=139278282"
+    "source": "https://www.spokesman.com/stories/2026/dec/31/dangerous-storm-arrives-in-socal-triggering-road-c/"
    },
    {
-    "topic": "Avalanche buries a mountain village in Kashmir, at least 65 people killed, an Indian minister says",
-    "where": "Gurez Valley, Indian-administered Kashmir",
-    "strength": "rising",
-    "outlets": [
-     "AP",
-     "CBS News",
-     "NPR",
-     "The National",
-     "CTV News"
-    ],
-    "why": "It is new today, many people are still missing, and more snow is slowing the rescue; the village had already been cut off for about a week.",
-    "until": 1798848000,
-    "source": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
-   },
-   {
-    "topic": "Storm Eric: snow possible in Wales and southern England, strong wind in Cornwall and western France on New Year's Day",
-    "where": "United Kingdom, France",
-    "strength": "rising",
-    "outlets": [
-     "BBC (via Yahoo News)",
-     "Reuters (via US News)",
-     "Netweather",
-     "The Express Gazette"
-    ],
-    "why": "It arrives on Friday, a holiday when many people travel home, and Reuters now reports that it is set to disrupt New Year rail travel in France.",
-    "until": 1798815600,
-    "source": "https://www.netweather.tv/weather-forecasts/news/13709-storm-eric-brings-snow-risk-to-wales-midlands-and-southern-england-on-new-years-day"
-   },
-   {
-    "topic": "New travel rules start tomorrow: Mexico and Egypt charge visitors more, Malaysia is reported to require visas from Indian citizens",
-    "where": "Mexico, Egypt, Malaysia, Republic of the Congo, Netherlands",
-    "strength": "rising",
-    "outlets": [
-     "Gulf News",
-     "VisasNews",
-     "Travel And Tour World",
-     "SimOptions"
-    ],
-    "why": "Several changes take effect on January 1, and they touch anyone planning a trip in 2027.",
-    "until": 1798934400,
-    "source": "https://gulfnews.com/travel/2027-travel-updates-visa-rules-fees-entry-requirements-1.500797690"
-   },
-   {
-    "topic": "New: oil jumps about 6% after a report that Trump is weighing new strikes on Iran and after Houthi attacks on Saudi Arabia",
-    "where": "Iran, Saudi Arabia, Strait of Hormuz",
+    "topic": "New: the US puts a 15% tariff on refined copper from tomorrow, and copper prices jump",
+    "where": "United States, Chile, Peru, Canada, DR Congo",
     "strength": "rising",
     "outlets": [
      "Reuters",
-     "New York Times (cited by Reuters)",
+     "AP (via ABC News)",
      "CNBC",
-     "The National",
-     "AP"
+     "Global News",
+     "RTE"
     ],
-    "why": "Brent was at $89.46 a barrel at 5:30 AM US Central, and Iran warned of a wider war if strikes resume; Reuters says no final decision has been made.",
-    "until": 1798826400,
-    "source": "https://live.euronext.com/en/financial-news/oil-prices-6-after-report-us-weighing-new-iran-strikes"
+    "why": "The White House announced it late on Wednesday, only about a day before it starts, and copper is in wires, phones, cars and houses almost everywhere.",
+    "until": 1798912800,
+    "source": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
    },
    {
-    "topic": "Russia and Ukraine are in a 2-day New Year ceasefire, and more prisoner swaps are planned after 700 were exchanged",
+    "topic": "Storm Eric reaches Britain and France tonight: snow warning for much of southern England and South Wales, trains to stop in part of western France",
+    "where": "United Kingdom, France",
+    "strength": "rising",
+    "outlets": [
+     "Netweather",
+     "Brit Brief",
+     "The Express Gazette",
+     "Travel Tourister"
+    ],
+    "why": "It hits on New Year's Day, when many people travel home, and the snow warning now covers parts of London and the southeast, according to one report.",
+    "until": 1798815600,
+    "source": "https://www.netweather.tv/weather-forecasts/news/13708-meteo-france-names-storm-eric-a-new-years-day-low-which-might-bring-snow-to-southern-britain"
+   },
+   {
+    "topic": "New: Iran says it is \"ready for war\" after reports that Trump is weighing new strikes, and oil is up nearly 7%",
+    "where": "Iran, Strait of Hormuz, United States",
+    "strength": "rising",
+    "outlets": [
+     "Reuters",
+     "AP",
+     "Fox News",
+     "CBC",
+     "ABC News Australia"
+    ],
+    "why": "Outlets from different sides and countries lead with it: Trump met his security team on Wednesday, US reports say no final decision has been made, and Iran's foreign minister answered today.",
+    "until": 1798826400,
+    "source": "https://cbc.ca/news/world/iran-war-trump-strikes-9.7477890"
+   },
+   {
+    "topic": "Avalanche in Kashmir: dozens killed in a mountain village, but officials give very different numbers, from 31 to 65",
+    "where": "Gurez Valley, Indian-administered Kashmir",
+    "strength": "peak",
+    "outlets": [
+     "CNN",
+     "CBS News (seen in the last run)",
+     "AP (seen in the last run)",
+     "UNI"
+    ],
+    "why": "The search goes on in the heaviest snowfall in decades, and one child was found alive, police say.",
+    "until": 1798848000,
+    "source": "https://www.cnn.com/2026/12/31/asia/indian-kashmir-avalanche-snow-incident-intl"
+   },
+   {
+    "topic": "New: a drone hits a hotel in eastern Sudan and kills an Al Jazeera cameraman; Sudan says the drone came from Ethiopia",
+    "where": "Gedaref, Sudan, near the border with Ethiopia",
+    "strength": "rising",
+    "outlets": [
+     "AP",
+     "BBC",
+     "Al Jazeera"
+    ],
+    "why": "It comes one day after Ethiopia accused Sudan's army of deadly shelling in the border town of Metema, which Sudan denies, so the tension between the two countries is growing.",
+    "until": 1798869600,
+    "source": "https://whav.net/2026/12/31/dec-31-national-world-news-summary/"
+   },
+   {
+    "topic": "New on the truce: Russia and Ukraine accuse each other of breaking the 2-day New Year ceasefire, after a swap of 700 prisoners",
     "where": "Ukraine, Russia",
     "strength": "peak",
     "outlets": [
      "AP",
-     "NPR",
-     "Euronews",
-     "Anadolu"
+     "Al Jazeera"
     ],
-    "why": "It is a rare pause in the war over the holiday, and AP has it among its top stories today.",
+    "why": "It is a rare pause in the war over the holiday, and now both sides say the other one is not keeping it.",
     "until": 1798837200,
-    "source": "https://www.npr.org/sections/news/"
+    "source": "https://www.aljazeera.com/"
    },
    {
-    "topic": "New: Ethiopia says shelling by Sudan's army killed \"scores of civilians\" in the border town of Metema, Sudan denies it",
-    "where": "Border of Ethiopia and Sudan",
+    "topic": "SPORTS: The Rose Bowl game is still on for Friday in the middle of the storm, while the parade was moved for the first time because of weather",
+    "where": "Pasadena, California, United States",
     "strength": "rising",
     "outlets": [
-     "Reuters",
-     "Arab News",
-     "The Defense Post"
+     "CBS Sports",
+     "Fox Weather",
+     "Yahoo Sports",
+     "FootballScoop"
     ],
-    "why": "The accusation came late on Wednesday and raises fears that two conflicts could spill over the border.",
-    "until": 1798848000,
-    "source": "https://www.yahoo.com/news/world/articles/ethiopia-says-sudan-shelling-killed-090804505.html"
-   },
-   {
-    "topic": "SPORTS: Magnus Carlsen wins his 10th world blitz chess title in Istanbul, days after losing his rapid title there",
-    "where": "Istanbul, Turkey",
-    "strength": "fading",
-    "outlets": [
-     "Reuters (seen in the last run)",
-     "myKhel"
-    ],
-    "why": "The final ended on Wednesday, 2.5 to 0.5 against Turkey's Ediz Gurel; no bigger new sports result was found in this run.",
-    "until": 1798783200,
-    "source": "https://www.mykhel.com/more-sports/magnus-carlsen-wins-2026-fide-world-blitz-championship-claims-record-10th-world-title-463499.html"
+    "why": "Texas and Wake Forest are due to play a national playoff quarterfinal at 7 PM US Central on Friday under a flood watch, and organizers say the parade decision does not change the game.",
+    "until": 1798844400,
+    "source": "https://www.cbssports.com/college-football/news/rose-bowl-2027-weather-forecast-rain-texas-wake-forest/"
    }
   ]
  },
@@ -642,7 +643,7 @@
    },
    {
     "id": "ob2Lof75l1A",
-    "views": 4,
+    "views": 3,
     "likes": 2
    },
    {
@@ -677,12 +678,12 @@
    },
    {
     "id": "On3KwfZWj3A",
-    "views": 1259,
+    "views": 1258,
     "likes": 11
    },
    {
     "id": "eRTZLdKXsx4",
-    "views": 1248,
+    "views": 1246,
     "likes": 16
    },
    {
