@@ -1,6 +1,63 @@
 {
  "items": [
   {
+   "id": "2026-12-30-the-day",
+   "title": "First Weather Delay in Rose Parade History as Storm Nears LA | World News Dec 30",
+   "description": "The Rose Parade in Pasadena, California, will not take place on New Year's Day, the first time weather has moved it to another day. Organizers hope for Saturday, January 2, while the Los Angeles area faces the highest US flood risk, 4 of 4, on Friday. Also in this video: Yemen's Houthis tell ships to avoid seven Saudi ports on the Red Sea, and why Samoa and American Samoa, about 80 miles apart, celebrate the new year a full day apart.\n\nChapters\n0:00 Today\n0:29 Storm\n3:55 Red Sea\n7:08 2027\n9:09 Next\n\nSources: AP (via KSL), Yahoo Sports, National Weather Service, NOAA Weather Prediction Center, CNN (via Local News 8), The Weather Channel, ABC7 Los Angeles, HNGN, Men's Journal, USA Today, Reuters (via Baird Maritime), Al Jazeera, Splash247, The Maritime Executive, Turkiye Today, US Energy Information Administration, UK House of Commons Library, Gulf News, The Circuitry, IANA time zone database, timeanddate.com, City of Sydney, CBS News, Utrecht University, One Mile at a Time. Facts as of Wednesday evening, December 30, 2026, about 7:45 PM US Eastern time. Forecasts can change: official US weather warnings are at weather.gov\n\nPictures:\n\"Snow on Southern Pacific Signal Bridge with Signals 1898 and 1900 in Donner Pass in March 1980 (32283533163)\" by Marty Bernard from U.S.A., Public domain, https://commons.wikimedia.org/wiki/File:Snow_on_Southern_Pacific_Signal_Bridge_with_Signals_1898_and_1900_in_Donner_Pass_in_March_1980_(32283533163).jpg\n\"Sydney new years 2008-9\" by Adam.J.W.C., CC BY 3.0, https://commons.wikimedia.org/wiki/File:Sydney_new_years_2008-9.JPG (license https://creativecommons.org/licenses/by/3.0, cropped)\nSatellite image of 2026-12-29: NASA Worldview, https://worldview.earthdata.nasa.gov\n\"Humbug\" by Inciweb, Public domain, https://commons.wikimedia.org/wiki/File:Humbug.jpg\n\"Jeddah Islamic Port\" by Meshari Alawfi, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Jeddah_Islamic_Port.jpg (license https://creativecommons.org/licenses/by/4.0, cropped)\nSatellite map: NASA Blue Marble. Terrain: Mapzen Terrain Tiles, with data courtesy of the U.S. Geological Survey, NOAA, Copernicus and others, https://github.com/tilezen/joerd/blob/master/docs/attribution.md\nWeather animation: forecast of NOAA's GFS model, run of December 30, 18:00 UTC. A forecast can change.\nFlash flood risk areas: NOAA Weather Prediction Center\n\nOur own map graphics. Narrated with an AI voice.\n\n#worldnews #roseparade #california #redsea #newyear",
+   "sources": [
+    "https://www.ksl.com/article/51655660/powerful-storm-forces-unprecedented-postponement-of-californias-rose-parade",
+    "https://sports.yahoo.com/college-football/breaking-news/article/rose-parade-postponed-by-weather-for-first-time-in-138-year-history-wake-forest-texas-cfp-game-still-on-track-for-friday-001049374.html",
+    "https://forecast.weather.gov/product.php?site=LOX&issuedby=LOX&product=AFD",
+    "https://weather.com/2026/12/30/forecast/regional/wet-new-year-california-pacific-storms-sierra-snow",
+    "https://weather.com/2026/12/30/storms/severe/liveblogs/live-updates-monster-storms-slam-california-with-floods-snow-winds",
+    "https://localnews8.com/news/national-world/cnn-national/2026/12/30/evacuations-ordered-as-potent-storm-pummels-california/",
+    "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/entry/20206928/",
+    "https://www.wpc.ncep.noaa.gov/qpf/eroclimo/EROclimowebdata/HighRiskStatisticsv4.0Outreach.pdf",
+    "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+    "https://splash247.com/houthis-demand-evacuation-of-saudi-red-sea-ports/",
+    "https://www.bairdmaritime.com/security/incidents/acts-of-war/tanker-hit-at-jazan-aramco-refinery-as-saudi-authorities-clear-threat",
+    "https://maritime-executive.com/article/second-tanker-hit-at-port-of-jazan-saudi-arabia"
+   ],
+   "checks": [
+    "Rose Parade postponed, first time moved because of weather, goal Saturday January 2 but not confirmed, wind is the biggest concern, gusts up to 45 mph: AP via KSL (Dec 30, 5:07 PM), Yahoo Sports (Dec 31, 00:10 UTC)",
+    "Canceled in 2021 (Covid) and three times in World War II, 5.5-mile route: AP via KSL. Since 1890: Men's Journal and Wikipedia, read in search results",
+    "Rose Bowl game still set for Friday 5 PM Pacific: AP via KSL, Yahoo Sports",
+    "Rain 3 to 8 inches coast and valleys, 8 to 16 foothills and mountains; peak late Thursday night into Friday afternoon; 1 inch an hour likely on slopes, 2 possible; tornadoes possible; Saturday showers, Saturday night and most of Sunday mostly dry: National Weather Service Los Angeles (Dec 30, 2:41 PM PT)",
+    "Another storm for Northern California later Saturday into Sunday: The Weather Channel (Dec 30, 6:15 AM ET)",
+    "Level 4 of 4 on Friday, January 1: NOAA Weather Prediction Center data (day 3), CNN, The Weather Channel. 4 percent of days, about a third of flood deaths, 2010 to 2022: NOAA Weather Prediction Center",
+    "Downtown Los Angeles about 14 inches a year (14.25): National Weather Service figure, checked today for our LA Short, not opened again",
+    "San Francisco airport 2.70 inches, daily record, flash flooding on Tuesday evening: The Weather Channel live blog (Dec 30, 11:25 AM ET); flooding also CNN, HNGN",
+    "Nearly 6 inches in parts of Santa Cruz County, evacuation orders: National Weather Service via AP (Washington Times) and Anchorage Daily News, read in search results",
+    "More than 80,000 without power on Wednesday morning: PowerOutage.us via The Weather Channel (86,000 at 9:37 AM ET), HNGN; Xinhua says nearly 92,000",
+    "Up to 12 feet of snow in parts of the Sierra: National Weather Service via The Weather Channel; USA Today on AOL (search results). Ski resorts closed: CNN, The Weather Channel. Extreme avalanche danger: Sierra Avalanche Center via The Weather Channel",
+    "About 200 homes ordered to leave, warnings for the Palisades, Hurst and Sunset burn areas: AP, ABC7, The Watchers, checked today for our LA Short; USA Herald says 217 (search results). Pins of the burn areas are approximate",
+    "Burned soil and debris flows: National Weather Service Riverton, checked today for our LA Short. Photo: Humbug Creek Road, Siskiyou County, August 2022",
+    "Seven ports named, ships could be targeted: Reuters via Baird Maritime, Splash247, HNGN, Al Jazeera (Dec 30)",
+    "Tanker hit at the Jazan refinery, crew safe: UKMTO via Reuters, Splash247, Maritime Executive. Houthis later say it was them; refinery about 70 km (40 miles) from the border: Turkiye Today (Dec 30, 9:55 PM GMT+3)",
+    "Houthi claims on Najran, Jazan, Abha airport and a pumping station near Yanbu, not confirmed by Saudi Arabia: Al Jazeera, Reuters, HNGN",
+    "Houthi reason, attacks on Yemen's ports and ships at Ras Isa: Reuters, Al Jazeera. Coalition: ships smuggled supplies (Splash247, HNGN), workshops for missiles and drones, avoids civilian targets (Al Jazeera, Reuters)",
+    "Mocha on Monday: 37 killed according to the Houthi health ministry (HNGN, Turkiye Today); Yemeni government official says armed Houthis were the target, not civilians; not independently verified (HNGN)",
+    "Sanaa 2014, coalition 2015, truce 2022: UK House of Commons Library. Fighting back in July 2026, spillover of the US-Israeli war with Iran: Reuters. Iran-backed: Turkiye Today",
+    "Pipeline to Yanbu, 7.0 million barrels a day capacity, loadings 1.3 million in 2025 and 3.6 million from March to November 2026: US Energy Information Administration (Dec 30). About 750 miles: checked today for our Short"
+   ],
+   "long": true,
+   "at": [
+    -118.14,
+    34.15
+   ],
+   "place": "Pasadena, United States",
+   "topic": "Weather and disasters",
+   "stories": [],
+   "state": "posted",
+   "video": "ob2Lof75l1A",
+   "when": 1798682400.0,
+   "sent_at": 1798682400.0,
+   "pic": "p/2026-12-30-the-day.jpg",
+   "fb": {
+    "link": ""
+   }
+  },
+  {
    "id": "2026-12-30-gulf-oil-detour",
    "title": "Why the Gulf's Oil Detour Is Under Threat",
    "description": "Yemen's Houthis have told seven Saudi ports on the Red Sea to evacuate, and warned that ships that keep coming could be targeted. One of them, Yanbu, is where Saudi Arabia sends oil by pipeline to avoid the Strait of Hormuz. The Houthis call it an answer to Saudi strikes on Yemen's ports; the Saudi-led coalition says it is hitting weapon workshops and ships that supply the Houthis. The Houthi health ministry says a strike near Mocha on Monday killed 37 people; a Yemeni government official says armed Houthis were the target.\n\nSources: US Energy Information Administration, UKMTO, Reuters, AFP, Al Jazeera, Splash247, Maritime Executive, HNGN, The Circuitry. Facts as of Wednesday, December 30, 2026, about 7 PM Eastern.\nPictures:\n\"Jeddah Islamic Port\" by Meshari Alawfi, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Jeddah_Islamic_Port.jpg (license https://creativecommons.org/licenses/by/4.0, cropped)\nSatellite map: NASA Blue Marble.\nOur own map graphics. Narrated with an AI voice.\n\n#redsea #oil #saudiarabia",
@@ -539,19 +596,24 @@
   "subs": 27,
   "videos": [
    {
+    "id": "ob2Lof75l1A",
+    "views": 0,
+    "likes": 0
+   },
+   {
     "id": "IdrDpQlGCaU",
-    "views": 49,
-    "likes": 4
+    "views": 87,
+    "likes": 5
    },
    {
     "id": "Iw3dTo6zBSw",
-    "views": 231,
+    "views": 234,
     "likes": 6
    },
    {
     "id": "NvZZK7Zc1IA",
-    "views": 1285,
-    "likes": 33
+    "views": 1304,
+    "likes": 32
    },
    {
     "id": "mLsTsiCaI44",
@@ -560,7 +622,7 @@
    },
    {
     "id": "vdB_uv9LRVU",
-    "views": 2236,
+    "views": 2240,
     "likes": 30
    },
    {
