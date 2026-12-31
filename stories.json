@@ -1,6 +1,53 @@
 {
  "items": [
   {
+   "id": "2026-12-30-gulf-oil-detour",
+   "title": "Why the Gulf's Oil Detour Is Under Threat",
+   "description": "Yemen's Houthis have told seven Saudi ports on the Red Sea to evacuate, and warned that ships that keep coming could be targeted. One of them, Yanbu, is where Saudi Arabia sends oil by pipeline to avoid the Strait of Hormuz. The Houthis call it an answer to Saudi strikes on Yemen's ports; the Saudi-led coalition says it is hitting weapon workshops and ships that supply the Houthis. The Houthi health ministry says a strike near Mocha on Monday killed 37 people; a Yemeni government official says armed Houthis were the target.\n\nSources: US Energy Information Administration, UKMTO, Reuters, AFP, Al Jazeera, Splash247, Maritime Executive, HNGN, The Circuitry. Facts as of Wednesday, December 30, 2026, about 7 PM Eastern.\nPictures:\n\"Jeddah Islamic Port\" by Meshari Alawfi, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Jeddah_Islamic_Port.jpg (license https://creativecommons.org/licenses/by/4.0, cropped)\nSatellite map: NASA Blue Marble.\nOur own map graphics. Narrated with an AI voice.\n\n#redsea #oil #saudiarabia",
+   "sources": [
+    "https://www.eia.gov/todayinenergy/detail.php?id=68684",
+    "https://www.bairdmaritime.com/security/incidents/acts-of-war/tanker-hit-at-jazan-aramco-refinery-as-saudi-authorities-clear-threat",
+    "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+    "https://splash247.com/houthis-demand-evacuation-of-saudi-red-sea-ports/",
+    "https://maritime-executive.com/article/second-tanker-hit-at-port-of-jazan-saudi-arabia",
+    "https://www.24newshd.tv/30-Dec-2026/yemen-s-houthis-say-struck-tanker-saudi-port",
+    "https://www.turkiyetoday.com/region/houthis-say-they-hit-oil-tanker-and-three-more-saudi-targets-after-jazan-drone-strike-3235582",
+    "https://www.hngn.com/articles/274278/20261230/houthis-order-saudi-red-sea-ports-evacuated-after-mocha-strike.htm",
+    "https://3news.com/news/world/houthis-saudi-red-sea-ports-evacuate-jazan-tanker",
+    "https://thecircuitry.to/article/brent-settles-at-8703-and-wti-at-7636-as-a-us-stock-build-hits-oil-myanhmu1"
+   ],
+   "checks": [
+    "The Houthis told seven Saudi Red Sea ports to evacuate and warned ships that keep coming could be targeted. Jeddah, King Abdullah Port, two ports in Yanbu, Rabigh, Jazan, NEOM: Reuters via Baird Maritime (Dec 30, 9:49 AM), Splash247 (Dec 30, 09:44 UTC), Al Jazeera (Dec 30, 02:30 UTC)",
+    "Within hours a tanker was hit at the Jazan refinery, crew safe: UKMTO via Reuters/Baird Maritime, Splash247, Maritime Executive (all Dec 30)",
+    "The Houthis now say they hit the tanker: Yahya Saree via AFP/24 News HD (Dec 30, 11:41 PM local) and Turkiye Today (Dec 30, 9:55 PM GMT+3). It is their claim",
+    "Red Sea access is an alternative to the Strait of Hormuz, which is caught up in the Iran war: Reuters via Baird Maritime; bypass pipelines vital since March 2026: EIA (Dec 30)",
+    "The East-West pipeline carries crude from the eastern fields to Yanbu: EIA (Dec 30). About 750 miles (1,200 km), Abqaiq to Yanbu: Wikipedia page (opened), Counter Threat Center (Nov 14, read in search results)",
+    "Yanbu loadings 1.3 million barrels a day in 2025, 3.6 million from March to November 2026, 2.8 times as much: US Energy Information Administration, official source (Dec 30)",
+    "Houthis: answer to Saudi attacks on Yemeni ports. Reuters via Baird Maritime, HNGN (Dec 30)",
+    "Saudi-led coalition: it destroyed missile and drone workshops (Al Jazeera, 3News, Dec 30) and hit four vessels it accuses of smuggling supplies to the Houthis (Splash247, HNGN, Dec 30)",
+    "No reports of a halt at the port of Jeddah as of Wednesday morning: HNGN (Dec 30, 6:59 AM ET); no activity reported at the ports other than Jazan: Maritime Executive (Dec 30). The Houthis have claimed attacks on Jeddah, which Maritime Executive could not confirm",
+    "Brent settled at $87.03 on Wednesday, down 2.62 percent, after a US crude stock build: The Circuitry (Dec 30, opened), Longbridge (Dec 30, read in search results). Stocks up almost 5 million barrels, not expected: The Circuitry, Market Speaker (Dec 30, read in search results)",
+    "Only in the description: 37 killed near Mocha according to the Houthi health ministry; a Yemeni government official says armed Houthis were the target: HNGN, 3News, Turkiye Today (Dec 30)",
+    "Pins: Yanbu, KAEC, Duba and Jizan from Wikipedia and Fluent Cargo; King Abdullah Port and Rabigh share one pin, NEOM port, Jazan refinery (about 70 km from the border), Abqaiq and Jeddah are approximate places"
+   ],
+   "long": false,
+   "at": [
+    38.06,
+    24.09
+   ],
+   "place": "Yanbu, Saudi Arabia",
+   "topic": "World",
+   "stories": [],
+   "state": "posted",
+   "video": "IdrDpQlGCaU",
+   "when": 1798678800.0,
+   "sent_at": 1798678800.0,
+   "pic": "p/2026-12-30-gulf-oil-detour.jpg",
+   "fb": {
+    "link": ""
+   }
+  },
+  {
    "id": "2026-12-30-midnight-around-the-world",
    "title": "When Does 2027 Reach YOUR Country?",
    "description": "The first place to reach 2027 is Kiritimati, an island in Kiribati, at 5 AM on Thursday in New York and 10 AM in London. The last people to get there live in American Samoa and Niue, 25 hours later. Samoa, about 80 miles from American Samoa, celebrates a full day before it, because in 2011 it moved to the other side of the date line and skipped December 30.\n\nSources: IANA time zone database, timeanddate.com, CBS News, Al Jazeera, Utrecht University, One Mile at a Time. Times checked on Wednesday, December 30, 2026, about 4 PM Eastern. All times in the video are New York time.\nPictures:\n\"Aerial-view-tokelau-2012-photo-new-zealand-ministry-of-foreign-affairs-and-trade 12780239164 o\" by New Zealand Ministry of Foreign Affairs and Trade, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Aerial-view-tokelau-2012-photo-new-zealand-ministry-of-foreign-affairs-and-trade_12780239164_o.jpg (license https://creativecommons.org/licenses/by/2.0, cropped)\nSatellite map: NASA Blue Marble. Terrain: Mapzen Terrain Tiles, with data courtesy of the U.S. Geological Survey, NOAA, Copernicus and others, https://github.com/tilezen/joerd/blob/master/docs/attribution.md\nOur own map graphics. Narrated with an AI voice.\n\n#newyear #2027 #geography",
@@ -492,14 +539,19 @@
   "subs": 27,
   "videos": [
    {
+    "id": "IdrDpQlGCaU",
+    "views": 0,
+    "likes": 0
+   },
+   {
     "id": "Iw3dTo6zBSw",
-    "views": 210,
+    "views": 213,
     "likes": 6
    },
    {
     "id": "NvZZK7Zc1IA",
-    "views": 1223,
-    "likes": 29
+    "views": 1239,
+    "likes": 30
    },
    {
     "id": "mLsTsiCaI44",
@@ -518,7 +570,7 @@
    },
    {
     "id": "On3KwfZWj3A",
-    "views": 1198,
+    "views": 1185,
     "likes": 11
    },
    {
