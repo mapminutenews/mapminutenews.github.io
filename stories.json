@@ -478,116 +478,119 @@
   ]
  },
  "trends": {
-  "updated_at": 1798673406,
+  "updated_at": 1798734602,
   "stories": [
    {
-    "topic": "New: Yemen's Houthis now say they hit the tanker at Saudi Arabia's Jazan port, hours after warning ships away from seven Red Sea ports",
-    "where": "Red Sea coast of Saudi Arabia, Yemen",
+    "topic": "New on the California storm: the worst rain reaches Los Angeles tonight and Friday, more than 400 properties are under evacuation orders",
+    "where": "Los Angeles and Southern California, United States",
+    "strength": "peak",
+    "outlets": [
+     "AP",
+     "CNN",
+     "ABC News",
+     "NBC News",
+     "NPR"
+    ],
+    "why": "AP, CNN, ABC, NBC and NPR all feature it today: officials expect life-threatening flooding on New Year's Eve and New Year's Day, and the Rose Parade has been moved because of weather for the first time.",
+    "until": 1798848000,
+    "source": "https://abcnews.com/US/southern-california-braces-new-years-storm-potentially-life/story?id=139278282"
+   },
+   {
+    "topic": "Avalanche buries a mountain village in Kashmir, at least 65 people killed, an Indian minister says",
+    "where": "Gurez Valley, Indian-administered Kashmir",
+    "strength": "rising",
+    "outlets": [
+     "AP",
+     "CBS News",
+     "NPR",
+     "The National",
+     "CTV News"
+    ],
+    "why": "It is new today, many people are still missing, and more snow is slowing the rescue; the village had already been cut off for about a week.",
+    "until": 1798848000,
+    "source": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+   },
+   {
+    "topic": "Storm Eric: snow possible in Wales and southern England, strong wind in Cornwall and western France on New Year's Day",
+    "where": "United Kingdom, France",
+    "strength": "rising",
+    "outlets": [
+     "BBC (via Yahoo News)",
+     "Reuters (via US News)",
+     "Netweather",
+     "The Express Gazette"
+    ],
+    "why": "It arrives on Friday, a holiday when many people travel home, and Reuters now reports that it is set to disrupt New Year rail travel in France.",
+    "until": 1798815600,
+    "source": "https://www.netweather.tv/weather-forecasts/news/13709-storm-eric-brings-snow-risk-to-wales-midlands-and-southern-england-on-new-years-day"
+   },
+   {
+    "topic": "New travel rules start tomorrow: Mexico and Egypt charge visitors more, Malaysia is reported to require visas from Indian citizens",
+    "where": "Mexico, Egypt, Malaysia, Republic of the Congo, Netherlands",
+    "strength": "rising",
+    "outlets": [
+     "Gulf News",
+     "VisasNews",
+     "Travel And Tour World",
+     "SimOptions"
+    ],
+    "why": "Several changes take effect on January 1, and they touch anyone planning a trip in 2027.",
+    "until": 1798934400,
+    "source": "https://gulfnews.com/travel/2027-travel-updates-visa-rules-fees-entry-requirements-1.500797690"
+   },
+   {
+    "topic": "New: oil jumps about 6% after a report that Trump is weighing new strikes on Iran and after Houthi attacks on Saudi Arabia",
+    "where": "Iran, Saudi Arabia, Strait of Hormuz",
     "strength": "rising",
     "outlets": [
      "Reuters",
-     "Al Jazeera",
-     "AFP (via 24 News HD)",
-     "Splash247",
-     "The Defense Post"
+     "New York Times (cited by Reuters)",
+     "CNBC",
+     "The National",
+     "AP"
     ],
-    "why": "The warning covers Jeddah, Yanbu and five other ports, and Yanbu is Saudi Arabia's key oil export port on the Red Sea.",
-    "until": 1798761600,
-    "source": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+    "why": "Brent was at $89.46 a barrel at 5:30 AM US Central, and Iran warned of a wider war if strikes resume; Reuters says no final decision has been made.",
+    "until": 1798826400,
+    "source": "https://live.euronext.com/en/financial-news/oil-prices-6-after-report-us-weighing-new-iran-strikes"
    },
    {
-    "topic": "Storm Eric is forecast to bring snow and strong wind to the UK and northwestern France on New Year's Day",
-    "where": "United Kingdom, Ireland, France",
-    "strength": "rising",
-    "outlets": [
-     "Met Office (official)",
-     "Yahoo News UK",
-     "LBC (via Around Prague)",
-     "Netweather"
-    ],
-    "why": "New on our list: Meteo-France has named the storm, and yellow warnings are out for the holiday, with snow possible in parts of southern England including London.",
-    "until": 1798804800,
-    "source": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/further-warnings-issued-as-cold-weather-brings-in-the-new-year"
-   },
-   {
-    "topic": "New: the 48-hour New Year truce between Russia and Ukraine has begun, after deadly strikes on both sides",
+    "topic": "Russia and Ukraine are in a 2-day New Year ceasefire, and more prisoner swaps are planned after 700 were exchanged",
     "where": "Ukraine, Russia",
     "strength": "peak",
     "outlets": [
-     "Yahoo News",
-     "Meduza",
-     "Kyiv Post",
-     "Reuters"
+     "AP",
+     "NPR",
+     "Euronews",
+     "Anadolu"
     ],
-    "why": "It started at 3:01 PM US Central on Wednesday; Meduza reports that both sides accuse each other of minor violations, with no large strikes so far.",
-    "until": 1798754400,
-    "source": "https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect"
+    "why": "It is a rare pause in the war over the holiday, and AP has it among its top stories today.",
+    "until": 1798837200,
+    "source": "https://www.npr.org/sections/news/"
    },
    {
-    "topic": "Banks in Asia and Europe tighten their defenses after cyberattacks disrupted payments over the holidays",
-    "where": "Malta, China, Pakistan, Belgium, Netherlands",
+    "topic": "New: Ethiopia says shelling by Sudan's army killed \"scores of civilians\" in the border town of Metema, Sudan denies it",
+    "where": "Border of Ethiopia and Sudan",
     "strength": "rising",
     "outlets": [
-     "Reuters (via CP24, Korea Times, Business Day)",
-     "Australian Associated Press (via CEO Economy)"
-    ],
-    "why": "New on our list: Malta's biggest bank says a suspected attack disrupted payments for three days, and Pakistan's central bank warns that security updates could briefly interrupt online banking.",
-    "until": 1798826400,
-    "source": "https://www.cp24.com/news/world/2026/12/30/asia-europe-banks-tighten-cyber-defences-following-wave-of-attacks/"
-   },
-   {
-    "topic": "Fighting on the Sudan-Ethiopia border: thousands flee, the crossing is closed and Sudan calls Ethiopia an aggressor",
-    "where": "Eastern Sudan and western Ethiopia",
-    "strength": "rising",
-    "outlets": [
-     "AP (via Washington Times, Local 10)",
-     "Al Jazeera",
+     "Reuters",
      "Arab News",
-     "Sudan Tribune"
+     "The Defense Post"
     ],
-    "why": "The fighting around the Gallabat-Metema crossing has raised fears that Sudan's civil war could spread, and new drone strikes in Sudan's Gedaref state were reported on Wednesday.",
-    "until": 1798761600,
-    "source": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups"
-   },
-   {
-    "topic": "California storm: decision on the Rose Parade still open, evacuation warnings in Los Angeles start tonight",
-    "where": "Pasadena and Los Angeles, United States",
-    "strength": "rising",
-    "outlets": [
-     "ABC7 Los Angeles",
-     "KTLA",
-     "Washington Post",
-     "Yahoo News"
-    ],
-    "why": "As of Wednesday afternoon the organizers were still weighing their options for Friday, and a US weather service official warned that some places could see life-threatening flooding.",
-    "until": 1798826400,
-    "source": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/entry/20208682/"
+    "why": "The accusation came late on Wednesday and raises fears that two conflicts could spill over the border.",
+    "until": 1798848000,
+    "source": "https://www.yahoo.com/news/world/articles/ethiopia-says-sudan-shelling-killed-090804505.html"
    },
    {
     "topic": "SPORTS: Magnus Carlsen wins his 10th world blitz chess title in Istanbul, days after losing his rapid title there",
     "where": "Istanbul, Turkey",
-    "strength": "peak",
+    "strength": "fading",
     "outlets": [
-     "Reuters (via CTV News)",
-     "Chess.com (seen in the last run)"
+     "Reuters (seen in the last run)",
+     "myKhel"
     ],
-    "why": "The final ended on Wednesday, 2.5 to 0.5 against Turkey's Ediz Gurel, and it is his fifth blitz title in a row.",
-    "until": 1798740000,
-    "source": "https://www.ctvnews.ca/sports/article/norways-carlsen-claims-10th-world-blitz-title-with-dominant-win-over-gurel/"
-   },
-   {
-    "topic": "New on Cuba: Trump says Rubio talks to Cuban officials daily, Havana says there are no negotiations",
-    "where": "Cuba, United States",
-    "strength": "peak",
-    "outlets": [
-     "CNN",
-     "CNBC",
-     "Yahoo News",
-     "International Business Times UK"
-    ],
-    "why": "Still a lead story in the US: Trump says his terms were delivered, while a Cuban diplomat told CNN that the two sides are not negotiating right now.",
-    "until": 1798761600,
-    "source": "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout"
+    "why": "The final ended on Wednesday, 2.5 to 0.5 against Turkey's Ediz Gurel; no bigger new sports result was found in this run.",
+    "until": 1798783200,
+    "source": "https://www.mykhel.com/more-sports/magnus-carlsen-wins-2026-fide-world-blitz-championship-claims-record-10th-world-title-463499.html"
    }
   ]
  },
