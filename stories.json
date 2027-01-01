@@ -798,87 +798,76 @@
   ]
  },
  "trends": {
-  "updated_at": 1798821013,
+  "updated_at": 1798835404,
   "stories": [
    {
-    "topic": "URGENT: The worst of the storm is over Los Angeles now: flash flood warning, and the first tornado watch there in more than 20 years",
-    "where": "Southern California, United States",
-    "strength": "peak",
-    "outlets": [
-     "CNN",
-     "ABC7 Los Angeles",
-     "KTLA",
-     "The Weather Channel"
-    ],
-    "why": "CNN runs it as live updates: the flood risk is at the highest level, 4 of 4, debris flows came down overnight in parts of Los Angeles, and the weather service confirmed a tornado in Altadena on Thursday.",
-    "until": 1798891200,
-    "source": "https://edition.cnn.com/weather/live-news/california-storms-rain-snow-el-nino"
-   },
-   {
-    "topic": "New on Storm Eric: about 52,000 homes lose power in France, trains stop in the west and snow disrupts Wales and England",
-    "where": "France, United Kingdom, Germany",
-    "strength": "peak",
-    "outlets": [
-     "AP",
-     "BBC",
-     "The Connexion (France)",
-     "Yahoo News UK"
-    ],
-    "why": "It hit on New Year's Day, when many people travel home, with weather alerts for about two-thirds of France and delays and cancellations expected at Paris airports.",
-    "until": 1798891200,
-    "source": "https://mymotherlode.com/news/europe/11426279/storm-eric-slams-france-snarling-holiday-travel-with-wind-rain-and-snow.html"
-   },
-   {
-    "topic": "The storms leave California this weekend: which roads and airports on the way home are next",
-    "where": "United States: Sierra Nevada, Southwest, Rockies, Plains",
+    "topic": "The California storm moves east: the first big storm of 2027 is forecast to reach dozens of states, just as millions travel home",
+    "where": "United States: Southwest, Rockies, Plains, Upper Midwest",
     "strength": "rising",
     "outlets": [
+     "Fox Weather",
      "AccuWeather",
-     "The Weather Channel",
-     "NOAA Weather Prediction Center"
+     "Meteored (theweather.com)"
     ],
-    "why": "Millions travel home on the first weekend of 2027, and the storms move inland while new ones line up for the Northwest.",
-    "until": 1798977600,
-    "source": "https://www.accuweather.com/en/travel/weather-travel-troubles-to-expand-as-millions-head-home-during-1st-weekend-of-2027/1982949"
+    "why": "Fox Weather calls it the first storm of 2027 to affect dozens of states, and it meets the last weekend of the holiday travel season.",
+    "until": 1798999200,
+    "source": "https://www.foxweather.com/weather-news/first-major-storm-2027-snow-severe-weather-forecast"
    },
    {
-    "topic": "From today nobody born in 2009 or later can ever legally be sold tobacco in the UK",
-    "where": "United Kingdom, Maldives",
+    "topic": "New on Storm Eric: about 400,000 homes without power in France, and Switzerland and southern Germany get the worst of it tonight",
+    "where": "France, Switzerland, Germany, United Kingdom, Belgium",
     "strength": "peak",
     "outlets": [
-     "Al Jazeera",
      "Reuters",
-     "ABC News (Australia)"
+     "AP",
+     "ABC News",
+     "The Washington Post"
     ],
-    "why": "The law took effect at midnight, and Reuters calls Britain the first country in Europe to enforce such a rule.",
-    "until": 1798934400,
-    "source": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force"
+    "why": "The number of homes without power jumped from about 52,000 this morning to about 400,000 by 3 PM in France, trains stopped in the north and west, and it is a big travel day.",
+    "until": 1798912800,
+    "source": "https://tribune.com.pk/story/2648465/storm-eric-cuts-power-to-hundreds-of-thousands-in-france-disrupts-transport"
    },
    {
-    "topic": "New: China vows to hit back after the US bans Chinese cars until at least 2042, and US tariffs on Canadian cars go up to 35%",
-    "where": "United States, China, Canada",
+    "topic": "New on Iran: Tehran says it is ready for war, Trump says nothing is imminent, and oil jumped more than 5% in a day",
+    "where": "Iran, Strait of Hormuz, United States",
     "strength": "rising",
     "outlets": [
-     "CNN",
      "Reuters",
-     "Al Jazeera"
+     "ABC News (Australia)",
+     "Gulf News",
+     "The Times of Israel"
     ],
-    "why": "Both moves came within two days, China answered on Friday, and they decide which cars people can buy and where they are built.",
-    "until": 1799020800,
-    "source": "https://www.usnews.com/news/top-news/articles/2027-01-01/china-vows-countermeasures-over-us-law-banning-chinese-cars"
+    "why": "Reuters reports that US security officials discussed options for new strikes on Wednesday, and oil prices rose on Thursday.",
+    "until": 1798956000,
+    "source": "https://www.hawaiitribune-herald.com/2027/01/01/nation-world-news/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes/"
    },
    {
-    "topic": "SPORTS: The Rose Bowl is still on tonight in the rain, although its parade was moved for the first time because of weather",
+    "topic": "SPORTS: The Rose Bowl game is postponed because of weather for the first time in its history, to Saturday",
     "where": "Pasadena, California, United States",
     "strength": "peak",
     "outlets": [
      "CBS Sports",
-     "Yahoo Sports",
-     "USA Today Network (via Galveston Daily News)"
+     "AP",
+     "ESPN",
+     "Fox News"
     ],
-    "why": "Texas and Wake Forest play a playoff quarterfinal at 7 PM US Central in the same area that is under the flood threat today.",
-    "until": 1798848000,
-    "source": "https://www.cbssports.com/college-football/news/rose-bowl-2027-weather-forecast-rain-texas-wake-forest/"
+    "why": "Organizers moved the playoff quarterfinal between Texas and Wake Forest on Friday afternoon, after saying all week that it would be played.",
+    "until": 1798923600,
+    "source": "https://www.cbssports.com/college-football/news/rose-bowl-postponed-to-saturday-for-first-time-due-to-storm/"
+   },
+   {
+    "topic": "Russia and Ukraine swap 700 prisoners around a New Year truce, and each side says the other broke it",
+    "where": "Ukraine, Russia, Belarus",
+    "strength": "peak",
+    "outlets": [
+     "AP",
+     "ABC News (Australia)",
+     "Euronews",
+     "Al Arabiya"
+    ],
+    "why": "350 soldiers from each side went home on Thursday, and AP calls it part of the largest exchange since the full-scale invasion almost five years ago.",
+    "until": 1798912800,
+    "source": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
    }
   ]
  },
@@ -888,7 +877,7 @@
   "videos": [
    {
     "id": "cqWeD_QXpFw",
-    "views": 337,
+    "views": 389,
     "likes": 10
    },
    {
@@ -913,12 +902,12 @@
    },
    {
     "id": "r00DjfZqYFY",
-    "views": 794,
+    "views": 800,
     "likes": 4
    },
    {
     "id": "fFgTAkm_JQQ",
-    "views": 1140,
+    "views": 1137,
     "likes": 11
    },
    {
@@ -933,12 +922,12 @@
    },
    {
     "id": "Iw3dTo6zBSw",
-    "views": 428,
+    "views": 432,
     "likes": 10
    },
    {
     "id": "NvZZK7Zc1IA",
-    "views": 2616,
+    "views": 2639,
     "likes": 38
    },
    {
@@ -948,7 +937,7 @@
    },
    {
     "id": "vdB_uv9LRVU",
-    "views": 2439,
+    "views": 2440,
     "likes": 34
    },
    {
