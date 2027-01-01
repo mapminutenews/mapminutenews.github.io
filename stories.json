@@ -1,6 +1,49 @@
 {
  "items": [
   {
+   "id": "2027-01-01-altadena-two-homes",
+   "title": "Two Homes Gone in Two Years. Fire, Then a Tornado",
+   "description": "A man in Altadena, near Los Angeles, lost his house in the Eaton Fire in January 2025, and on Thursday, December 31, 2026, a tornado rolled the trailer he was living in 20 to 30 yards with him inside. He came out without serious injuries and then searched the wreck for his laptop and his wallet, the same two things he had taken when he fled the fire. The National Weather Service rated the tornado EF0, the lowest level, with winds of about 80 miles an hour, and its survey lists no deaths or injuries. On New Year's Day the Los Angeles area got its first tornado watch since 2005. Official warnings: weather.gov.\n\nSources: National Weather Service Los Angeles, ABC7, CBS Los Angeles, MyNewsLA, CNN, AP, CAL FIRE. Facts as of Friday, January 1, 2027, about 11 AM US Central.\n\nPictures (file photo, not his home):\n\"Destroyed home and vehicle caused by the Eaton Fire, 2025\" by unspecified, made via public record request of CA State, Public domain, https://commons.wikimedia.org/wiki/File:Destroyed_home_and_vehicle_caused_by_the_Eaton_Fire,_2025.jpg\nSatellite map: NASA Blue Marble. Terrain: Mapzen Terrain Tiles, with data courtesy of the U.S. Geological Survey, NOAA, Copernicus and others, https://github.com/tilezen/joerd/blob/master/docs/attribution.md\nOur own map graphics and drawings. Narrated with an AI voice.\n\n#altadena #losangeles #weather",
+   "sources": [
+    "https://abc7.com/post/southern-california-storm-man-lost-home-eaton-fire-has-rv-demolished-tornado-altadena/20215092/",
+    "https://www.cbsnews.com/losangeles/news/possible-tornado-altadena-national-weather-service-investigating/",
+    "https://mynewsla.com/orange-county/2027/01/01/la-steps-up-storm-response-as-forecasters-warn-of-life-threatening-flooding-7/",
+    "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/entry/20216195/",
+    "https://watchers.news/2027/01/01/altadena-ef0-tornado/",
+    "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/entry/20217576/",
+    "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino",
+    "https://www.fire.ca.gov/incidents/2025/1/7/eaton-fire/updates/0d38146c-be71-46af-8077-223978e4d276",
+    "https://www.pbs.org/newshour/nation/a-year-after-the-la-wildfire-disaster-key-numbers-show-how-it-unfolded-and-the-toll-left-behind"
+   ],
+   "checks": [
+    "Two homes in less than two years: house lost in the Eaton Fire (January 7, 2025), then the trailer he lived in (December 31, 2026): ABC7 (Jan 1, 2027), MyNewsLA (Jan 1, 6:25 AM PT), The Watchers",
+    "Laptop and wallet, the same two things he took from the fire: ABC7 (opened) and CBS Los Angeles (own interview, updated version read in search results)",
+    "Thousands of buildings burned: CAL FIRE (7,000 destroyed, Jan 10, 2025), AP via PBS",
+    "Tornado on Thursday at about 12:15 PM, EF0, estimated peak wind 80 mph, no deaths or injuries: National Weather Service survey via ABC7, The Watchers, read in search results also elsewhere. Early reports said 75 mph",
+    "Inside when it rolled the trailer 20 to 30 yards: National Weather Service via CBS Los Angeles and The Watchers. ABC7 says about 100 feet",
+    "No serious injuries: ABC7; unhurt: MyNewsLA",
+    "First tornado watch since 2005, until noon Pacific on January 1: National Weather Service via ABC7, CNN (read in search results)",
+    "'Just another adventure': his words, ABC7 and MyNewsLA",
+    "He is not named in the video. The photo shows another burned home in Altadena and is marked as a file photo"
+   ],
+   "long": false,
+   "at": [
+    -118.131,
+    34.19
+   ],
+   "place": "Altadena, California, United States",
+   "topic": "Weather and disasters",
+   "stories": [],
+   "state": "posted",
+   "video": "cqWeD_QXpFw",
+   "when": 1798826400.0,
+   "sent_at": 1798826400.0,
+   "pic": "p/2027-01-01-altadena-two-homes.jpg",
+   "fb": {
+    "link": ""
+   }
+  },
+  {
    "id": "2027-01-01-year-2026",
    "title": "2026: The Documentary | The Biggest World News of the Year",
    "description": "One year. A president captured in the night, a war that closed the world's most important oil route, four people around the Moon, and a summer that broke records. This is 2026, in eleven minutes, and how it is all connected.\n\nWhat was the biggest story of 2026 in your country? Tell us in the comments.\n\nChapters\n0:00 The year 2026\n0:36 The capture\n1:09 The war\n2:22 The price\n3:02 The Moon\n3:51 The outbreak\n4:40 When the ground broke\n5:30 The game\n6:12 The heat\n6:49 The mountain\n7:25 Power\n8:10 The machines\n8:55 The pause\n9:27 Havana\n9:54 How it all connects, and 2027\n\nSources: CNN, UPI, AP, Reuters, AFP, Al Jazeera, CBS News, NBC News, PBS, CNBC, CBC, ABC News Australia, Euronews, US News, Variety, Scientific American, ESPN, World Athletics, NASA, Copernicus, Imperial College London (Nature Health), UK House of Commons Library, Iran War Live, EIA, AAA. Facts as of December 29, 2026. Death tolls can still change, and some are disputed.\n\nPictures: many are file photos from other years or places, and the small text on screen says so. All are from Wikimedia Commons, some cropped and color graded. Abhijit Kar Gupta, Adam Meek, Anthony Quintano, Art De Cade, Carl Lender, Chris Rycroft, Frans Berkelaar, Guilhem Vellut, Julia Maudlin, Kuhnmi, kuhnmi, Marinelson Almeida - Traveling through Brazil, Mark Zastrow, NIAID, robertsharp, Roger Schultz, Shixart1985, Stefanos Nikologianis, Thomas Jaehnel, Walter Vargas (CC BY 2.0); Halibutt, Shlomo Spitzer (CC BY 2.5); Alireza Javaheri, Andreas Bunen, Hadi Karimi, Mahdi Kalhor, Mathew Schwartz, Qubo Camper, SM MIRHOSSEINI (CC BY 3.0); Acediscovery, ajay_suresh, Domalchuk, Dsns.gov.ua, Jdforrester, Kaisersauce1, Middle East Minorities, MiracleMiles, peakfocus.agency, SunsetRetro, Tessa Bury, Vyacheslav Argenberg (CC BY 4.0); Alexis Doine, Alfvanbeem, an unnamed Wikimedia user, Deepak-nsk, Prolete, Ridiculopathy, SpaceX, W.carter, Wilfredo Rodríguez Wilfredor (CC0); Cpl. Gary Jayne III, HyunJae Park, J. Doremus, NASA, NPS, NPS staff, Sgt. 1st Class Brien Vorhees, Sgt. Daniel P. Shook, Combined Joint Special Operations Task Force, The U.S. Army Sgt. Felix Acevedo/1st Air Cavalry Brigade, 1st, U.S. House of Representatives, U.S. Marines 24MEU by Sgt. Daniel Childs, U.S. Navy, U.S. Navy photo by Fire Controlman 2nd Class Nathan Pappas, US Air Force, USCapitol (Public domain). Satellite pictures of July 26, December 25 and December 28, 2026: NASA Worldview. Maps: our own, with NASA Blue Marble.\n\nMusic: our own score, played with the FluidR3 sound library. Narrated with an AI voice. Made with AI from Anthropic, one of the companies named in this video.\n\n#2026 #documentary #yearinreview #worldnews",
@@ -844,6 +887,11 @@
   "subs": 37,
   "videos": [
    {
+    "id": "cqWeD_QXpFw",
+    "views": 0,
+    "likes": 0
+   },
+   {
     "id": "zxJ55MYYov8",
     "views": 0,
     "likes": 0
@@ -860,8 +908,8 @@
    },
    {
     "id": "QQhVd-_lG6Y",
-    "views": 1764,
-    "likes": 32
+    "views": 1779,
+    "likes": 31
    },
    {
     "id": "r00DjfZqYFY",
