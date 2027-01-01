@@ -1,6 +1,50 @@
 {
  "items": [
   {
+   "id": "2026-12-31-kashmir-buried-village",
+   "title": "A Buried Village, One Phone Signal, One Child Alive",
+   "description": "An avalanche buried the village of Gund Gul Sheikh in the Gurez Valley, in Indian-administered Kashmir, and officials believe it took days before anyone outside knew, because roads were blocked and phones were dead. Police say 31 bodies have been found and at least 25 people are missing, while an Indian minister fears more than 65 deaths. Help came after villagers reached a phone signal, and a child was pulled out of the snow alive. Reports differ on the exact day of the avalanche. India and Pakistan both claim Kashmir.\n\nSources: Jammu and Kashmir Police (via Kashmir Life), Al Jazeera, AP, Deccan Herald, Daily Excelsior, Kashmir Images, Kashmir Observer, Kashmir Horizon, The Tribune, Open. Facts as of Thursday, December 31, 2026, about 6 PM US Central.\n\nPictures (file photos, not from the avalanche):\n\"Aru Valley Kashmir\" by Irfanaru, CC0, https://commons.wikimedia.org/wiki/File:Aru_Valley_Kashmir.jpg\n\"Slopes of Mount Apharwat.\" by Rudolph.A.furtado, CC0, https://commons.wikimedia.org/wiki/File:Slopes_of_Mount_Apharwat..JPG\nSatellite map: NASA Blue Marble. Terrain: Mapzen Terrain Tiles, with data courtesy of the U.S. Geological Survey, NOAA, Copernicus and others, https://github.com/tilezen/joerd/blob/master/docs/attribution.md\n\"Habba Khatoon\" by Zahid samoon, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Habba_Khatoon.jpg (license https://creativecommons.org/licenses/by/3.0, cropped)\nSatellite image of 2026-12-31: NASA Worldview, https://worldview.earthdata.nasa.gov\n\"Thajiwas Park, Sonamarg, Jammu and Kashmir, India\" by Original: Ganesh Mohan T Derivative work: UnpetitproleX, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Thajiwas_Park,_Sonamarg,_Jammu_and_Kashmir,_India.jpg (license https://creativecommons.org/licenses/by/4.0, cropped)\n\"Dhaulagiri, Snowstorm, Himalaya, Nepal\" by © Vyacheslav Argenberg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Dhaulagiri,_Snowstorm,_Himalaya,_Nepal.jpg (license https://creativecommons.org/licenses/by/4.0, cropped)\n\"Footprints in the snow on slopes of Mount Apharwat.\" by Rudolph.A.furtado, CC0, https://commons.wikimedia.org/wiki/File:Footprints_in_the_snow_on_slopes_of_Mount_Apharwat..JPG\n\"Gondola phase 1 in march\" by Glotrue, CC0, https://commons.wikimedia.org/wiki/File:Gondola_phase_1_in_march.jpg\n\"Snow-covered park at night in Quebec City\" by Wilfredo Rodríguez (Wilfredor), CC0, https://commons.wikimedia.org/wiki/File:Snow-covered_park_at_night_in_Quebec_City.jpg\n\"Kabru South Peak (122045721)\" by Abhishek Sisodia, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Kabru_South_Peak_(122045721).jpeg (license https://creativecommons.org/licenses/by/3.0, cropped)\nOur own map graphics and music. Narrated with an AI voice.\n\n#kashmir #avalanche #worldnews",
+   "sources": [
+    "https://kashmirlife.net/gurez-avalanche-death-toll-mounts-to-31-25-still-missing-child-rescued-alive-468127/",
+    "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir",
+    "https://www.deccanherald.com/india/jammu-and-kashmir/a-desperate-cry-for-help-from-gurez-kashmirs-mountain-villages-and-their-winter-fears-4273630",
+    "https://www.dailyexcelsior.com/31-bodies-recovered-14-rescued-25-still-trapped-in-gurez-avalanche",
+    "https://thekashmirimages.com/2027/01/01/gurez-avalanche-31-dead-25-missing-as-remote-village-buried-under-snow/",
+    "https://kashmirobserver.net/2026/12/31/mayhem-in-gurez-avalanche-buries-entire-village-60-feared-dead/",
+    "https://thekashmirhorizon.com/2027/01/01/gurez-avalanche-tragedy-31-dead-35-missing-as-search-for-survivors-continues/",
+    "https://openthemagazine.com/india/kashmirs-gurez-avalanche-child-rescued-alive-31-bodies-recovered-search-continues-for-25-missing",
+    "https://www.tribuneindia.com/news/j-k/gurez-avalanche-buried-under-snow-for-4-days-kashmir-boy-pulled-out-alive-in-miraculous-rescue/"
+   ],
+   "checks": [
+    "Days before anyone outside knew: minister Jitendra Singh, likely 2 or 3 days (Al Jazeera, Dec 31); Gurez magistrate, may have been December 27 (Deccan Herald, Dec 31, 19:32 IST); believed Sunday night (Daily Excelsior, Jan 1, 04:15 IST). One PTI report says early Thursday, so the video says 'officials believe' and the description says reports differ",
+    "Heaviest snow in decades: officials via Al Jazeera (Dec 31), Down To Earth in search results. NPR says in a decade",
+    "Blocked roads and dead phones: Kashmir Observer, Deccan Herald, Daily Excelsior (Dec 31)",
+    "A villager walked to a phone signal: Kashmir Images (Jan 1) and Deccan Herald (Dec 31); villagers reached a signal: Al Jazeera with AP",
+    "Neighbors from Hussangam, 2 km away, among the first to help: Daily Excelsior, Kashmir Horizon, Kashmir Images. PTI names soldiers as first, so 'among the first'",
+    "Police on foot, helicopters could not land: Open, Kashmir Images, Daily Excelsior (Dec 31)",
+    "31 bodies, 25 missing: Jammu and Kashmir Police via Kashmir Life (Dec 31, 5:54 PM IST), Open, Daily Excelsior. Other reports say 35 to 40 missing, so 'at least 25'",
+    "More than 65 feared dead: Jitendra Singh via Open, Deccan Herald, Kashmir Observer",
+    "Child pulled out alive: police via Kashmir Life, The Tribune and The Pioneer. Name and day under the snow left out, other survivors exist (6 to 14 reported)",
+    "Newest version searched again about 6:08 PM US Central"
+   ],
+   "long": false,
+   "at": [
+    74.84,
+    34.64
+   ],
+   "place": "Gurez Valley, Indian-administered Kashmir",
+   "topic": "Weather and disasters",
+   "stories": [],
+   "state": "posted",
+   "video": "1Kiwcg_IdqI",
+   "when": 1798765200.0,
+   "sent_at": 1798765200.0,
+   "pic": "p/2026-12-31-kashmir-buried-village.jpg",
+   "fb": {
+    "link": ""
+   }
+  },
+  {
    "id": "2026-12-31-storm-peak-by-county",
    "title": "When Does the Storm Peak in YOUR County?",
    "description": "The worst of Southern California's New Year's storm is forecast from late Thursday night into Friday afternoon in Los Angeles County, and by about 6 AM Friday heavier rain should spread across San Diego County. The flash flood risk from Ventura to San Diego is at level 4 of 4, the highest, from 4 AM Friday to 4 AM Saturday. In Orange County and the Inland Empire the rain is expected to pick up again after midnight, and rivers in Ventura County should peak around 8 AM Friday. Forecasts can change: find official warnings at weather.gov.\n\nSources: National Weather Service (Los Angeles, San Diego), NOAA Weather Prediction Center, ABC7, CBS Los Angeles, Patch, AP. Facts as of Thursday, December 31, 2026, about 1 PM Pacific.\nWeather animation: forecast of NOAA's GFS model, run of December 31, 12:00 UTC. A forecast can change.\nFlash flood risk areas: NOAA Weather Prediction Center\nSatellite map: NASA Blue Marble. Terrain: Mapzen Terrain Tiles, with data courtesy of the U.S. Geological Survey, NOAA, Copernicus and others, https://github.com/tilezen/joerd/blob/master/docs/attribution.md\nOur own map graphics. Narrated with an AI voice.\n\n#california #weather #losangeles",
@@ -705,13 +749,18 @@
   "subs": 32,
   "videos": [
    {
+    "id": "1Kiwcg_IdqI",
+    "views": 0,
+    "likes": 0
+   },
+   {
     "id": "QQhVd-_lG6Y",
-    "views": 744,
+    "views": 753,
     "likes": 18
    },
    {
     "id": "r00DjfZqYFY",
-    "views": 402,
+    "views": 408,
     "likes": 4
    },
    {
@@ -726,7 +775,7 @@
    },
    {
     "id": "IdrDpQlGCaU",
-    "views": 642,
+    "views": 637,
     "likes": 15
    },
    {
@@ -736,7 +785,7 @@
    },
    {
     "id": "NvZZK7Zc1IA",
-    "views": 2279,
+    "views": 2266,
     "likes": 37
    },
    {
@@ -761,7 +810,7 @@
    },
    {
     "id": "eRTZLdKXsx4",
-    "views": 1251,
+    "views": 1249,
     "likes": 16
    },
    {
