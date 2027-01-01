@@ -841,76 +841,92 @@
   ]
  },
  "trends": {
-  "updated_at": 1798835404,
+  "updated_at": 1798846189,
   "stories": [
    {
-    "topic": "The California storm moves east: the first big storm of 2027 is forecast to reach dozens of states, just as millions travel home",
-    "where": "United States: Southwest, Rockies, Plains, Upper Midwest",
+    "topic": "URGENT: The US and Israel launch a new wave of strikes on Iran, and Iran fires missiles at Israel",
+    "where": "Iran, Israel, United States",
     "strength": "rising",
     "outlets": [
-     "Fox Weather",
-     "AccuWeather",
-     "Meteored (theweather.com)"
+     "AP",
+     "ABC7",
+     "CNN",
+     "Fox News",
+     "Haaretz",
+     "The Jerusalem Post",
+     "Axios"
     ],
-    "why": "Fox Weather calls it the first storm of 2027 to affect dozens of states, and it meets the last weekend of the holiday travel season.",
-    "until": 1798999200,
-    "source": "https://www.foxweather.com/weather-news/first-major-storm-2027-snow-severe-weather-forecast"
+    "why": "It started about 4:40 PM US Central on Friday, President Trump announced a joint campaign with Israel, and CNN says these are the first renewed US-Israeli strikes in more than three months.",
+    "until": 1798912800,
+    "source": "https://abc7.com/post/us-strikes-iran-president-donald-trump-says-united-states-israel-have-launched-joint-campaign/20219798/"
    },
    {
-    "topic": "New on Storm Eric: about 400,000 homes without power in France, and Switzerland and southern Germany get the worst of it tonight",
-    "where": "France, Switzerland, Germany, United Kingdom, Belgium",
+    "topic": "New on Storm Eric: 550,000 homes in France without power, and two regions on the Atlantic spend the night on red flood alert",
+    "where": "France, then Switzerland and Germany",
     "strength": "peak",
     "outlets": [
      "Reuters",
-     "AP",
-     "ABC News",
-     "The Washington Post"
+     "France 2 / franceinfo",
+     "CNews",
+     "RTBF",
+     "AP"
     ],
-    "why": "The number of homes without power jumped from about 52,000 this morning to about 400,000 by 3 PM in France, trains stopped in the north and west, and it is a big travel day.",
-    "until": 1798912800,
-    "source": "https://tribune.com.pk/story/2648465/storm-eric-cuts-power-to-hundreds-of-thousands-in-france-disrupts-transport"
+    "why": "The number rose from 52,000 in the morning to about 400,000 at 3 PM and 550,000 by 7 PM Paris time, and trains stopped on a big travel day.",
+    "until": 1798934400,
+    "source": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/la-tempete-eric-balaie-la-france-les-landes-et-la-gironde-en-vigilance-rouge_8352671.html"
    },
    {
-    "topic": "New on Iran: Tehran says it is ready for war, Trump says nothing is imminent, and oil jumped more than 5% in a day",
-    "where": "Iran, Strait of Hormuz, United States",
+    "topic": "After Arizona: winter storm warnings for Colorado start Saturday morning, and the Pacific coast gets new ones from Saturday afternoon",
+    "where": "United States: Colorado, New Mexico, northern California, southern Oregon, then the Plains",
     "strength": "rising",
     "outlets": [
-     "Reuters",
-     "ABC News (Australia)",
-     "Gulf News",
-     "The Times of Israel"
+     "National Weather Service",
+     "NWKS Radio"
     ],
-    "why": "Reuters reports that US security officials discussed options for new strikes on Wednesday, and oil prices rose on Thursday.",
-    "until": 1798956000,
-    "source": "https://www.hawaiitribune-herald.com/2027/01/01/nation-world-news/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes/"
+    "why": "It is the last weekend of holiday travel, and the National Weather Service kept or added winter storm warnings in several states on Friday afternoon.",
+    "until": 1798999200,
+    "source": "https://www.weather.gov/wwamap/wwatxtget.php?cwa=usa&wwa=all"
+   },
+   {
+    "topic": "The US raises its tariff on Canadian cars to 35% and bans Chinese cars until 2042, and both countries protest",
+    "where": "United States, Canada, China",
+    "strength": "peak",
+    "outlets": [
+     "Reuters",
+     "CNN",
+     "ABC News",
+     "CTV News",
+     "The Irish Times"
+    ],
+    "why": "Both steps came within about a day, and China's commerce ministry promised countermeasures on Friday.",
+    "until": 1799020800,
+    "source": "https://abcnews.com/Politics/trump-raises-tariffs-canadian-cars-auto-parts-35/story?id=139289412"
+   },
+   {
+    "topic": "Born one day too late: in the UK, nobody born from January 1, 2009 on can ever be sold cigarettes",
+    "where": "United Kingdom, Maldives, New Zealand",
+    "strength": "peak",
+    "outlets": [
+     "Reuters",
+     "The Guardian (via Periskopi)",
+     "Gujarat Samachar"
+    ],
+    "why": "The law took effect on Friday, and Reuters calls the UK the first country in Europe to enforce such a ban.",
+    "until": 1799020800,
+    "source": "https://english.gujaratsamachar.com/news/international/britain-bars-tobacco-sales-for-life-to-those-born-from-2009-a-first-in-europe-96590036069"
    },
    {
     "topic": "SPORTS: The Rose Bowl game is postponed because of weather for the first time in its history, to Saturday",
     "where": "Pasadena, California, United States",
-    "strength": "peak",
+    "strength": "fading",
     "outlets": [
      "CBS Sports",
      "AP",
-     "ESPN",
-     "Fox News"
+     "ESPN"
     ],
-    "why": "Organizers moved the playoff quarterfinal between Texas and Wake Forest on Friday afternoon, after saying all week that it would be played.",
+    "why": "The playoff quarterfinal between Texas and Wake Forest was moved on Friday because of the California storm.",
     "until": 1798923600,
     "source": "https://www.cbssports.com/college-football/news/rose-bowl-postponed-to-saturday-for-first-time-due-to-storm/"
-   },
-   {
-    "topic": "Russia and Ukraine swap 700 prisoners around a New Year truce, and each side says the other broke it",
-    "where": "Ukraine, Russia, Belarus",
-    "strength": "peak",
-    "outlets": [
-     "AP",
-     "ABC News (Australia)",
-     "Euronews",
-     "Al Arabiya"
-    ],
-    "why": "350 soldiers from each side went home on Thursday, and AP calls it part of the largest exchange since the full-scale invasion almost five years ago.",
-    "until": 1798912800,
-    "source": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
    }
   ]
  },
@@ -920,12 +936,12 @@
   "videos": [
    {
     "id": "nvAFxkI6VJI",
-    "views": 254,
+    "views": 302,
     "likes": 6
    },
    {
     "id": "cqWeD_QXpFw",
-    "views": 772,
+    "views": 830,
     "likes": 16
    },
    {
@@ -935,22 +951,22 @@
    },
    {
     "id": "hh8ZLeSVvS8",
-    "views": 5,
+    "views": 4,
     "likes": 3
    },
    {
     "id": "1Kiwcg_IdqI",
-    "views": 18,
+    "views": 17,
     "likes": 3
    },
    {
     "id": "QQhVd-_lG6Y",
-    "views": 1988,
+    "views": 1993,
     "likes": 31
    },
    {
     "id": "r00DjfZqYFY",
-    "views": 806,
+    "views": 812,
     "likes": 4
    },
    {
@@ -970,12 +986,12 @@
    },
    {
     "id": "Iw3dTo6zBSw",
-    "views": 433,
+    "views": 432,
     "likes": 10
    },
    {
     "id": "NvZZK7Zc1IA",
-    "views": 2647,
+    "views": 2653,
     "likes": 38
    },
    {
@@ -985,7 +1001,7 @@
    },
    {
     "id": "vdB_uv9LRVU",
-    "views": 2443,
+    "views": 2447,
     "likes": 34
    },
    {
