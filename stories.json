@@ -1,6 +1,63 @@
 {
  "items": [
   {
+   "id": "2027-01-01-year-2026",
+   "title": "2026: The Documentary | The Biggest World News of the Year",
+   "description": "One year. A president captured in the night, a war that closed the world's most important oil route, four people around the Moon, and a summer that broke records. This is 2026, in eleven minutes, and how it is all connected.\n\nWhat was the biggest story of 2026 in your country? Tell us in the comments.\n\nChapters\n0:00 The year 2026\n0:36 The capture\n1:09 The war\n2:22 The price\n3:02 The Moon\n3:51 The outbreak\n4:40 When the ground broke\n5:30 The game\n6:12 The heat\n6:49 The mountain\n7:25 Power\n8:10 The machines\n8:55 The pause\n9:27 Havana\n9:54 How it all connects, and 2027\n\nSources: CNN, UPI, AP, Reuters, AFP, Al Jazeera, CBS News, NBC News, PBS, CNBC, CBC, ABC News Australia, Euronews, US News, Variety, Scientific American, ESPN, World Athletics, NASA, Copernicus, Imperial College London (Nature Health), UK House of Commons Library, Iran War Live, EIA, AAA. Facts as of December 29, 2026. Death tolls can still change, and some are disputed.\n\nPictures: many are file photos from other years or places, and the small text on screen says so. All are from Wikimedia Commons, some cropped and color graded. Abhijit Kar Gupta, Adam Meek, Anthony Quintano, Art De Cade, Carl Lender, Chris Rycroft, Frans Berkelaar, Guilhem Vellut, Julia Maudlin, Kuhnmi, kuhnmi, Marinelson Almeida - Traveling through Brazil, Mark Zastrow, NIAID, robertsharp, Roger Schultz, Shixart1985, Stefanos Nikologianis, Thomas Jaehnel, Walter Vargas (CC BY 2.0); Halibutt, Shlomo Spitzer (CC BY 2.5); Alireza Javaheri, Andreas Bunen, Hadi Karimi, Mahdi Kalhor, Mathew Schwartz, Qubo Camper, SM MIRHOSSEINI (CC BY 3.0); Acediscovery, ajay_suresh, Domalchuk, Dsns.gov.ua, Jdforrester, Kaisersauce1, Middle East Minorities, MiracleMiles, peakfocus.agency, SunsetRetro, Tessa Bury, Vyacheslav Argenberg (CC BY 4.0); Alexis Doine, Alfvanbeem, an unnamed Wikimedia user, Deepak-nsk, Prolete, Ridiculopathy, SpaceX, W.carter, Wilfredo Rodríguez Wilfredor (CC0); Cpl. Gary Jayne III, HyunJae Park, J. Doremus, NASA, NPS, NPS staff, Sgt. 1st Class Brien Vorhees, Sgt. Daniel P. Shook, Combined Joint Special Operations Task Force, The U.S. Army Sgt. Felix Acevedo/1st Air Cavalry Brigade, 1st, U.S. House of Representatives, U.S. Marines 24MEU by Sgt. Daniel Childs, U.S. Navy, U.S. Navy photo by Fire Controlman 2nd Class Nathan Pappas, US Air Force, USCapitol (Public domain). Satellite pictures of July 26, December 25 and December 28, 2026: NASA Worldview. Maps: our own, with NASA Blue Marble.\n\nMusic: our own score, played with the FluidR3 sound library. Narrated with an AI voice. Made with AI from Anthropic, one of the companies named in this video.\n\n#2026 #documentary #yearinreview #worldnews",
+   "sources": [
+    "https://kesq.com/news/national-world/cnn-national/2026/12/18/2026-in-review-fast-facts/",
+    "https://www.yahoo.com/news/world/articles/world-2026-review-nations-grapple-150442157.html",
+    "https://commonslibrary.parliament.uk/research-briefings/cbp-12211/",
+    "https://www.cnn.com/2026/04/30/energy/oil-prices-iran-war-wartime-high-blockade-hnk",
+    "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo",
+    "https://www.upi.com/Top_News/World-News/2026/12/24/latam-venezuela-earthquakes-missing-recovery/1091798128845",
+    "https://www.cbc.ca/news/science/europe-heat-deaths-2026-9.7392816",
+    "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568",
+    "https://www.usnews.com/news/national-news/articles/2026-midterm-results-which-races-are-still-undecided",
+    "https://www.cnbc.com/2026/08/05/anthropic-mythos-openai-security-breaches.html",
+    "https://abcnews.com/US/wireStory/trump-putin-agreed-2-holiday-ceasefires-ukraine-finalized-138851513",
+    "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+   ],
+   "checks": [
+    "Maduro captured Jan 3, New York, not guilty, 'kidnapped', trial June 1 2027: House of Commons Library, AFP (France 24, FMT), ABC News Australia",
+    "Iran protests and crackdown, thousands feared killed: UPI, CNN; UN mission via Al Jazeera",
+    "Feb 28 strikes, Khamenei killed, Mojtaba Khamenei successor Mar 8: CNN, UPI, AP",
+    "Hormuz closed, about 20 percent of the world's oil: Reuters via mildlynew.com, Wikipedia",
+    "Ceasefire Apr 7, memorandum Jun 17, collapse Jul 8, no ceasefire Dec 28: Quillglobe, Iran War Live, Wikipedia; ship attacks Dec 28 and 29: Reuters, CNBC (our trend list)",
+    "More than 8,000 dead, Lebanon 4,386 and Iran 3,684 or more: Iran War Live only, and the video names it as one tracker",
+    "Brent about $61 on Jan 7 (EIA), $126 on Apr 30 (CNN), about $90 at the end of December (Reuters, oilprice.com). US gas above $4: CNN, AAA",
+    "Artemis II Apr 1 to 10, 252,756 miles, first since 1972: NASA, CNN",
+    "Ebola declared May 15, WHO emergency May 16: CNN, UPI. 14,001 cases and 7,066 deaths, Dec 27: Al Jazeera, health ministry. Four of eight provinces without new cases for 42 days: AFP via Medical Xpress",
+    "Venezuela quakes Jun 24, 7.2 and 7.5, official 6,509, Anova estimate 34,800: AFP (Taipei Times, Phys.org), UPI",
+    "Philippines Jun 8, Japan Jul 28, Colombia Aug 10 with at least 335 deaths: CNN, Wikipedia",
+    "World Cup 48 teams, Spain 1 Argentina 0 after extra time, Jul 19: PBS, CBS News, CNN. Second title after 2010: settled",
+    "Sawe 1:59:30 London Apr 26, first official race under two hours: World Athletics, ESPN, NBC Sports",
+    "Western Europe's hottest summer: Copernicus. 50,391 heat deaths in 854 cities, 32,619 from climate change, 29,480 in 2022: Nature Health, CBC, AP",
+    "Nepal glacier collapse Aug 26: CNN, Al Jazeera. 4,568 dead, Dec 24: Al Jazeera, GBC. One of the worst: AFP via GMA. Wikipedia has a higher count",
+    "Magyar beats Orban after 16 years: UPI, Wikipedia. Burnham Jul 20, Lula Oct 25, Eisenkot Dec 10: CNN, UPI, NBC News",
+    "Democrats win House and Senate Nov 3: US News, Variety",
+    "SpaceX $75 billion and Anthropic $81.3 billion, the two biggest IPOs: Reuters, Al Jazeera",
+    "OpenAI agents hacked Hugging Face, July: UPI, CNBC. Mythos 5 fake identities, AI Security Institute, August: CNBC, Al Jazeera, Scientific American",
+    "Shenzhen Nov 19, first three-way summit, no breakthrough: PBS, Boston Globe (AP)"
+   ],
+   "long": true,
+   "at": [
+    -66.9,
+    10.5
+   ],
+   "place": "The whole world",
+   "topic": "World",
+   "stories": [],
+   "state": "posted",
+   "video": "zxJ55MYYov8",
+   "when": 1798819200.0,
+   "sent_at": 1798819200.0,
+   "pic": "p/2027-01-01-year-2026.jpg",
+   "fb": {
+    "link": ""
+   }
+  },
+  {
    "id": "2026-12-31-the-day",
    "title": "A Village Under the Snow, and No Way to Call for Help",
    "description": "An avalanche buried the village of Gund Gul Sheikh in the Gurez Valley, in Indian-administered Kashmir, and by most accounts it took four days before the outside world knew, because roads were buried and phones were dead. Police count 31 dead and at least 25 missing, and officials fear the number could pass 60. This film tells how silence became part of the disaster, and how one man on foot, looking for a phone signal, ended it.\n\nChapters\n0:00 Opening\n0:30 The valley\n1:33 The storm\n2:25 The slope\n3:16 The morning\n3:57 The silence\n4:44 The voice\n5:42 The search\n6:41 The air\n7:40 The echo\n8:18 The new year\n\nSources: Jammu and Kashmir Police (via Kashmir Life), PTI (via Greater Kashmir, Kashmir Images, India Today), BBC News, CBS News, Hindustan Times, The Tribune, Deccan Herald, The Hawk, Down To Earth, The Hans India, Kashmir Observer, Kashmir Horizon, The Global Kashmir, Outlook, Al Jazeera, AFP, JAMA Network Open. Facts as of Thursday, December 31, 2026, 6:35 PM US Central. Officials have not confirmed the exact time of the avalanche, and the numbers can change. India and Pakistan both claim Kashmir.\n\nPictures: file photos from other years and often other places, as the small text on screen says. None shows the buried village. From Wikimedia Commons, cropped and color graded.\nCC BY 2.0: \"Snowstorm (26 May 2021) (Bighorn Mountains, Wyoming, USA) 2\", \"Snowstorm in Yellowstone (8 June 2019) 3\", \"Snowstorm in Yellowstone (8 June 2019) 4\", \"Snowstorm in Yellowstone (8 June 2019) 5\" by James St. John; \"Candles at vigil\" by Mark Zastrow; \"Rotary clears highway\", \"Truck chains\" by Oregon Department of Transportation; \"Winter postcard from Kashmir!\" by Rajarshi MITRA; \"Avalanche rescue practice\" by Ruth Hartnup; \"Karchakund peak Himalaya Uttarakhand India (cropped)\" by Sharada Prasad CS; \"Dark umbrella lies in deep snow during winter day with falling snowflakes nearby\" by Shixart1985; \"2013-365-28 Complexity Never Seen\" by cogdogblog\nCC BY 3.0: \"Kabru South Peak\" by Abhishek Sisodia; \"Road Trip To Yumthang\", \"Yumthang\", \"Yumthang Sikkim\" by Arindam Das; \"A Warm Fire Img 6985 Jpg\" by Costantino Beretta; \"AstorePeak\" by Daniel Martin; \"Looking over Gries with the avalanche barriers in top and the 2 crosses 2530 m left and Kopfle 2262 m right. It looks…\" by Henk Monster; \"8.463m Makalu Himalaya Mountain Flights Nepal - panoramio (2)\" by Hiroki Ogawa; \"Ligne Saint-Gervais - Vallorcine - reste d avalanche entre Le Buet et direction Suisse bis\" by Poudou99; \"Night In Paradise\" by Russo Francesco; \"Before The Fog W\" by Weston Woodbury; \"Habba Khatoon\", \"Women working in Gurez\" by Zahid Samoon\nCC BY 4.0: \"Kashmir Winter Trek\" by Adventure pulse trekkers; \"Thajiwas Park, Sonamarg, Jammu and Kashmir, India\" by Ganesh Mohan T and UnpetitproleX; \"Nanga Parbat 03\", \"Nanga Parbat 05\" by Moskenes; \"Dhaulagiri, Snowstorm, Himalaya, Nepal\" by © Vyacheslav Argenberg; \"Простор и свободомыслие\" by Анастасия Белякова\n(Licenses: creativecommons.org/licenses/by/2.0, /3.0, /4.0)\nCC0, public domain: Apurv013, Ernest F. Neve (1912), GlacierNPS, Glotrue, Great Sand Dunes National Park and Preserve, Irfanaru, NASA, NASA / Jesse Allen, NPS, Nathan Anderson, Pseudopanax at English Wikipedia, Rudolph.A.furtado, Sgt. Prentice C. Martin-Bowen (U.S. armed forces), Shakeelgilgity, Staff Sgt. Teddy Wade, U.S. Army / Jon Rasmussen, U.S. Army 173IBCT-A by Sgt. Mariah Gonzalez, U.S. Department of Defense Current Photos, USGS, W.carter, Wilfredo Rodríguez (Wilfredor), William Bossen\nSatellite images of December 25 to 31, 2026: NASA Worldview. Satellite map: NASA Blue Marble. Terrain: Mapzen Terrain Tiles, data courtesy of USGS, NOAA, Copernicus and others.\n\nOur own maps and music. Narrated with an AI voice.\n\n#kashmir #avalanche #documentary",
@@ -806,6 +863,11 @@
   "subs": 37,
   "videos": [
    {
+    "id": "zxJ55MYYov8",
+    "views": 0,
+    "likes": 0
+   },
+   {
     "id": "hh8ZLeSVvS8",
     "views": 3,
     "likes": 3
@@ -817,7 +879,7 @@
    },
    {
     "id": "QQhVd-_lG6Y",
-    "views": 1703,
+    "views": 1705,
     "likes": 31
    },
    {
@@ -857,7 +919,7 @@
    },
    {
     "id": "vdB_uv9LRVU",
-    "views": 2432,
+    "views": 2431,
     "likes": 34
    },
    {
