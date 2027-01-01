@@ -1,6 +1,49 @@
 {
  "items": [
   {
+   "id": "2027-01-01-arizona-snow-tonight",
+   "title": "Driving Through Arizona Tonight? See This First",
+   "description": "A winter storm is moving from California into northern Arizona tonight, and the National Weather Service forecasts 8 to 12 inches of snow in Flagstaff by Saturday evening, with gusts up to 50 miles an hour. It says travel is not recommended there from midnight to 8 PM on Saturday, January 2, 2027, while Sunday is forecast to be mostly sunny. Mountains in southern Utah and around Silverton, Colorado, are next, and on Sunday thunderstorms could stretch from Texas to Iowa. Forecasts change: weather.gov for warnings, az511.gov for Arizona roads.\n\nSources: National Weather Service (Flagstaff, Salt Lake City, Grand Junction, Reno, Weather Prediction Center), Caltrans, SFGate, KOLO, Fox Weather. Facts as of Friday, January 1, 2027, about 3 PM US Central.\n\nPictures:\n\"Grand Canyon National Park Winter Storm from Mather Point (Feb. 2011) -0302 (13235828353)\" by Grand Canyon National Park, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Grand_Canyon_National_Park_Winter_Storm_from_Mather_Point_(Feb._2011)_-0302_(13235828353).jpg (license https://creativecommons.org/licenses/by/2.0, cropped)\nSatellite image of 2026-12-31: NASA Worldview, https://worldview.earthdata.nasa.gov\nWeather animation: forecast of NOAA's GFS model, run of January 1, 12:00 UTC. A forecast can change.\nSatellite map: NASA Blue Marble.\nOur own map graphics and drawings. Narrated with an AI voice.\n\n#arizona #flagstaff #winterstorm",
+   "sources": [
+    "https://forecast.weather.gov/product.php?site=FGZ&issuedby=FGZ&product=WSW&format=txt&version=1&glossary=0",
+    "https://forecast.weather.gov/MapClick.php?textField1=35.19&textField2=-111.65",
+    "https://forecast.weather.gov/product.php?site=SLC&issuedby=SLC&product=WSW&format=txt&version=1&glossary=0",
+    "https://forecast.weather.gov/product.php?site=GJT&issuedby=GJT&product=WSW&format=txt&version=1&glossary=0",
+    "https://forecast.weather.gov/product.php?site=NWS&issuedby=SPD&product=PMD&format=txt&version=1&glossary=0",
+    "https://forecast.weather.gov/wwamap/wwatxtget.php?cwa=REV&wwa=blizzard+warning",
+    "https://www.foxweather.com/weather-news/first-major-storm-2027-snow-severe-weather-forecast",
+    "https://kolotv.com/2026/12/31/i80-closes-amid-heavy-snowfall",
+    "https://www.sfgate.com/bayarea/article/bay-area-storm-updates-22604388.php"
+   ],
+   "checks": [
+    "Flagstaff 8 to 12 inches, gusts 35 to 50 mph, travel not recommended, midnight to 8 PM MST Saturday: NWS Flagstaff warning, Jan 1, 11:19 AM MST (opened). Some local outlets forecast more, up to 16 inches",
+    "Flagstaff on Sunday mostly sunny: NWS point forecast, Jan 1, 1:36 PM MST (opened)",
+    "Storm moves from California to the Four Corners, then the Plains: Fox Weather, Jan 1, 3:03 PM ET, and NWS Weather Prediction Center, 2:13 PM ET (both opened)",
+    "Drivers stuck on New Year's Eve: I-80 closed from Colfax to the Nevada line, traffic near a standstill at Kingvale: Caltrans via KOLO and SFGate (read in search results). It reopened later",
+    "'Where you are now is likely where you will need to stay into the start of the new year': NWS Reno blizzard warning for the Sierra, Dec 30 (read in search results on weather.gov, also SFGate and Yahoo)",
+    "Southern Utah 1 to 2 feet above 8,000 feet, locally up to 30 inches near Brian Head: NWS Salt Lake City, Jan 1, 5:09 AM MST (opened)",
+    "Silverton, Colorado area 8 to 16 inches, 5 AM Saturday to 8 AM Sunday: NWS Grand Junction, Jan 1, 11:27 AM MST (opened)",
+    "Sunday thunderstorms from Texas to Iowa: NWS Weather Prediction Center, Jan 1, 2:13 PM ET (opened)",
+    "The moving rain and snow is NOAA's GFS forecast of 12:00 UTC, shown with date and hour in Mountain Time"
+   ],
+   "long": false,
+   "at": [
+    -111.65,
+    35.2
+   ],
+   "place": "Flagstaff, Arizona, United States",
+   "topic": "Weather and disasters",
+   "stories": [],
+   "state": "posted",
+   "video": "nvAFxkI6VJI",
+   "when": 1798840800.0,
+   "sent_at": 1798840800.0,
+   "pic": "p/2027-01-01-arizona-snow-tonight.jpg",
+   "fb": {
+    "link": ""
+   }
+  },
+  {
    "id": "2027-01-01-altadena-two-homes",
    "title": "Two Homes Gone in Two Years. Fire, Then a Tornado",
    "description": "A man in Altadena, near Los Angeles, lost his house in the Eaton Fire in January 2025, and on Thursday, December 31, 2026, a tornado rolled the trailer he was living in 20 to 30 yards with him inside. He came out without serious injuries and then searched the wreck for his laptop and his wallet, the same two things he had taken when he fled the fire. The National Weather Service rated the tornado EF0, the lowest level, with winds of about 80 miles an hour, and its survey lists no deaths or injuries. On New Year's Day the Los Angeles area got its first tornado watch since 2005. Official warnings: weather.gov.\n\nSources: National Weather Service Los Angeles, ABC7, CBS Los Angeles, MyNewsLA, CNN, AP, CAL FIRE. Facts as of Friday, January 1, 2027, about 11 AM US Central.\n\nPictures (file photo, not his home):\n\"Destroyed home and vehicle caused by the Eaton Fire, 2025\" by unspecified, made via public record request of CA State, Public domain, https://commons.wikimedia.org/wiki/File:Destroyed_home_and_vehicle_caused_by_the_Eaton_Fire,_2025.jpg\nSatellite map: NASA Blue Marble. Terrain: Mapzen Terrain Tiles, with data courtesy of the U.S. Geological Survey, NOAA, Copernicus and others, https://github.com/tilezen/joerd/blob/master/docs/attribution.md\nOur own map graphics and drawings. Narrated with an AI voice.\n\n#altadena #losangeles #weather",
@@ -876,9 +919,14 @@
   "subs": 38,
   "videos": [
    {
+    "id": "nvAFxkI6VJI",
+    "views": 0,
+    "likes": 0
+   },
+   {
     "id": "cqWeD_QXpFw",
-    "views": 585,
-    "likes": 16
+    "views": 620,
+    "likes": 15
    },
    {
     "id": "zxJ55MYYov8",
