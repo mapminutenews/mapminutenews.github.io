@@ -755,106 +755,87 @@
   ]
  },
  "trends": {
-  "updated_at": 1798759791,
+  "updated_at": 1798821013,
   "stories": [
    {
-    "topic": "New on Storm Eric: Normandy and the region around Nantes stop their regional trains for all of New Year's Day, and a snow warning covers London",
-    "where": "France, United Kingdom",
-    "strength": "rising",
-    "outlets": [
-     "Sortir a Paris",
-     "Travelling for Business",
-     "Travel And Tour World",
-     "Newbury Today"
-    ],
-    "why": "It arrives on the day many people travel home: Meteo-France has more than 50 departments on orange alert for wind or for rain and flooding, according to Sortir a Paris.",
-    "until": 1798837200,
-    "source": "https://www.sortiraparis.com/en/news/in-paris/articles/362686-storm-eric-in-ile-de-france-rer-and-transilien-service-forecasts-for-january-1"
-   },
-   {
-    "topic": "New on the California storm: more evacuation orders before the peak tonight, now also in Orange County",
+    "topic": "URGENT: The worst of the storm is over Los Angeles now: flash flood warning, and the first tornado watch there in more than 20 years",
     "where": "Southern California, United States",
     "strength": "peak",
     "outlets": [
      "CNN",
-     "AP (via PBS)",
-     "USA Today (via Yahoo)",
-     "NPR",
-     "Patch"
+     "ABC7 Los Angeles",
+     "KTLA",
+     "The Weather Channel"
     ],
-    "why": "CNN runs live updates on it: the heaviest rain and strongest wind are expected from late tonight into Friday, and more than 200 properties in the city of Los Angeles are under evacuation orders.",
+    "why": "CNN runs it as live updates: the flood risk is at the highest level, 4 of 4, debris flows came down overnight in parts of Los Angeles, and the weather service confirmed a tornado in Altadena on Thursday.",
     "until": 1798891200,
-    "source": "https://www.pbs.org/newshour/nation/massive-winter-storm-drenches-southern-california-while-blizzard-conditions-hit-the-mountains"
+    "source": "https://edition.cnn.com/weather/live-news/california-storms-rain-snow-el-nino"
    },
    {
-    "topic": "New: the US bans sending money to Somalia, a country where money from abroad equals almost a quarter of the economy",
-    "where": "Somalia, United States",
-    "strength": "rising",
-    "outlets": [
-     "Al Jazeera",
-     "CBS News",
-     "NBC News",
-     "TRT Afrika"
-    ],
-    "why": "Trump signed the order on Wednesday evening, and it stops people in the US from sending money to relatives there for food and medicine.",
-    "until": 1798956000,
-    "source": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us"
-   },
-   {
-    "topic": "New on the Kashmir avalanche: a boy is pulled out of the snow alive, while the search for 25 missing people had to pause",
-    "where": "Gurez Valley, Indian-administered Kashmir",
+    "topic": "New on Storm Eric: about 52,000 homes lose power in France, trains stop in the west and snow disrupts Wales and England",
+    "where": "France, United Kingdom, Germany",
     "strength": "peak",
     "outlets": [
-     "NPR",
-     "Al Jazeera",
-     "The Tribune (India)",
-     "India TV",
-     "Kashmir Life"
+     "AP",
+     "BBC",
+     "The Connexion (France)",
+     "Yahoo News UK"
     ],
-    "why": "A whole mountain village was buried in the heaviest snowfall in decades, and one child survived.",
-    "until": 1798869600,
-    "source": "https://www.tribuneindia.com/news/j-k/gurez-avalanche-buried-under-snow-for-4-days-kashmir-boy-pulled-out-alive-in-miraculous-rescue/"
+    "why": "It hit on New Year's Day, when many people travel home, with weather alerts for about two-thirds of France and delays and cancellations expected at Paris airports.",
+    "until": 1798891200,
+    "source": "https://mymotherlode.com/news/europe/11426279/storm-eric-slams-france-snarling-holiday-travel-with-wind-rain-and-snow.html"
    },
    {
-    "topic": "New: 22 ships hit in the Strait of Hormuz in December, and oil ends the year about 6 to 7% higher in one day",
-    "where": "Strait of Hormuz, Iran",
+    "topic": "The storms leave California this weekend: which roads and airports on the way home are next",
+    "where": "United States: Sierra Nevada, Southwest, Rockies, Plains",
     "strength": "rising",
     "outlets": [
-     "Al Jazeera",
-     "UPI",
-     "Forbes",
-     "The Defense Post"
+     "AccuWeather",
+     "The Weather Channel",
+     "NOAA Weather Prediction Center"
     ],
-    "why": "Al Jazeera leads with it, and Trump told Axios today that he has not decided on new strikes against Iran.",
-    "until": 1798869600,
-    "source": "https://thedefensepost.com/2026/12/31/hormuz-ships-struck-december/"
+    "why": "Millions travel home on the first weekend of 2027, and the storms move inland while new ones line up for the Northwest.",
+    "until": 1798977600,
+    "source": "https://www.accuweather.com/en/travel/weather-travel-troubles-to-expand-as-millions-head-home-during-1st-weekend-of-2027/1982949"
    },
    {
-    "topic": "The US puts a 15% tariff on refined copper from midnight Eastern time, 30% a year later",
-    "where": "United States, Chile, Canada, Peru, DR Congo",
+    "topic": "From today nobody born in 2009 or later can ever legally be sold tobacco in the UK",
+    "where": "United Kingdom, Maldives",
     "strength": "peak",
     "outlets": [
-     "CNBC",
-     "CBC",
-     "Reuters (via Investing.com)",
-     "RTE"
+     "Al Jazeera",
+     "Reuters",
+     "ABC News (Australia)"
     ],
-    "why": "Copper is in wires, phones, cars and houses, and US copper prices jumped the most since July 2025.",
-    "until": 1798912800,
-    "source": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+    "why": "The law took effect at midnight, and Reuters calls Britain the first country in Europe to enforce such a rule.",
+    "until": 1798934400,
+    "source": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force"
    },
    {
-    "topic": "SPORTS: The Rose Bowl is still on for Friday although the storm peaks over Pasadena that day",
+    "topic": "New: China vows to hit back after the US bans Chinese cars until at least 2042, and US tariffs on Canadian cars go up to 35%",
+    "where": "United States, China, Canada",
+    "strength": "rising",
+    "outlets": [
+     "CNN",
+     "Reuters",
+     "Al Jazeera"
+    ],
+    "why": "Both moves came within two days, China answered on Friday, and they decide which cars people can buy and where they are built.",
+    "until": 1799020800,
+    "source": "https://www.usnews.com/news/top-news/articles/2027-01-01/china-vows-countermeasures-over-us-law-banning-chinese-cars"
+   },
+   {
+    "topic": "SPORTS: The Rose Bowl is still on tonight in the rain, although its parade was moved for the first time because of weather",
     "where": "Pasadena, California, United States",
-    "strength": "rising",
+    "strength": "peak",
     "outlets": [
+     "CBS Sports",
      "Yahoo Sports",
-     "Sports Illustrated",
-     "FootballScoop"
+     "USA Today Network (via Galveston Daily News)"
     ],
-    "why": "The parade was moved by weather for the first time in its history, but organizers say Texas and Wake Forest will play as scheduled \"at this time\", at 7 PM US Central on Friday.",
-    "until": 1798844400,
-    "source": "https://www.footballscoop.com/2026/12/31/rose-parade-postponed-first-time-ever-rose-bowl-still-on"
+    "why": "Texas and Wake Forest play a playoff quarterfinal at 7 PM US Central in the same area that is under the flood threat today.",
+    "until": 1798848000,
+    "source": "https://www.cbssports.com/college-football/news/rose-bowl-2027-weather-forecast-rain-texas-wake-forest/"
    }
   ]
  },
