@@ -390,6 +390,42 @@
    }
   },
   {
+   "id": "2027-01-02-sunrise-at-10",
+   "title": "Why the Sun Rises at 10 AM in This City",
+   "description": "In Kashgar, in the far west of China, the sun comes up at about 10:16 AM this Saturday, January 2. The clocks are right: China is about as wide as the United States but has had one official time zone since 1949, so Kashgar runs on the clock of Beijing, where the sun rises at about 7:35. Many people there also use an unofficial time, two hours behind. If Los Angeles used New York time, its sunrise would be at about 9:58 AM.\n\nWould one clock work for the whole US?\n\nSources: timeanddate.com, The Irish Times, Business Insider. Sunrise times are our own calculation for January 2, 2027.\nCity lights: NASA Earth Observatory (Black Marble 2016). The sunrise line is drawn simpler than real.\nOur own map graphics. Narrated with an AI voice.\n\n#geography #timezones #maps",
+   "sources": [
+    "https://www.timeanddate.com/time/china/one-time-zone.html",
+    "https://www.irishtimes.com/news/great-leap-forward-in-time-is-hours-too-fast-for-china-s-uighurs-1.784427",
+    "https://businessinsider.nl/afghanistan-china-tiny-46-mile-border-what-it-is-like-2019-6",
+    "https://en.wikipedia.org/wiki/Time_in_China",
+    "https://en.wikipedia.org/wiki/Afghanistan%E2%80%93China_border"
+   ],
+   "checks": [
+    "One official time zone, about as wide as the US: timeanddate.com, The Irish Times",
+    "Unofficial time two hours behind, used by many people in Xinjiang: timeanddate.com, The Irish Times, Wikipedia",
+    "3.5 hours at the Afghan border, the largest jump at any land border: Business Insider, Wikipedia",
+    "Sunrise on January 2, 2027, calculated with the NOAA formula: Kashgar 10:16, Beijing 7:35 (both China time), Los Angeles 6:58 Pacific = 9:58 Eastern",
+    "Difference Beijing to Kashgar: 2 hours 41 minutes",
+    "China is not colored on the map, because some of its borders are disputed"
+   ],
+   "long": false,
+   "at": [
+    75.99,
+    39.47
+   ],
+   "place": "Kashgar, China",
+   "topic": "World",
+   "stories": [],
+   "state": "posted",
+   "video": "z4o2ohgKXE8",
+   "when": 1798905600.0,
+   "sent_at": 1798905600.0,
+   "pic": "p/2027-01-02-sunrise-at-10.jpg",
+   "fb": {
+    "link": ""
+   }
+  },
+  {
    "id": "2026-12-31-new-travel-fees-2027",
    "title": "$58 to Enter Mexico: 3 Trips Cost More in 2027",
    "description": "From January 1, 2027, Mexico's entry fee for foreign visitors rises from 983 to 1,158 pesos, about 58 US dollars a person. It is usually built into the plane ticket, and people who cross by land for 7 days or less don't pay it. Amsterdam's tourist tax goes from 12.5 to 16 percent of the room price before VAT, also for nights that were booked earlier, and Egypt's single-entry visa is due to rise from 30 to 33 dollars. Rules can differ by nationality, so check the official site of the country before you go.\n\nSources: USA Today, Mexico's Official Gazette (via VisasNews), Gringo Gazette, City of Amsterdam, NL Times, Traveltourister, Amsterdam Explorer, Egypt Independent, VisasNews. Facts as of Thursday, December 31, 2026, about noon Eastern.\nPictures:\n\"Cancun Strand Luftbild (22143397586)\" by dronepicr, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cancun_Strand_Luftbild_(22143397586).jpg (license https://creativecommons.org/licenses/by/2.0, cropped)\n\"Amsterdam Canal Houses at Night (52555856777)\" by Nan Palmero from San Antonio, TX, USA, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Amsterdam_Canal_Houses_at_Night_(52555856777).jpg (license https://creativecommons.org/licenses/by/2.0, cropped)\nSatellite map: NASA Blue Marble.\nOur own map graphics. Narrated with an AI voice.\n\n#travel #mexico #amsterdam",
@@ -1039,6 +1075,11 @@
   "subs": 46,
   "videos": [
    {
+    "id": "z4o2ohgKXE8",
+    "views": 0,
+    "likes": 0
+   },
+   {
     "id": "dWi482xkp_E",
     "views": 6,
     "likes": 1
@@ -1050,12 +1091,12 @@
    },
    {
     "id": "nvAFxkI6VJI",
-    "views": 1081,
+    "views": 1077,
     "likes": 16
    },
    {
     "id": "cqWeD_QXpFw",
-    "views": 1047,
+    "views": 1045,
     "likes": 17
    },
    {
@@ -1075,12 +1116,12 @@
    },
    {
     "id": "QQhVd-_lG6Y",
-    "views": 2222,
+    "views": 2226,
     "likes": 35
    },
    {
     "id": "r00DjfZqYFY",
-    "views": 870,
+    "views": 869,
     "likes": 5
    },
    {
@@ -1100,12 +1141,12 @@
    },
    {
     "id": "Iw3dTo6zBSw",
-    "views": 434,
+    "views": 435,
     "likes": 11
    },
    {
     "id": "NvZZK7Zc1IA",
-    "views": 2699,
+    "views": 2700,
     "likes": 39
    },
    {
@@ -1125,7 +1166,7 @@
    },
    {
     "id": "On3KwfZWj3A",
-    "views": 1276,
+    "views": 1277,
     "likes": 12
    },
    {
