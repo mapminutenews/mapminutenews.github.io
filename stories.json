@@ -1,6 +1,45 @@
 {
  "items": [
   {
+   "id": "2027-01-02-khamenei-dead-trump-says",
+   "title": "Trump Says Iran's Supreme Leader Is Dead. Iran Hasn't Confirmed It",
+   "description": "President Donald Trump said on Saturday, January 2, 2027, that Iran's supreme leader, Mojtaba Khamenei, is dead. Israel's military says it struck him overnight in the city of Mashhad, and earlier reports cited Israeli officials who believed he was killed. Hours before Trump's post, Iran's foreign minister said Khamenei was alive, and Iran had not confirmed his death when this was made.\n\nIf it is true, Iran's constitution gives his powers to a council of three until the 88 clerics of the Assembly of Experts choose a successor.\n\nSources: CNN, CBS News, Axios, The Times of Israel, AP, L'Orient Today. Facts as of Saturday, January 2, 2027, about 11:50 AM US Central.\n\nSatellite map: NASA Blue Marble.\nOur own map graphics and drawings. Narrated with an AI voice.\n\n#iran #breakingnews #worldnews",
+   "sources": [
+    "https://edition.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+    "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+    "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
+    "https://www.timesofisrael.com/israeli-sources-say-mojtaba-khamenei-irgc-chief-killed-in-overnight-strike-iran-denies-it/",
+    "https://today.lorientlejour.com/article/1559357/us-israel-strike-iran-explosions-heard-in-tehran-isfahan-and-mashhad-live.html",
+    "https://en.bloomingbit.io/feed/news/127884",
+    "https://www.axios.com/2026/02/28/iran-khamenei-killed-israel"
+   ],
+   "checks": [
+    "Trump: 'is dead' on Truth Social: CNN, CBS News, L'Orient Today, Fox News (read in search results)",
+    "Israeli military struck him overnight in Mashhad: IDF spokesman via Times of Israel, Axios (read in search results)",
+    "Foreign minister Araghchi said before the post that he is alive: CNN, CBS News, L'Orient Today (read in search results)",
+    "No Iranian confirmation at 11:50 AM Central: last search",
+    "Father Ali Khamenei killed February 28, 2026 in Tehran, confirmed by Iranian state media March 1; son chosen in March: Axios, Times of Israel, Wikipedia",
+    "Article 111, three-member council, then Assembly of Experts with 88 clerics: Axios, Bloomingbit, Nacionale",
+    "Left out: fate of other commanders, casualty numbers, single sources"
+   ],
+   "long": false,
+   "at": [
+    59.6,
+    36.3
+   ],
+   "place": "Mashhad, Iran",
+   "topic": "World",
+   "stories": [],
+   "state": "posted",
+   "video": "2xKrz32LqFk",
+   "when": 1798912312.3246915,
+   "sent_at": 1798912312.3246915,
+   "pic": "p/2027-01-02-khamenei-dead-trump-says.jpg",
+   "fb": {
+    "link": ""
+   }
+  },
+  {
    "id": "2027-01-01-the-day",
    "title": "The Storm That Stopped the Rose Parade",
    "description": "For the first time in its history, bad weather has moved the Rose Parade in Pasadena, California, to another day. This film follows the New Year's storm of 2026 and 2027 through the people it touched: workers keeping flowers alive, a school band from Costa Rica, a man who lost two homes, and families who felt their houses slip toward a river. It also goes back to New Year's Day 1934, and ends with the forecast for Saturday morning.\n\nHow was the storm where you are? Official warnings: weather.gov\n\nChapters\n0:00 Opening\n0:30 The flowers\n1:23 The river in the sky\n2:20 The decision\n3:04 The pass\n3:55 Two homes\n4:42 2:40 a.m.\n5:37 The hills remember\n6:36 The count\n7:12 The morning\n\nSources: National Weather Service (Los Angeles, Reno, Weather Prediction Center), NOAA, U.S. Geological Survey, Tournament of Roses, AP, Los Angeles Times, ABC7, CBS News Los Angeles and San Francisco, The Weather Channel, UPI, NPR, ABC News, The Signal, KTLA, MyNewsLA, Victorville Daily Press, The Tico Times, Costa Rica Update, San Francisco Chronicle, Caltrans, CAL FIRE, Calisphere, Crescenta Valley Weekly, California Curated. Facts as of Friday, January 1, 2027, 6:30 PM US Central. Forecasts and numbers can change.\n\nPictures: file photos from other years and sometimes other places, as the small text on screen says. None shows this week's damage. From Wikimedia Commons, cropped and color graded.\nCC BY 2.0: \"Red Rose with Water drops\" by t-mizo; \"Drops on a Rose\" by Andrew Parlette from Elkridge,MD, US; \"Spartan Marching Band, Michigan State Marching Band, Rose Bowl 3\", \"Pasadena City College Tournament of Roses Honor Band\", \"Ben~Hur on Colorado Boulevard\" by Prayitno; \"Clear Day at Baldwin Hills\" by Eric Chan from Hollywood, United States; \"Grayson Highlands State Park; October 2010\" by Virginia State Parks staff; \"Bell Creek\" by Laurie Avocado; \"Sunset at Carmel River State Beach\" by Shawn Hinsey; \"San Gabriel Sunrise\" by John D. from Pasadena, USA\nCC BY 3.0: \"Rose Drops\" by Riccardo Fasolin; \"Spring Rose With Actual Rain Drops\" by Terry Lucas\n(Licenses: creativecommons.org/licenses/by/2.0 and /3.0)\nCC0 and public domain: Pixabay user 51863, Region 5 Photography, Mike Eliason, Santa Barbara County Fire Department's Public Information Officer, Oleknutlee, U.S. Space Force SSC by Van Ha, U.S. Marine Corps photo by Sgt. Colton Garrett, NOAASatellites, Kelly M. Grow/ California Department of Water Resources, Levi Meir Clancy, Mcbruin12, Marty Bernard from U.S.A., unknown authors, Shaggywoody, Facsenator, unspecified, made via public record request of CA State, AmeteurAngeleno, Alfred Twu, USFWS Pacific Southwest Region, C. C. Pierce, Adam Dubrowa, Daderot, Pacific Southwest Region 5\nSatellite images of December 30 and 31, 2026: NASA Worldview. Satellite map: NASA Blue Marble. Terrain: Mapzen Terrain Tiles, with data courtesy of the U.S. Geological Survey, NOAA, Copernicus and others, https://github.com/tilezen/joerd/blob/master/docs/attribution.md\n\nOur own maps, drawings and music. Narrated with an AI voice.\n\n#roseparade #california #documentary",
@@ -1085,22 +1124,22 @@
   "videos": [
    {
     "id": "z4o2ohgKXE8",
-    "views": 409,
+    "views": 418,
     "likes": 4
    },
    {
     "id": "dWi482xkp_E",
-    "views": 10,
+    "views": 6,
     "likes": 1
    },
    {
     "id": "Ru4LoifJeXE",
-    "views": 1560,
+    "views": 1559,
     "likes": 31
    },
    {
     "id": "nvAFxkI6VJI",
-    "views": 1080,
+    "views": 1077,
     "likes": 16
    },
    {
@@ -1115,7 +1154,7 @@
    },
    {
     "id": "hh8ZLeSVvS8",
-    "views": 8,
+    "views": 7,
     "likes": 3
    },
    {
@@ -1130,7 +1169,7 @@
    },
    {
     "id": "r00DjfZqYFY",
-    "views": 870,
+    "views": 869,
     "likes": 5
    },
    {
