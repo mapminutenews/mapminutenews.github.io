@@ -981,92 +981,101 @@
   ]
  },
  "trends": {
-  "updated_at": 1798846189,
+  "updated_at": 1798907433,
   "stories": [
    {
-    "topic": "URGENT: The US and Israel launch a new wave of strikes on Iran, and Iran fires missiles at Israel",
-    "where": "Iran, Israel, United States",
+    "topic": "URGENT: New since last night: hundreds of flights are canceled and the sky over much of the Middle East is almost empty",
+    "where": "Iran, Iraq, Israel, Kuwait, Bahrain, Jordan, Syria, United Arab Emirates, Qatar",
     "strength": "rising",
     "outlets": [
-     "AP",
-     "ABC7",
-     "CNN",
-     "Fox News",
-     "Haaretz",
-     "The Jerusalem Post",
+     "Reuters",
+     "CNBC",
+     "NPR",
+     "Al Jazeera (via News USA Today)",
      "Axios"
     ],
-    "why": "It started about 4:40 PM US Central on Friday, President Trump announced a joint campaign with Israel, and CNN says these are the first renewed US-Israeli strikes in more than three months.",
-    "until": 1798912800,
-    "source": "https://abc7.com/post/us-strikes-iran-president-donald-trump-says-united-states-israel-have-launched-joint-campaign/20219798/"
+    "why": "After the US and Israeli strikes on Iran, Iran fired at several Gulf countries on Saturday, and travelers on routes as far as Dallas, London and Sao Paulo are affected.",
+    "until": 1798999200,
+    "source": "https://www.brecorder.com/news/40456478/airlines-cancel-flights-after-us-israeli-strikes-on-iran"
    },
    {
-    "topic": "New on Storm Eric: 550,000 homes in France without power, and two regions on the Atlantic spend the night on red flood alert",
-    "where": "France, then Switzerland and Germany",
-    "strength": "peak",
-    "outlets": [
-     "Reuters",
-     "France 2 / franceinfo",
-     "CNews",
-     "RTBF",
-     "AP"
-    ],
-    "why": "The number rose from 52,000 in the morning to about 400,000 at 3 PM and 550,000 by 7 PM Paris time, and trains stopped on a big travel day.",
-    "until": 1798934400,
-    "source": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/la-tempete-eric-balaie-la-france-les-landes-et-la-gironde-en-vigilance-rouge_8352671.html"
-   },
-   {
-    "topic": "After Arizona: winter storm warnings for Colorado start Saturday morning, and the Pacific coast gets new ones from Saturday afternoon",
-    "where": "United States: Colorado, New Mexico, northern California, southern Oregon, then the Plains",
+    "topic": "Iran says the Strait of Hormuz is closed, and ports in Qatar and Oman stop loading",
+    "where": "Strait of Hormuz, Iran, Qatar, Oman",
     "strength": "rising",
     "outlets": [
-     "National Weather Service",
-     "NWKS Radio"
-    ],
-    "why": "It is the last weekend of holiday travel, and the National Weather Service kept or added winter storm warnings in several states on Friday afternoon.",
-    "until": 1798999200,
-    "source": "https://www.weather.gov/wwamap/wwatxtget.php?cwa=usa&wwa=all"
-   },
-   {
-    "topic": "The US raises its tariff on Canadian cars to 35% and bans Chinese cars until 2042, and both countries protest",
-    "where": "United States, Canada, China",
-    "strength": "peak",
-    "outlets": [
+     "Bloomberg",
      "Reuters",
-     "CNN",
-     "ABC News",
-     "CTV News",
-     "The Irish Times"
+     "CNN (via Oil & Gas Middle East)"
     ],
-    "why": "Both steps came within about a day, and China's commerce ministry promised countermeasures on Friday.",
+    "why": "Iran's foreign minister said it on Saturday, a deadline for tankers at Gulf oil terminals passed at about 7:30 AM US Central, and Bloomberg reports that ships have stopped crossing.",
     "until": 1799020800,
-    "source": "https://abcnews.com/Politics/trump-raises-tariffs-canadian-cars-auto-parts-35/story?id=139289412"
+    "source": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites"
    },
    {
-    "topic": "Born one day too late: in the UK, nobody born from January 1, 2009 on can ever be sold cigarettes",
-    "where": "United Kingdom, Maldives, New Zealand",
-    "strength": "peak",
+    "topic": "Coming tonight: storms cross Oklahoma while people sleep, then reach East Texas on Sunday",
+    "where": "United States: Kansas, Oklahoma, Texas",
+    "strength": "rising",
     "outlets": [
-     "Reuters",
-     "The Guardian (via Periskopi)",
-     "Gujarat Samachar"
+     "Fox Weather",
+     "Texas Storm Chasers",
+     "KOCO 5 (via News USA Today)"
     ],
-    "why": "The law took effect on Friday, and Reuters calls the UK the first country in Europe to enforce such a ban.",
-    "until": 1799020800,
-    "source": "https://english.gujaratsamachar.com/news/international/britain-bars-tobacco-sales-for-life-to-those-born-from-2009-a-first-in-europe-96590036069"
+    "why": "It is the storm that flooded Los Angeles, it arrives in the middle of the night on the last holiday weekend, and wind gusts of 60 to 70 miles an hour are possible.",
+    "until": 1798992000,
+    "source": "https://www.foxweather.com/weather-news/first-major-storm-2027-snow-severe-weather-forecast"
    },
    {
-    "topic": "SPORTS: The Rose Bowl game is postponed because of weather for the first time in its history, to Saturday",
+    "topic": "Snow and ice from Scotland to the Midlands: when the UK gets it tonight and Sunday",
+    "where": "United Kingdom",
+    "strength": "rising",
+    "outlets": [
+     "Met Office (via UK outlets)",
+     "PinkNews",
+     "The UK Pulse",
+     "UKNIP"
+    ],
+    "why": "Three yellow warnings start on Saturday evening, and for Birmingham, Cardiff and Bristol the danger is rain freezing on cold roads early on Sunday.",
+    "until": 1798977600,
+    "source": "https://www.thepinknews.com/2027/01/02/will-it-snow-tomorrow-sunday-3-january-2027/"
+   },
+   {
+    "topic": "January that feels like spring: record warm days possible in the middle of the US on Sunday and Monday",
+    "where": "United States: Plains, Midwest, Great Lakes",
+    "strength": "rising",
+    "outlets": [
+     "NOAA Weather Prediction Center (via WeatherNation)",
+     "ClickOnDetroit"
+    ],
+    "why": "Parts of the Upper Midwest could be close to 20 degrees above normal while other places dig out of snow.",
+    "until": 1799085600,
+    "source": "https://www.weathernationtv.com/news/record-warmth-to-kick-off-2027"
+   },
+   {
+    "topic": "Australia gets both at once: extreme heat in the west, and two storms in the north that could become cyclones",
+    "where": "Australia: Western Australia, Northern Territory, Queensland",
+    "strength": "rising",
+    "outlets": [
+     "Australia's Bureau of Meteorology",
+     "ABC News Australia",
+     "AAP",
+     "Weatherzone"
+    ],
+    "why": "The weather bureau's extreme heat warning for the Kimberley runs to Tuesday, and heavy rain and flooding are forecast around the Gulf of Carpentaria.",
+    "until": 1799172000,
+    "source": "https://www.bom.gov.au/warning/heatwave-warning/IDW21013"
+   },
+   {
+    "topic": "SPORTS: The Rose Bowl, moved by the storm, is played today",
     "where": "Pasadena, California, United States",
-    "strength": "fading",
+    "strength": "peak",
     "outlets": [
-     "CBS Sports",
-     "AP",
-     "ESPN"
+     "Tournament of Roses",
+     "USA Today / Yahoo Sports",
+     "Fox Weather"
     ],
-    "why": "The playoff quarterfinal between Texas and Wake Forest was moved on Friday because of the California storm.",
-    "until": 1798923600,
-    "source": "https://www.cbssports.com/college-football/news/rose-bowl-postponed-to-saturday-for-first-time-due-to-storm/"
+    "why": "Texas against Wake Forest was moved a day by heavy rain and flooding, with kickoff set for 3 PM US Central on Saturday.",
+    "until": 1798992000,
+    "source": "https://sports.yahoo.com/college-football/articles/rose-bowl-jan-2-why-110301148.html"
    }
   ]
  },
@@ -1076,7 +1085,7 @@
   "videos": [
    {
     "id": "z4o2ohgKXE8",
-    "views": 131,
+    "views": 248,
     "likes": 2
    },
    {
