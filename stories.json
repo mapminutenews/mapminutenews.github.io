@@ -1,6 +1,53 @@
 {
  "items": [
   {
+   "id": "2027-01-01-tehran-tel-aviv-strikes",
+   "title": "Explosions in Tehran, Sirens in Tel Aviv",
+   "description": "The United States and Israel launched new strikes on Iran early Saturday local time, January 2, 2027, and explosions were reported in Tehran, Mashhad, Isfahan and Tabriz. Iran then fired missiles toward Israel, where sirens sounded and people in Tel Aviv took shelter; both countries closed their airspace, so check with your airline if you fly in the region. The number of people hurt and the full extent of the damage were not clear when this was made.\n\nSources: AP, Reuters, ABC News Australia, Euronews, The Jerusalem Post, The Times of Israel, CNN, NBC News, Al Jazeera. Facts as of Friday, January 1, 2027, about 6 PM US Central.\n\nPictures (file photos, not of tonight):\n\"4758976353 tehran b\" by Babak Farrokhi from Tehran, IRAN, CC BY 2.0, https://commons.wikimedia.org/wiki/File:4758976353_tehran_b.jpg (license https://creativecommons.org/licenses/by/2.0, cropped)\n\"Tel Aviv at night\" by Krokodil Gena, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Tel_Aviv_at_night.jpg (license https://creativecommons.org/licenses/by/2.0, cropped)\nSatellite map: NASA Blue Marble.\nOur own map graphics and drawings. Narrated with an AI voice.\n\n#iran #israel #worldnews",
+   "sources": [
+    "https://www.kaaltv.com/ap-top-news/ap-top-news-international/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/",
+    "https://www.yahoo.com/news/us/articles/trump-says-us-struck-iran-233112365.html",
+    "https://abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+    "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
+    "https://www.jpost.com/israel-news/article-920068",
+    "https://www.timesofisrael.com/liveblog-january-2-2027/",
+    "https://edition.cnn.com/2027/01/01/world/live-news/us-iran-strikes?post-id=cmyaxvag8000t2aqi1eqr0ij4",
+    "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414",
+    "https://abc7.com/post/us-strikes-iran-president-donald-trump-says-united-states-israel-have-launched-joint-campaign/20219798/",
+    "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+   ],
+   "checks": [
+    "US and Israel launched new strikes, confirmed by Trump and the Israeli military: AP (KAAL, changed 23:56 UTC), Reuters (23:31 UTC), ABC News Australia, Euronews (all opened)",
+    "First reports about 22:40 UTC, which is about 2:10 AM in Tehran; repeated blasts heard by reporters there: AP (read in search results), Al Jazeera's correspondent (opened)",
+    "Blasts reported in Mashhad and Isfahan: Euronews with IRNA and AFP (opened), Reuters (read in search results). Tabriz: ABC News Australia (opened), another live page (read in search results)",
+    "Trump 'I had an absolute duty to act': ABC News Australia (opened), Times of Israel (read in search results)",
+    "Israel: commanders, missile launch sites, air defense systems: AP and ABC News Australia (both opened)",
+    "Iran, Mohsen Rezaei, secretary of the Supreme National Security Council, before the strikes: a new level of power: AP and ABC News Australia (both opened)",
+    "Iran fired missiles toward Israel: Iranian state broadcaster via AP, Israeli military via ABC News Australia (both opened). Sirens, people took shelter in Tel Aviv: AP photo caption (opened), Times of Israel (read in search results)",
+    "Tehran to Tel Aviv 984 miles in a straight line: computed from coordinates",
+    "Airspace closed: Israel, Jerusalem Post (opened) and Times of Israel; Iran, Civil Aviation Organization via CNN, NBC and ABC News Australia, until 8 AM local time, can be extended (read in search results)",
+    "No casualty figures and extent unclear: AP, Euronews, ABC News Australia (all opened)",
+    "War began in February 2026, ten months old, months-long lull: AP (opened)",
+    "Left out because only single sources or unconfirmed: reports about who was targeted, injured numbers on small sites, Iraq's airspace"
+   ],
+   "long": false,
+   "at": [
+    51.39,
+    35.69
+   ],
+   "place": "Tehran, Iran",
+   "topic": "World",
+   "stories": [],
+   "state": "posted",
+   "video": "Ru4LoifJeXE",
+   "when": 1798848706.2536888,
+   "sent_at": 1798848706.2536888,
+   "pic": "p/2027-01-01-tehran-tel-aviv-strikes.jpg",
+   "fb": {
+    "link": ""
+   }
+  },
+  {
    "id": "2027-01-01-arizona-snow-tonight",
    "title": "Driving Through Arizona Tonight? See This First",
    "description": "A winter storm is moving from California into northern Arizona tonight, and the National Weather Service forecasts 8 to 12 inches of snow in Flagstaff by Saturday evening, with gusts up to 50 miles an hour. It says travel is not recommended there from midnight to 8 PM on Saturday, January 2, 2027, while Sunday is forecast to be mostly sunny. Mountains in southern Utah and around Silverton, Colorado, are next, and on Sunday thunderstorms could stretch from Texas to Iowa. Forecasts change: weather.gov for warnings, az511.gov for Arizona roads.\n\nSources: National Weather Service (Flagstaff, Salt Lake City, Grand Junction, Reno, Weather Prediction Center), Caltrans, SFGate, KOLO, Fox Weather. Facts as of Friday, January 1, 2027, about 3 PM US Central.\n\nPictures:\n\"Grand Canyon National Park Winter Storm from Mather Point (Feb. 2011) -0302 (13235828353)\" by Grand Canyon National Park, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Grand_Canyon_National_Park_Winter_Storm_from_Mather_Point_(Feb._2011)_-0302_(13235828353).jpg (license https://creativecommons.org/licenses/by/2.0, cropped)\nSatellite image of 2026-12-31: NASA Worldview, https://worldview.earthdata.nasa.gov\nWeather animation: forecast of NOAA's GFS model, run of January 1, 12:00 UTC. A forecast can change.\nSatellite map: NASA Blue Marble.\nOur own map graphics and drawings. Narrated with an AI voice.\n\n#arizona #flagstaff #winterstorm",
@@ -936,12 +983,12 @@
   "videos": [
    {
     "id": "nvAFxkI6VJI",
-    "views": 384,
-    "likes": 9
+    "views": 419,
+    "likes": 11
    },
    {
     "id": "cqWeD_QXpFw",
-    "views": 912,
+    "views": 925,
     "likes": 16
    },
    {
@@ -956,7 +1003,7 @@
    },
    {
     "id": "1Kiwcg_IdqI",
-    "views": 18,
+    "views": 17,
     "likes": 3
    },
    {
@@ -966,7 +1013,7 @@
    },
    {
     "id": "r00DjfZqYFY",
-    "views": 816,
+    "views": 812,
     "likes": 4
    },
    {
@@ -986,12 +1033,12 @@
    },
    {
     "id": "Iw3dTo6zBSw",
-    "views": 433,
+    "views": 434,
     "likes": 10
    },
    {
     "id": "NvZZK7Zc1IA",
-    "views": 2647,
+    "views": 2653,
     "likes": 38
    },
    {
@@ -1001,7 +1048,7 @@
    },
    {
     "id": "vdB_uv9LRVU",
-    "views": 2443,
+    "views": 2447,
     "likes": 34
    },
    {
