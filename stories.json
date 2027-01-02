@@ -44,7 +44,7 @@
    "sent_at": 1798848706.2536888,
    "pic": "p/2027-01-01-tehran-tel-aviv-strikes.jpg",
    "fb": {
-    "link": ""
+    "link": "https://www.facebook.com/reel/1188729303898150/"
    }
   },
   {
@@ -979,16 +979,21 @@
  },
  "stats": {
   "views": 13714,
-  "subs": 39,
+  "subs": 40,
   "videos": [
    {
+    "id": "Ru4LoifJeXE",
+    "views": 14,
+    "likes": 0
+   },
+   {
     "id": "nvAFxkI6VJI",
-    "views": 419,
-    "likes": 11
+    "views": 459,
+    "likes": 12
    },
    {
     "id": "cqWeD_QXpFw",
-    "views": 925,
+    "views": 933,
     "likes": 16
    },
    {
@@ -1003,13 +1008,13 @@
    },
    {
     "id": "1Kiwcg_IdqI",
-    "views": 17,
+    "views": 18,
     "likes": 3
    },
    {
     "id": "QQhVd-_lG6Y",
-    "views": 1993,
-    "likes": 31
+    "views": 2030,
+    "likes": 32
    },
    {
     "id": "r00DjfZqYFY",
