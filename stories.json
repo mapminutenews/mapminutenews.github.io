@@ -36,6 +36,48 @@
    "sent_at": 1798912312.3246915,
    "pic": "p/2027-01-02-khamenei-dead-trump-says.jpg",
    "fb": {
+    "link": "https://www.facebook.com/reel/1159532143527143/"
+   }
+  },
+  {
+   "id": "2027-01-02-empty-sky-flights",
+   "title": "1,179 Flights Never Left. One Was to Dallas",
+   "description": "By 9 AM Eastern on Saturday, January 2, 2027, 1,179 of 5,333 flights to or within the Middle East had been canceled or did not fly, according to the aviation data company Cirium. It followed new US and Israeli strikes on Iran and Iranian attacks across the region, so if you or your family fly through the Gulf, check with the airline before leaving home.\n\nSources: Reuters, Cirium, Flightradar24, Euronews, Airways Magazine, Paddle Your Own Kanoo, CNBC, AP. Facts as of Saturday, January 2, 2027, about 11 AM US Central. Flight plans change by the hour.\n\nPictures (file photos, not of today):\n\"Hamad International Airport interior\" by © VulcanSphere / Wikimedia Commons / CC BY 4.0, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Hamad_International_Airport_interior.jpg (license https://creativecommons.org/licenses/by/4.0, cropped)\n\"1 Dubai International Airport Terminal 3\" by EditQ, CC0, https://commons.wikimedia.org/wiki/File:1_Dubai_International_Airport_Terminal_3.jpg\nSatellite map: NASA Blue Marble.\nOur own map graphics and drawings. Narrated with an AI voice.\n\n#flights #travel #middleeast",
+   "sources": [
+    "https://www.al-monitor.com/originals/2027/01/air-travel-chaos-deepens-middle-east-after-renewed-us-iran-hostilities",
+    "https://www.brecorder.com/news/40456478/airlines-cancel-flights-after-us-israeli-strikes-on-iran",
+    "https://www.euronews.com/2027/01/02/middle-east-airspace-closures-and-flight-cancellations-what-travellers-need-to-know",
+    "https://www.airwaysmag.com/new-post/israel-iran-iraq-airspace-closures-january-2027",
+    "https://www.paddleyourownkanoo.com/2027/01/02/passengers-told-to-shelter-at-doha-hamad-international-airport-in-qatar-after-country-comes-under-missile-attack/",
+    "https://www.thecontrail.org/us-flights-canceled-airlines-pull-back-middle-east-jan-2027/",
+    "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html"
+   ],
+   "checks": [
+    "1,179 of 5,333 flights to or within the Middle East canceled or not flown, 22.1%, by 9 AM Eastern on Jan 2: Cirium (the measuring source) via CTV/Reuters, Airways, Euronews and Terminair (the number read in search results)",
+    "Almost no planes over Iran, Iraq, Jordan, Syria and Israel: Flightradar24 (the measuring source) via two Reuters reports of Jan 2 (both opened)",
+    "US and Israel struck Iran in the night to Jan 2, Iran fired back across the region: Reuters (opened), CNBC (read in search results), AP (opened for our Short of Jan 1)",
+    "Passengers in Doha sent to shelter: Reuters, from a passenger (opened), Paddle Your Own Kanoo (opened)",
+    "All clear, then another alert: Reuters (opened); at least five alerts that morning by Qatar's Interior Ministry, via Paddle Your Own Kanoo (opened)",
+    "Saturday's Qatar Airways flight QR731 from Doha to Dallas canceled: Reuters, Euronews, Paddle Your Own Kanoo, The Contrail (all opened)",
+    "Doha to Dallas 7,919 miles in a straight line: computed from coordinates",
+    "Check with the airline before leaving home: Dubai Airports via Reuters, Euronews; Qatar Airways via Doha News (read in search results)",
+    "Searched again about 11:13 AM US Central: no newer count found",
+    "Left out: suitcases and abandoned cars in Doha (one witness only), deaths, closing times that end today"
+   ],
+   "long": false,
+   "at": [
+    51.61,
+    25.27
+   ],
+   "place": "Doha, Qatar",
+   "topic": "Money and travel",
+   "stories": [],
+   "state": "posted",
+   "video": "t8MlECeTLOQ",
+   "when": 1798912800.0,
+   "sent_at": 1798912800.0,
+   "pic": "p/2027-01-02-empty-sky-flights.jpg",
+   "fb": {
     "link": ""
    }
   },
@@ -1120,26 +1162,36 @@
  },
  "stats": {
   "views": 18143,
-  "subs": 46,
+  "subs": 47,
   "videos": [
    {
+    "id": "2xKrz32LqFk",
+    "views": 2,
+    "likes": 1
+   },
+   {
+    "id": "t8MlECeTLOQ",
+    "views": 0,
+    "likes": 0
+   },
+   {
     "id": "z4o2ohgKXE8",
-    "views": 418,
+    "views": 421,
     "likes": 4
    },
    {
     "id": "dWi482xkp_E",
-    "views": 6,
+    "views": 10,
     "likes": 1
    },
    {
     "id": "Ru4LoifJeXE",
-    "views": 1559,
+    "views": 1560,
     "likes": 31
    },
    {
     "id": "nvAFxkI6VJI",
-    "views": 1077,
+    "views": 1080,
     "likes": 16
    },
    {
@@ -1154,7 +1206,7 @@
    },
    {
     "id": "hh8ZLeSVvS8",
-    "views": 7,
+    "views": 8,
     "likes": 3
    },
    {
@@ -1169,7 +1221,7 @@
    },
    {
     "id": "r00DjfZqYFY",
-    "views": 869,
+    "views": 870,
     "likes": 5
    },
    {
