@@ -1,6 +1,63 @@
 {
  "items": [
   {
+   "id": "2027-01-01-the-day",
+   "title": "The Storm That Stopped the Rose Parade",
+   "description": "For the first time in its history, bad weather has moved the Rose Parade in Pasadena, California, to another day. This film follows the New Year's storm of 2026 and 2027 through the people it touched: workers keeping flowers alive, a school band from Costa Rica, a man who lost two homes, and families who felt their houses slip toward a river. It also goes back to New Year's Day 1934, and ends with the forecast for Saturday morning.\n\nHow was the storm where you are? Official warnings: weather.gov\n\nChapters\n0:00 Opening\n0:30 The flowers\n1:23 The river in the sky\n2:20 The decision\n3:04 The pass\n3:55 Two homes\n4:42 2:40 a.m.\n5:37 The hills remember\n6:36 The count\n7:12 The morning\n\nSources: National Weather Service (Los Angeles, Reno, Weather Prediction Center), NOAA, U.S. Geological Survey, Tournament of Roses, AP, Los Angeles Times, ABC7, CBS News Los Angeles and San Francisco, The Weather Channel, UPI, NPR, ABC News, The Signal, KTLA, MyNewsLA, Victorville Daily Press, The Tico Times, Costa Rica Update, San Francisco Chronicle, Caltrans, CAL FIRE, Calisphere, Crescenta Valley Weekly, California Curated. Facts as of Friday, January 1, 2027, 6:30 PM US Central. Forecasts and numbers can change.\n\nPictures: file photos from other years and sometimes other places, as the small text on screen says. None shows this week's damage. From Wikimedia Commons, cropped and color graded.\nCC BY 2.0: \"Red Rose with Water drops\" by t-mizo; \"Drops on a Rose\" by Andrew Parlette from Elkridge,MD, US; \"Spartan Marching Band, Michigan State Marching Band, Rose Bowl 3\", \"Pasadena City College Tournament of Roses Honor Band\", \"Ben~Hur on Colorado Boulevard\" by Prayitno; \"Clear Day at Baldwin Hills\" by Eric Chan from Hollywood, United States; \"Grayson Highlands State Park; October 2010\" by Virginia State Parks staff; \"Bell Creek\" by Laurie Avocado; \"Sunset at Carmel River State Beach\" by Shawn Hinsey; \"San Gabriel Sunrise\" by John D. from Pasadena, USA\nCC BY 3.0: \"Rose Drops\" by Riccardo Fasolin; \"Spring Rose With Actual Rain Drops\" by Terry Lucas\n(Licenses: creativecommons.org/licenses/by/2.0 and /3.0)\nCC0 and public domain: Pixabay user 51863, Region 5 Photography, Mike Eliason, Santa Barbara County Fire Department's Public Information Officer, Oleknutlee, U.S. Space Force SSC by Van Ha, U.S. Marine Corps photo by Sgt. Colton Garrett, NOAASatellites, Kelly M. Grow/ California Department of Water Resources, Levi Meir Clancy, Mcbruin12, Marty Bernard from U.S.A., unknown authors, Shaggywoody, Facsenator, unspecified, made via public record request of CA State, AmeteurAngeleno, Alfred Twu, USFWS Pacific Southwest Region, C. C. Pierce, Adam Dubrowa, Daderot, Pacific Southwest Region 5\nSatellite images of December 30 and 31, 2026: NASA Worldview. Satellite map: NASA Blue Marble. Terrain: Mapzen Terrain Tiles, with data courtesy of the U.S. Geological Survey, NOAA, Copernicus and others, https://github.com/tilezen/joerd/blob/master/docs/attribution.md\n\nOur own maps, drawings and music. Narrated with an AI voice.\n\n#roseparade #california #documentary",
+   "sources": [
+    "https://www.aol.com/articles/first-time-ever-rose-parade-001153000.html",
+    "https://weather.com/2027/01/01/news/weather/rose-parade-postponed-moved-to-saturday",
+    "https://weather.com/2027/01/01/news/weather/california-storm-flood-rain-snow-tornado-impacts-new-years-day",
+    "https://www.azfamily.com/2027/01/01/new-years-storm-batters-california-with-more-drenching-rains-blizzard-mountains/",
+    "https://www.yahoo.com/news/weather-news/articles/rose-parade-delayed-due-storm-040042039.html",
+    "https://ticotimes.net/2027/01/01/rose-parade-saturday-costa-rica-don-bosco-band-time",
+    "https://costaricaupdate.com/lifestyle/events-entertainment/rose-parade-postponed-storm-costa-rican-youth-band",
+    "https://tournamentofroses.com/pasadena-tournament-of-roses-announces-the-bands-marching-in-the-2027-rose-parade/",
+    "https://forecast.weather.gov/product.php?site=NWS&product=AFD&issuedby=LOX",
+    "https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613",
+    "https://www.cbsnews.com/losangeles/news/mobile-homes-swept-away-storm-santa-clarita-valley/",
+    "https://signalscv.com/2027/01/mobile-home-swept-into-santa-clara-river-scv-under-tornado-watch/"
+   ],
+   "checks": [
+    "First weather postponement of the Rose Parade, moved to Saturday, January 2, 8 AM Pacific, all planned floats, bands and horses: AP, Los Angeles Times, The Weather Channel, Tournament of Roses",
+    "Flowers kept fresh, misted, water tubes refilled, tens of thousands of blooms: float builder Fiesta Productions via Victorville Daily Press (named on screen)",
+    "Every visible inch must be natural material, fresh flowers go on last: Los Angeles Times, Pittsburgh Post-Gazette, Yahoo",
+    "Route 5.5 miles, usually hundreds of thousands of spectators: AP, Los Angeles Times",
+    "Bands from Japan, Mexico and Costa Rica: Tournament of Roses list. Costa Rican school band, months of rehearsals and fundraising: Costa Rica Update. About 275 musicians, in California since Christmas: The Tico Times (named in the film). About 2,700 miles: computed straight line San Jose, Costa Rica to Pasadena",
+    "Atmospheric river compared with the Mississippi: NOAA's long-standing public explanation, known, but the page was not opened in this run. El Nino and the storm: AP, The Weather Channel",
+    "Highest flood risk, 4 of 4, and the first tornado watch since 2005: National Weather Service via The Weather Channel and ABC News",
+    "Nearly 19 inches in two days in the mountains: National Weather Service via KTLA and USA Today (read in search results). Downtown Los Angeles normal year 14.25 inches",
+    "Tuesday not an option, Wednesday 3:30 PM decision, rain on the parade 11 times, canceled in World War Two and 2021, online group of band parents raising money: Los Angeles Times; cancellations also AP. 'Not a safe or viable option': Tournament of Roses",
+    "50 inches in 24 hours at Tuolumne Meadows in Yosemite: The Weather Channel (named in the film)",
+    "I-80 closed in both directions from Colfax to Nevada on New Year's Eve after spinouts, standstill at Kingvale, drivers turned around: Caltrans via ABC7 San Francisco and Reno Gazette Journal. It reopened later, the film does not say it is still closed. Most Tahoe ski resorts closed for two days: AP",
+    "Warning quoted word for word: National Weather Service Reno, blizzard warning of December 30 (checked in our Short of today)",
+    "Altadena: EF0, about 80 mph, 12:15 PM December 31, trailer rolled 20 to 30 yards with him inside, no serious injuries, laptop and wallet as after the Eaton Fire: National Weather Service, ABC7, CBS Los Angeles, AP. AP says 75 mph. He is not named in the film",
+    "Santa Clarita: about 2:40 AM, at least two homes in the river, neighbor's quote: CBS Los Angeles. About 70 people, 14 children: sheriff's station via The Signal. Nobody reported hurt: Sheriff's Department",
+    "Oxnard tornado January 1, 6:18 AM, EF0, mobile home park: National Weather Service via The Weather Channel",
+    "1934: fire of November 21 to 24, 1933: U.S. Geological Survey. Dozens of dead (sources say 28 to more than 45), more than 400 homes: Calisphere, Crescenta Valley Weekly, Wikipedia. Parade went ahead hours later: Los Angeles Times. About six miles: computed",
+    "More than 200 properties ordered to leave: City of Los Angeles via The Weather Channel (227)",
+    "Woman found dead near the Carmel River, believed swept away, cause not released: Monterey County Sheriff via CBS, San Francisco Chronicle. Body in the Guadalupe River in San Jose, not confirmed as storm-related: The Weather Channel, ABC7. No names in the film",
+    "More than 500 incidents since Wednesday, no river rescues in the city: Los Angeles fire chief via AP and UPI",
+    "Rose Bowl game moved to Saturday, first time for weather, water outside the stadium: AP, Yahoo Sports, ABC News"
+   ],
+   "long": true,
+   "at": [
+    -118.144,
+    34.148
+   ],
+   "place": "Pasadena, California, United States",
+   "topic": "Weather and disasters",
+   "stories": [],
+   "state": "posted",
+   "video": "dWi482xkp_E",
+   "when": 1798855200.0,
+   "sent_at": 1798855200.0,
+   "pic": "p/2027-01-01-the-day.jpg",
+   "fb": {
+    "link": ""
+   }
+  },
+  {
    "id": "2027-01-01-tehran-tel-aviv-strikes",
    "title": "Explosions in Tehran, Sirens in Tel Aviv",
    "description": "The United States and Israel launched new strikes on Iran early Saturday local time, January 2, 2027, and explosions were reported in Tehran, Mashhad, Isfahan and Tabriz. Iran then fired missiles toward Israel, where sirens sounded and people in Tel Aviv took shelter; both countries closed their airspace, so check with your airline if you fly in the region. The number of people hurt and the full extent of the damage were not clear when this was made.\n\nSources: AP, Reuters, ABC News Australia, Euronews, The Jerusalem Post, The Times of Israel, CNN, NBC News, Al Jazeera. Facts as of Friday, January 1, 2027, about 6 PM US Central.\n\nPictures (file photos, not of tonight):\n\"4758976353 tehran b\" by Babak Farrokhi from Tehran, IRAN, CC BY 2.0, https://commons.wikimedia.org/wiki/File:4758976353_tehran_b.jpg (license https://creativecommons.org/licenses/by/2.0, cropped)\n\"Tel Aviv at night\" by Krokodil Gena, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Tel_Aviv_at_night.jpg (license https://creativecommons.org/licenses/by/2.0, cropped)\nSatellite map: NASA Blue Marble.\nOur own map graphics and drawings. Narrated with an AI voice.\n\n#iran #israel #worldnews",
@@ -981,6 +1038,11 @@
   "views": 13714,
   "subs": 42,
   "videos": [
+   {
+    "id": "dWi482xkp_E",
+    "views": 0,
+    "likes": 0
+   },
    {
     "id": "Ru4LoifJeXE",
     "views": 259,
